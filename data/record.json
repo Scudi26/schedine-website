@@ -1,7 +1,7 @@
 {
  "summary": {
-  "graded": 268,
-  "expected_hits": 6.65,
+  "graded": 278,
+  "expected_hits": 6.9,
   "actual_hits": 11,
   "by_name": {
    "National teams": {
@@ -15,13 +15,13 @@
     "actual": 5
    },
    "Top 5 leagues": {
-    "graded": 54,
-    "expected": 1.35,
+    "graded": 60,
+    "expected": 1.5,
     "actual": 2
    },
    "All competitions": {
-    "graded": 56,
-    "expected": 1.45,
+    "graded": 60,
+    "expected": 1.55,
     "actual": 2
    },
    "Champions League Tue": {
@@ -36,12 +36,12 @@
    }
   },
   "closing": {
-   "legs": 1143,
-   "close": 556,
-   "pending": 1,
+   "legs": 1189,
+   "close": 603,
+   "pending": 0,
    "last_pull": 586,
-   "avg_clv": -0.043,
-   "avg_clv_close": -0.0439
+   "avg_clv": -0.0423,
+   "avg_clv_close": -0.0423
   }
  },
  "slips": [
@@ -25308,9 +25308,14 @@
      "kickoff": "2026-12-01T20:00:00+00:00",
      "pull_chance": 0.4269,
      "pull_clv": -0.0331,
-     "close_chance": 0.4269,
-     "clv": -0.0331,
-     "close_source": "pending"
+     "close_chance": 0.4055,
+     "clv": -0.0815,
+     "close_source": "close:betfair",
+     "close_odds": 2.46,
+     "xg": [
+      2.12,
+      1.09
+     ]
     },
     {
      "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
@@ -25805,6 +25810,1158 @@
      "close_chance": 0.7932,
      "clv": -0.0085,
      "close_source": "last_pull"
+    },
+    {
+     "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+     "name": "Celta Vigo v Villarreal",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.3474,
+     "odds": 2.75,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-11-29T17:30:00+00:00",
+     "pull_chance": 0.3797,
+     "pull_clv": 0.0442,
+     "close_chance": 0.3826,
+     "clv": 0.0521,
+     "close_source": "close:betfair",
+     "close_odds": 2.6,
+     "xg": [
+      0.88,
+      1.07
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 5,
+   "chance": 0.03440887252033317,
+   "odds": 25.148123000000005,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 4,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "f128c19fa7af43e30dbe3c373e7bc27e",
+     "name": "Inter Milan v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.7592,
+     "odds": 1.3,
+     "won": true,
+     "score": "4-0",
+     "half": "3-0",
+     "kickoff": "2026-11-28T19:45:00+00:00",
+     "pull_chance": 0.7632,
+     "pull_clv": -0.0078,
+     "close_chance": 0.799,
+     "clv": 0.0387,
+     "close_source": "close:betfair",
+     "close_odds": 1.25,
+     "xg": [
+      2.35,
+      0.9
+     ]
+    },
+    {
+     "match": "40d95e660c301c2d8a5a7a6317017b65",
+     "name": "Nottingham Forest v Chelsea",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.3919,
+     "odds": 2.45,
+     "won": true,
+     "score": "3-2",
+     "half": "1-0",
+     "kickoff": "2026-11-27T20:00:00+00:00",
+     "pull_chance": 0.3919,
+     "pull_clv": -0.0398,
+     "close_chance": 0.398,
+     "clv": -0.0249,
+     "close_source": "close:betfair",
+     "close_odds": 2.5,
+     "xg": [
+      1.36,
+      1.19
+     ]
+    },
+    {
+     "match": "0c405290d0f977236962e55ba90c2c04",
+     "name": "Newcastle United v Manchester United",
+     "competition": "Premier League",
+     "code": "O25",
+     "chance": 0.6642,
+     "odds": 1.48,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.6642,
+     "pull_clv": -0.017,
+     "close_chance": 0.6233,
+     "clv": -0.0775,
+     "close_source": "close:betfair",
+     "close_odds": 1.6,
+     "xg": [
+      1.97,
+      1.4
+     ]
+    },
+    {
+     "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+     "name": "Celta Vigo v Villarreal",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-11-29T17:30:00+00:00",
+     "pull_chance": 0.3797,
+     "pull_clv": 0.0442,
+     "close_chance": 0.3826,
+     "clv": 0.0521,
+     "close_source": "close:betfair",
+     "close_odds": 2.6,
+     "xg": [
+      0.88,
+      1.07
+     ]
+    },
+    {
+     "match": "a370db12aaff183a94f8e9a6acb6d4c9",
+     "name": "Auxerre v Marseille",
+     "competition": "Ligue 1",
+     "code": "2",
+     "chance": 0.5006,
+     "odds": 1.94,
+     "won": true,
+     "score": "0-2",
+     "half": "0-2",
+     "kickoff": "2026-11-29T14:00:00+00:00",
+     "pull_chance": 0.5006,
+     "pull_clv": -0.0288,
+     "close_chance": 0.527,
+     "clv": 0.0224,
+     "close_source": "close:betfair",
+     "close_odds": 1.89,
+     "xg": [
+      0.94,
+      2.59
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|Top 5 leagues|30",
+   "name": "Top 5 leagues",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028419712423233563,
+   "odds": 30.0366,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "2198fb9aab762e9e1c8c6af4113a1d31",
+     "name": "Aston Villa v Everton",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.261,
+     "odds": 3.6,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.2469,
+     "pull_clv": -0.1112,
+     "close_chance": 0.2376,
+     "clv": -0.1446,
+     "close_source": "close:betfair",
+     "close_odds": 4.2,
+     "xg": [
+      1.77,
+      2.18
+     ]
+    },
+    {
+     "match": "0c405290d0f977236962e55ba90c2c04",
+     "name": "Newcastle United v Manchester United",
+     "competition": "Premier League",
+     "code": "O25",
+     "chance": 0.6642,
+     "odds": 1.48,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.6642,
+     "pull_clv": -0.017,
+     "close_chance": 0.6233,
+     "clv": -0.0775,
+     "close_source": "close:betfair",
+     "close_odds": 1.6,
+     "xg": [
+      1.97,
+      1.4
+     ]
+    },
+    {
+     "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+     "name": "Celta Vigo v Villarreal",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-11-29T17:30:00+00:00",
+     "pull_chance": 0.3797,
+     "pull_clv": 0.0442,
+     "close_chance": 0.3826,
+     "clv": 0.0521,
+     "close_source": "close:betfair",
+     "close_odds": 2.6,
+     "xg": [
+      0.88,
+      1.07
+     ]
+    },
+    {
+     "match": "b648a7246af1d3a839b0fcd212849a7c",
+     "name": "Espanyol v Getafe",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.4714,
+     "odds": 2.05,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-11-30T20:00:00+00:00",
+     "pull_chance": 0.4714,
+     "pull_clv": -0.0336,
+     "close_chance": 0.4603,
+     "clv": -0.0564,
+     "close_source": "close:betfair",
+     "close_odds": 2.16,
+     "xg": [
+      1.39,
+      0.43
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|Top 5 leagues|50",
+   "name": "Top 5 leagues",
+   "target": 50,
+   "legs": 5,
+   "chance": 0.016635065932906777,
+   "odds": 50.08185875,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "40d95e660c301c2d8a5a7a6317017b65",
+     "name": "Nottingham Forest v Chelsea",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.3919,
+     "odds": 2.45,
+     "won": true,
+     "score": "3-2",
+     "half": "1-0",
+     "kickoff": "2026-11-27T20:00:00+00:00",
+     "pull_chance": 0.3919,
+     "pull_clv": -0.0398,
+     "close_chance": 0.398,
+     "clv": -0.0249,
+     "close_source": "close:betfair",
+     "close_odds": 2.5,
+     "xg": [
+      1.36,
+      1.19
+     ]
+    },
+    {
+     "match": "28546d4aefd5efb320c2d2ceee11b66d",
+     "name": "Bournemouth v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.3897,
+     "odds": 2.45,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.4483,
+     "pull_clv": 0.0983,
+     "close_chance": 0.39,
+     "clv": -0.0445,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.46,
+      1.2
+     ]
+    },
+    {
+     "match": "0c405290d0f977236962e55ba90c2c04",
+     "name": "Newcastle United v Manchester United",
+     "competition": "Premier League",
+     "code": "O25",
+     "chance": 0.6642,
+     "odds": 1.48,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.6642,
+     "pull_clv": -0.017,
+     "close_chance": 0.6233,
+     "clv": -0.0775,
+     "close_source": "close:betfair",
+     "close_odds": 1.6,
+     "xg": [
+      1.97,
+      1.4
+     ]
+    },
+    {
+     "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+     "name": "Celta Vigo v Villarreal",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-11-29T17:30:00+00:00",
+     "pull_chance": 0.3797,
+     "pull_clv": 0.0442,
+     "close_chance": 0.3826,
+     "clv": 0.0521,
+     "close_source": "close:betfair",
+     "close_odds": 2.6,
+     "xg": [
+      0.88,
+      1.07
+     ]
+    },
+    {
+     "match": "b648a7246af1d3a839b0fcd212849a7c",
+     "name": "Espanyol v Getafe",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.4714,
+     "odds": 2.05,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-11-30T20:00:00+00:00",
+     "pull_chance": 0.4714,
+     "pull_clv": -0.0336,
+     "close_chance": 0.4603,
+     "clv": -0.0564,
+     "close_source": "close:betfair",
+     "close_odds": 2.16,
+     "xg": [
+      1.39,
+      0.43
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|All competitions|25",
+   "name": "All competitions",
+   "target": 25,
+   "legs": 5,
+   "chance": 0.03440887252033317,
+   "odds": 25.148123,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 4,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "40d95e660c301c2d8a5a7a6317017b65",
+     "name": "Nottingham Forest v Chelsea",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.3919,
+     "odds": 2.45,
+     "won": true,
+     "score": "3-2",
+     "half": "1-0",
+     "kickoff": "2026-11-27T20:00:00+00:00",
+     "pull_chance": 0.3919,
+     "pull_clv": -0.0398,
+     "close_chance": 0.398,
+     "clv": -0.0249,
+     "close_source": "close:betfair",
+     "close_odds": 2.5,
+     "xg": [
+      1.36,
+      1.19
+     ]
+    },
+    {
+     "match": "f128c19fa7af43e30dbe3c373e7bc27e",
+     "name": "Inter Milan v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.7592,
+     "odds": 1.3,
+     "won": true,
+     "score": "4-0",
+     "half": "3-0",
+     "kickoff": "2026-11-28T19:45:00+00:00",
+     "pull_chance": 0.7632,
+     "pull_clv": -0.0078,
+     "close_chance": 0.799,
+     "clv": 0.0387,
+     "close_source": "close:betfair",
+     "close_odds": 1.25,
+     "xg": [
+      2.35,
+      0.9
+     ]
+    },
+    {
+     "match": "a370db12aaff183a94f8e9a6acb6d4c9",
+     "name": "Auxerre v Marseille",
+     "competition": "Ligue 1",
+     "code": "2",
+     "chance": 0.5006,
+     "odds": 1.94,
+     "won": true,
+     "score": "0-2",
+     "half": "0-2",
+     "kickoff": "2026-11-29T14:00:00+00:00",
+     "pull_chance": 0.5006,
+     "pull_clv": -0.0288,
+     "close_chance": 0.527,
+     "clv": 0.0224,
+     "close_source": "close:betfair",
+     "close_odds": 1.89,
+     "xg": [
+      0.94,
+      2.59
+     ]
+    },
+    {
+     "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+     "name": "Celta Vigo v Villarreal",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-11-29T17:30:00+00:00",
+     "pull_chance": 0.3797,
+     "pull_clv": 0.0442,
+     "close_chance": 0.3826,
+     "clv": 0.0521,
+     "close_source": "close:betfair",
+     "close_odds": 2.6,
+     "xg": [
+      0.88,
+      1.07
+     ]
+    },
+    {
+     "match": "0c405290d0f977236962e55ba90c2c04",
+     "name": "Newcastle United v Manchester United",
+     "competition": "Premier League",
+     "code": "O25",
+     "chance": 0.6642,
+     "odds": 1.48,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.6642,
+     "pull_clv": -0.017,
+     "close_chance": 0.6233,
+     "clv": -0.0775,
+     "close_source": "close:betfair",
+     "close_odds": 1.6,
+     "xg": [
+      1.97,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|All competitions|30",
+   "name": "All competitions",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028419712423233563,
+   "odds": 30.036599999999996,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+     "name": "Celta Vigo v Villarreal",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-11-29T17:30:00+00:00",
+     "pull_chance": 0.3797,
+     "pull_clv": 0.0442,
+     "close_chance": 0.3826,
+     "clv": 0.0521,
+     "close_source": "close:betfair",
+     "close_odds": 2.6,
+     "xg": [
+      0.88,
+      1.07
+     ]
+    },
+    {
+     "match": "b648a7246af1d3a839b0fcd212849a7c",
+     "name": "Espanyol v Getafe",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.4714,
+     "odds": 2.05,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-11-30T20:00:00+00:00",
+     "pull_chance": 0.4714,
+     "pull_clv": -0.0336,
+     "close_chance": 0.4603,
+     "clv": -0.0564,
+     "close_source": "close:betfair",
+     "close_odds": 2.16,
+     "xg": [
+      1.39,
+      0.43
+     ]
+    },
+    {
+     "match": "2198fb9aab762e9e1c8c6af4113a1d31",
+     "name": "Aston Villa v Everton",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.261,
+     "odds": 3.6,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.2469,
+     "pull_clv": -0.1112,
+     "close_chance": 0.2376,
+     "clv": -0.1446,
+     "close_source": "close:betfair",
+     "close_odds": 4.2,
+     "xg": [
+      1.77,
+      2.18
+     ]
+    },
+    {
+     "match": "0c405290d0f977236962e55ba90c2c04",
+     "name": "Newcastle United v Manchester United",
+     "competition": "Premier League",
+     "code": "O25",
+     "chance": 0.6642,
+     "odds": 1.48,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.6642,
+     "pull_clv": -0.017,
+     "close_chance": 0.6233,
+     "clv": -0.0775,
+     "close_source": "close:betfair",
+     "close_odds": 1.6,
+     "xg": [
+      1.97,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|All competitions|40",
+   "name": "All competitions",
+   "target": 40,
+   "legs": 6,
+   "chance": 0.02090316477345496,
+   "odds": 40.175797171999996,
+   "bonus": 0.07122499999999987,
+   "landed": false,
+   "legs_won": 4,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "40d95e660c301c2d8a5a7a6317017b65",
+     "name": "Nottingham Forest v Chelsea",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.3919,
+     "odds": 2.45,
+     "won": true,
+     "score": "3-2",
+     "half": "1-0",
+     "kickoff": "2026-11-27T20:00:00+00:00",
+     "pull_chance": 0.3919,
+     "pull_clv": -0.0398,
+     "close_chance": 0.398,
+     "clv": -0.0249,
+     "close_source": "close:betfair",
+     "close_odds": 2.5,
+     "xg": [
+      1.36,
+      1.19
+     ]
+    },
+    {
+     "match": "9d23f6ad21946dd258869ebc22236cf0",
+     "name": "Ipswich Town v Aston Villa",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4857,
+     "odds": 1.99,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-11-28T17:30:00+00:00",
+     "pull_chance": 0.4781,
+     "pull_clv": -0.0486,
+     "close_chance": 0.4697,
+     "clv": -0.0653,
+     "close_source": "close:betfair",
+     "close_odds": 2.12,
+     "xg": [
+      0.83,
+      2.21
+     ]
+    },
+    {
+     "match": "a370db12aaff183a94f8e9a6acb6d4c9",
+     "name": "Auxerre v Marseille",
+     "competition": "Ligue 1",
+     "code": "2",
+     "chance": 0.5006,
+     "odds": 1.94,
+     "won": true,
+     "score": "0-2",
+     "half": "0-2",
+     "kickoff": "2026-11-29T14:00:00+00:00",
+     "pull_chance": 0.5006,
+     "pull_clv": -0.0288,
+     "close_chance": 0.527,
+     "clv": 0.0224,
+     "close_source": "close:betfair",
+     "close_odds": 1.89,
+     "xg": [
+      0.94,
+      2.59
+     ]
+    },
+    {
+     "match": "b648a7246af1d3a839b0fcd212849a7c",
+     "name": "Espanyol v Getafe",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.4714,
+     "odds": 2.05,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-11-30T20:00:00+00:00",
+     "pull_chance": 0.4714,
+     "pull_clv": -0.0336,
+     "close_chance": 0.4603,
+     "clv": -0.0564,
+     "close_source": "close:betfair",
+     "close_odds": 2.16,
+     "xg": [
+      1.39,
+      0.43
+     ]
+    },
+    {
+     "match": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+     "name": "Real Sociedad v Real Madrid",
+     "competition": "La Liga",
+     "code": "2",
+     "chance": 0.7006,
+     "odds": 1.4,
+     "won": true,
+     "score": "0-4",
+     "half": "0-0",
+     "kickoff": "2026-12-02T18:00:00+00:00",
+     "pull_chance": 0.7059,
+     "pull_clv": -0.0117,
+     "close_chance": 0.708,
+     "clv": -0.0088,
+     "close_source": "close:betfair",
+     "close_odds": 1.41,
+     "xg": [
+      0.25,
+      1.61
+     ]
+    },
+    {
+     "match": "0c405290d0f977236962e55ba90c2c04",
+     "name": "Newcastle United v Manchester United",
+     "competition": "Premier League",
+     "code": "O25",
+     "chance": 0.6642,
+     "odds": 1.48,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.6642,
+     "pull_clv": -0.017,
+     "close_chance": 0.6233,
+     "clv": -0.0775,
+     "close_source": "close:betfair",
+     "close_odds": 1.6,
+     "xg": [
+      1.97,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|All competitions|50",
+   "name": "All competitions",
+   "target": 50,
+   "legs": 5,
+   "chance": 0.016635065932906777,
+   "odds": 50.08185875,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "40d95e660c301c2d8a5a7a6317017b65",
+     "name": "Nottingham Forest v Chelsea",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.3919,
+     "odds": 2.45,
+     "won": true,
+     "score": "3-2",
+     "half": "1-0",
+     "kickoff": "2026-11-27T20:00:00+00:00",
+     "pull_chance": 0.3919,
+     "pull_clv": -0.0398,
+     "close_chance": 0.398,
+     "clv": -0.0249,
+     "close_source": "close:betfair",
+     "close_odds": 2.5,
+     "xg": [
+      1.36,
+      1.19
+     ]
+    },
+    {
+     "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+     "name": "Celta Vigo v Villarreal",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-11-29T17:30:00+00:00",
+     "pull_chance": 0.3797,
+     "pull_clv": 0.0442,
+     "close_chance": 0.3826,
+     "clv": 0.0521,
+     "close_source": "close:betfair",
+     "close_odds": 2.6,
+     "xg": [
+      0.88,
+      1.07
+     ]
+    },
+    {
+     "match": "b648a7246af1d3a839b0fcd212849a7c",
+     "name": "Espanyol v Getafe",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.4714,
+     "odds": 2.05,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-11-30T20:00:00+00:00",
+     "pull_chance": 0.4714,
+     "pull_clv": -0.0336,
+     "close_chance": 0.4603,
+     "clv": -0.0564,
+     "close_source": "close:betfair",
+     "close_odds": 2.16,
+     "xg": [
+      1.39,
+      0.43
+     ]
+    },
+    {
+     "match": "28546d4aefd5efb320c2d2ceee11b66d",
+     "name": "Bournemouth v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.3897,
+     "odds": 2.45,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.4483,
+     "pull_clv": 0.0983,
+     "close_chance": 0.39,
+     "clv": -0.0445,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.46,
+      1.2
+     ]
+    },
+    {
+     "match": "0c405290d0f977236962e55ba90c2c04",
+     "name": "Newcastle United v Manchester United",
+     "competition": "Premier League",
+     "code": "O25",
+     "chance": 0.6642,
+     "odds": 1.48,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "pull_chance": 0.6642,
+     "pull_clv": -0.017,
+     "close_chance": 0.6233,
+     "clv": -0.0775,
+     "close_source": "close:betfair",
+     "close_odds": 1.6,
+     "xg": [
+      1.97,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-24T19:49:27.447713+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 5,
+   "chance": 0.03391750017344153,
+   "odds": 25.068179296875,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "f45e9062c2f755b977c98d496c22697b",
+     "name": "Everton v Liverpool",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5193,
+     "odds": 1.875,
+     "won": false,
+     "score": "1-1",
+     "half": "1-1",
+     "kickoff": "2026-11-29T12:00:00+00:00",
+     "pull_chance": 0.5531,
+     "pull_clv": 0.0371,
+     "close_chance": 0.5648,
+     "clv": 0.059,
+     "close_source": "close:betfair",
+     "close_odds": 1.76,
+     "xg": [
+      0.71,
+      1.59
+     ]
+    },
+    {
+     "match": "e12585885a7f135127f276b7f1ecdf89",
+     "name": "Crystal Palace v Hull City",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.5218,
+     "odds": 1.85,
+     "won": false,
+     "score": "2-3",
+     "half": "0-1",
+     "kickoff": "2026-11-29T14:05:00+00:00",
+     "pull_chance": 0.5128,
+     "pull_clv": -0.0513,
+     "close_chance": 0.514,
+     "clv": -0.0491,
+     "close_source": "close:betfair",
+     "close_odds": 1.94,
+     "xg": [
+      1.14,
+      1.28
+     ]
+    },
+    {
+     "match": "10abd18165c999264777913e42c9f96c",
+     "name": "Manchester City v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.6269,
+     "odds": 1.5550000000000002,
+     "won": true,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-02T19:30:00+00:00",
+     "pull_chance": 0.5903,
+     "pull_clv": -0.0821,
+     "close_chance": 0.6307,
+     "clv": -0.0193,
+     "close_source": "close:betfair",
+     "close_odds": 1.58,
+     "xg": [
+      1.03,
+      0.49
+     ]
+    },
+    {
+     "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+     "name": "Celta Vigo v Villarreal",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.3474,
+     "odds": 2.75,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-11-29T17:30:00+00:00",
+     "pull_chance": 0.3797,
+     "pull_clv": 0.0442,
+     "close_chance": 0.3826,
+     "clv": 0.0521,
+     "close_source": "close:betfair",
+     "close_odds": 2.6,
+     "xg": [
+      0.88,
+      1.07
+     ]
+    },
+    {
+     "match": "24b99950496c624f7124922fc1bda8bd",
+     "name": "Angers v RC Lens",
+     "competition": "Ligue 1",
+     "code": "2",
+     "chance": 0.5748,
+     "odds": 1.69,
+     "won": true,
+     "score": "2-5",
+     "half": "1-1",
+     "kickoff": "2026-11-28T16:15:00+00:00",
+     "pull_chance": 0.5782,
+     "pull_clv": -0.0228,
+     "close_chance": 0.5711,
+     "clv": -0.0348,
+     "close_source": "close:betfair",
+     "close_odds": 1.74,
+     "xg": [
+      1.03,
+      1.69
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-24T19:49:27.447713+00:00|Top 5 leagues|40",
+   "name": "Top 5 leagues",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.02081078340430211,
+   "odds": 40.068000000000005,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "f45e9062c2f755b977c98d496c22697b",
+     "name": "Everton v Liverpool",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5193,
+     "odds": 1.875,
+     "won": false,
+     "score": "1-1",
+     "half": "1-1",
+     "kickoff": "2026-11-29T12:00:00+00:00",
+     "pull_chance": 0.5531,
+     "pull_clv": 0.0371,
+     "close_chance": 0.5648,
+     "clv": 0.059,
+     "close_source": "close:betfair",
+     "close_odds": 1.76,
+     "xg": [
+      0.71,
+      1.59
+     ]
+    },
+    {
+     "match": "836ad618789e171f7357649ce8e62b49",
+     "name": "Chelsea v Crystal Palace",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.1935,
+     "odds": 4.8,
+     "won": false,
+     "score": "2-1",
+     "half": "0-0",
+     "kickoff": "2026-12-02T19:30:00+00:00",
+     "pull_chance": 0.1772,
+     "pull_clv": -0.1494,
+     "close_chance": 0.1947,
+     "clv": -0.0654,
+     "close_source": "close:betfair",
+     "close_odds": 5.1,
+     "xg": [
+      1.83,
+      1.18
+     ]
+    },
+    {
+     "match": "f892ea6d5eca105c36ca9468b12857f2",
+     "name": "Real Sociedad v Sevilla",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.4538,
+     "odds": 2.12,
+     "won": false,
+     "score": "2-4",
+     "half": "0-2",
+     "kickoff": "2026-11-29T20:00:00+00:00",
+     "pull_chance": 0.4576,
+     "pull_clv": -0.0299,
+     "close_chance": 0.4564,
+     "clv": -0.0324,
+     "close_source": "close:betfair",
+     "close_odds": 2.18,
+     "xg": [
+      1.31,
+      1.28
+     ]
+    },
+    {
+     "match": "98415e21c147d701bd81e70b1af0f3a7",
+     "name": "Borussia Dortmund v Bayer Leverkusen",
+     "competition": "Bundesliga",
+     "code": "1",
+     "chance": 0.4564,
+     "odds": 2.1,
+     "won": false,
+     "score": "1-2",
+     "half": "1-0",
+     "kickoff": "2026-11-29T18:30:00+00:00",
+     "pull_chance": 0.4661,
+     "pull_clv": -0.0212,
+     "close_chance": 0.4606,
+     "clv": -0.0327,
+     "close_source": "close:betfair",
+     "close_odds": 2.16,
+     "xg": [
+      1.02,
+      2.89
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-24T19:49:27.447713+00:00|Top 5 leagues|50",
+   "name": "Top 5 leagues",
+   "target": 50,
+   "legs": 3,
+   "chance": 0.016471522388088994,
+   "odds": 50.16,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-04T16:41:45.025937+00:00",
+   "leg_results": [
+    {
+     "match": "e12585885a7f135127f276b7f1ecdf89",
+     "name": "Crystal Palace v Hull City",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.245,
+     "odds": 3.8,
+     "won": false,
+     "score": "2-3",
+     "half": "0-1",
+     "kickoff": "2026-11-29T14:05:00+00:00",
+     "pull_chance": 0.248,
+     "pull_clv": -0.0576,
+     "close_chance": 0.2549,
+     "clv": -0.0314,
+     "close_source": "close:betfair",
+     "close_odds": 3.9,
+     "xg": [
+      1.14,
+      1.28
+     ]
+    },
+    {
+     "match": "836ad618789e171f7357649ce8e62b49",
+     "name": "Chelsea v Crystal Palace",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.1935,
+     "odds": 4.8,
+     "won": false,
+     "score": "2-1",
+     "half": "0-0",
+     "kickoff": "2026-12-02T19:30:00+00:00",
+     "pull_chance": 0.1772,
+     "pull_clv": -0.1494,
+     "close_chance": 0.1947,
+     "clv": -0.0654,
+     "close_source": "close:betfair",
+     "close_odds": 5.1,
+     "xg": [
+      1.83,
+      1.18
+     ]
     },
     {
      "match": "20c78c2ef75c4a6d7f4af81dd32e97cd",
@@ -32391,6 +33548,131 @@
     [
      "a",
      80
+    ]
+   ],
+   "reds": []
+  },
+  "2198fb9aab762e9e1c8c6af4113a1d31": {
+   "ko": "2026-12-02T20:15:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     7
+    ],
+    [
+     "h",
+     60
+    ],
+    [
+     "h",
+     75
+    ]
+   ],
+   "reds": []
+  },
+  "28546d4aefd5efb320c2d2ceee11b66d": {
+   "ko": "2026-12-02T20:15:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    0
+   ],
+   "goals": [],
+   "reds": []
+  },
+  "0c405290d0f977236962e55ba90c2c04": {
+   "ko": "2026-12-02T20:15:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     30
+    ],
+    [
+     "h",
+     85
+    ],
+    [
+     "a",
+     88
+    ]
+   ],
+   "reds": []
+  },
+  "836ad618789e171f7357649ce8e62b49": {
+   "ko": "2026-12-02T19:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     49
+    ],
+    [
+     "h",
+     90
+    ],
+    [
+     "h",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "10abd18165c999264777913e42c9f96c": {
+   "ko": "2026-12-02T19:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     28
+    ],
+    [
+     "h",
+     40
+    ]
+   ],
+   "reds": []
+  },
+  "dc10f5ff4125d724e0fbfe7efe6d86aa": {
+   "ko": "2026-12-02T18:00:00+00:00",
+   "comp": "La Liga",
+   "ft": [
+    0,
+    4
+   ],
+   "goals": [
+    [
+     "a",
+     51
+    ],
+    [
+     "a",
+     65
+    ],
+    [
+     "a",
+     71
+    ],
+    [
+     "a",
+     76
     ]
    ],
    "reds": []
