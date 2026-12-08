@@ -1,7 +1,7 @@
 {
  "summary": {
-  "graded": 278,
-  "expected_hits": 6.9,
+  "graded": 280,
+  "expected_hits": 6.94,
   "actual_hits": 11,
   "by_name": {
    "National teams": {
@@ -10,8 +10,8 @@
     "actual": 0
    },
    "Serie A": {
-    "graded": 54,
-    "expected": 1.36,
+    "graded": 56,
+    "expected": 1.4,
     "actual": 5
    },
    "Top 5 leagues": {
@@ -36,12 +36,12 @@
    }
   },
   "closing": {
-   "legs": 1189,
-   "close": 603,
+   "legs": 1200,
+   "close": 614,
    "pending": 0,
    "last_pull": 586,
-   "avg_clv": -0.0423,
-   "avg_clv_close": -0.0423
+   "avg_clv": -0.0422,
+   "avg_clv_close": -0.0422
   }
  },
  "slips": [
@@ -26986,6 +26986,276 @@
      ]
     }
    ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|Serie A|40",
+   "name": "Serie A",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.019937521170661603,
+   "odds": 40.102524,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 4,
+   "graded_at": "2026-12-08T19:54:38.961098+00:00",
+   "leg_results": [
+    {
+     "match": "e9a663f13e7503c0ac20a54804338b60",
+     "name": "Venezia v Bologna",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3975,
+     "odds": 2.4,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-11-27T19:45:00+00:00",
+     "pull_chance": 0.3975,
+     "pull_clv": -0.046,
+     "close_chance": 0.3921,
+     "clv": -0.059,
+     "close_source": "close:betfair",
+     "close_odds": 2.54,
+     "xg": [
+      1.25,
+      0.97
+     ]
+    },
+    {
+     "match": "c979bd4559d2d81a8e2fe8f2d4aec376",
+     "name": "AS Roma v Monza",
+     "competition": "Serie A",
+     "code": "O25",
+     "chance": 0.7402,
+     "odds": 1.32,
+     "won": true,
+     "score": "4-0",
+     "half": "3-0",
+     "kickoff": "2026-11-29T17:00:00+00:00",
+     "pull_chance": 0.7402,
+     "pull_clv": -0.0229,
+     "close_chance": 0.7379,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 1.35,
+     "xg": [
+      3.27,
+      0.88
+     ]
+    },
+    {
+     "match": "f1d2a6064d1452074570bbc656d36a20",
+     "name": "Lecce v Atalanta BC",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.5216,
+     "odds": 1.85,
+     "won": true,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-11-30T17:30:00+00:00",
+     "pull_chance": 0.5216,
+     "pull_clv": -0.035,
+     "close_chance": 0.5517,
+     "clv": 0.0206,
+     "close_source": "close:betfair",
+     "close_odds": 1.81,
+     "xg": [
+      1.62,
+      1.81
+     ]
+    },
+    {
+     "match": "3d57da6bdb20b65145bc2479ee5f2ae7",
+     "name": "Cagliari v AC Milan",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.57,
+     "odds": 1.7,
+     "won": true,
+     "score": "0-1",
+     "half": "0-1",
+     "kickoff": "2026-11-30T19:45:00+00:00",
+     "pull_chance": 0.57,
+     "pull_clv": -0.031,
+     "close_chance": 0.5607,
+     "clv": -0.0468,
+     "close_source": "close:betfair",
+     "close_odds": 1.78,
+     "xg": [
+      0.55,
+      1.18
+     ]
+    },
+    {
+     "match": "7a3763ed676aa657abff78f841bb851c",
+     "name": "Bologna v AS Roma",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.2279,
+     "odds": 4.025,
+     "won": true,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-04T19:45:00+00:00",
+     "pull_chance": 0.1961,
+     "pull_clv": -0.2107,
+     "close_chance": 0.221,
+     "clv": -0.1105,
+     "close_source": "close:betfair",
+     "close_odds": 4.5,
+     "xg": [
+      0.9,
+      2.65
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-27T18:35:40.759393+00:00|Serie A|50",
+   "name": "Serie A",
+   "target": 50,
+   "legs": 6,
+   "chance": 0.015816258782366994,
+   "odds": 50.043240000000004,
+   "bonus": 0.07122499999999987,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-08T19:54:38.961098+00:00",
+   "leg_results": [
+    {
+     "match": "e9a663f13e7503c0ac20a54804338b60",
+     "name": "Venezia v Bologna",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3975,
+     "odds": 2.4,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-11-27T19:45:00+00:00",
+     "pull_chance": 0.3975,
+     "pull_clv": -0.046,
+     "close_chance": 0.3921,
+     "clv": -0.059,
+     "close_source": "close:betfair",
+     "close_odds": 2.54,
+     "xg": [
+      1.25,
+      0.97
+     ]
+    },
+    {
+     "match": "aec86b479e922f437ba228b9a9d74da1",
+     "name": "Torino v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2728,
+     "odds": 3.4,
+     "won": false,
+     "score": "1-2",
+     "half": "0-2",
+     "kickoff": "2026-11-28T17:00:00+00:00",
+     "pull_chance": 0.2728,
+     "pull_clv": -0.0725,
+     "close_chance": 0.2762,
+     "clv": -0.0609,
+     "close_source": "close:betfair",
+     "close_odds": 3.6,
+     "xg": [
+      1.1,
+      2.43
+     ]
+    },
+    {
+     "match": "f128c19fa7af43e30dbe3c373e7bc27e",
+     "name": "Inter Milan v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.7592,
+     "odds": 1.3,
+     "won": true,
+     "score": "4-0",
+     "half": "3-0",
+     "kickoff": "2026-11-28T19:45:00+00:00",
+     "pull_chance": 0.7632,
+     "pull_clv": -0.0078,
+     "close_chance": 0.799,
+     "clv": 0.0387,
+     "close_source": "close:betfair",
+     "close_odds": 1.25,
+     "xg": [
+      2.35,
+      0.9
+     ]
+    },
+    {
+     "match": "f1d2a6064d1452074570bbc656d36a20",
+     "name": "Lecce v Atalanta BC",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.5216,
+     "odds": 1.85,
+     "won": true,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-11-30T17:30:00+00:00",
+     "pull_chance": 0.5216,
+     "pull_clv": -0.035,
+     "close_chance": 0.5517,
+     "clv": 0.0206,
+     "close_source": "close:betfair",
+     "close_odds": 1.81,
+     "xg": [
+      1.62,
+      1.81
+     ]
+    },
+    {
+     "match": "3d57da6bdb20b65145bc2479ee5f2ae7",
+     "name": "Cagliari v AC Milan",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.57,
+     "odds": 1.7,
+     "won": true,
+     "score": "0-1",
+     "half": "0-1",
+     "kickoff": "2026-11-30T19:45:00+00:00",
+     "pull_chance": 0.57,
+     "pull_clv": -0.031,
+     "close_chance": 0.5607,
+     "clv": -0.0468,
+     "close_source": "close:betfair",
+     "close_odds": 1.78,
+     "xg": [
+      0.55,
+      1.18
+     ]
+    },
+    {
+     "match": "a57d8cacc423d2a63545b240790dcdba",
+     "name": "Monza v Como",
+     "competition": "Serie A",
+     "code": "O25",
+     "chance": 0.6463,
+     "odds": 1.5,
+     "won": false,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-05T14:00:00+00:00",
+     "pull_chance": 0.6381,
+     "pull_clv": -0.0429,
+     "close_chance": 0.622,
+     "clv": -0.067,
+     "close_source": "close:betfair",
+     "close_odds": 1.6,
+     "xg": [
+      1.52,
+      0.92
+     ]
+    }
+   ]
   }
  ],
  "timelines": {
@@ -33673,6 +33943,270 @@
     [
      "a",
      76
+    ]
+   ],
+   "reds": []
+  },
+  "7a3763ed676aa657abff78f841bb851c": {
+   "ko": "2026-12-04T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    1,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     44
+    ]
+   ],
+   "reds": []
+  },
+  "11e1b8546651036ec5c70eb8e91bb622": {
+   "ko": "2026-12-05T17:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    4,
+    4
+   ],
+   "goals": [
+    [
+     "h",
+     2
+    ],
+    [
+     "a",
+     9
+    ],
+    [
+     "h",
+     23
+    ],
+    [
+     "h",
+     30
+    ],
+    [
+     "h",
+     45
+    ],
+    [
+     "a",
+     73
+    ],
+    [
+     "a",
+     90
+    ],
+    [
+     "a",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "7d32e6e9bbd769e7d505467971c4d7ca": {
+   "ko": "2026-12-05T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    0,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     10
+    ]
+   ],
+   "reds": []
+  },
+  "7b643abf36a551631acaae1f1a8e01f6": {
+   "ko": "2026-12-06T14:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    2,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     20
+    ],
+    [
+     "a",
+     27
+    ],
+    [
+     "h",
+     35
+    ],
+    [
+     "h",
+     46
+    ]
+   ],
+   "reds": [
+    [
+     "h",
+     74
+    ]
+   ]
+  },
+  "b179b898dfd55412a2e75dfe42752adc": {
+   "ko": "2026-12-07T17:30:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     11
+    ],
+    [
+     "h",
+     48
+    ],
+    [
+     "h",
+     73
+    ]
+   ],
+   "reds": [
+    [
+     "a",
+     18
+    ]
+   ]
+  },
+  "a57d8cacc423d2a63545b240790dcdba": {
+   "ko": "2026-12-05T14:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     29
+    ],
+    [
+     "h",
+     56
+    ]
+   ],
+   "reds": []
+  },
+  "04d179c8e39e54b01cb2a4477a92b5f5": {
+   "ko": "2026-12-05T12:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    3,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     17
+    ],
+    [
+     "h",
+     82
+    ],
+    [
+     "h",
+     87
+    ]
+   ],
+   "reds": [
+    [
+     "a",
+     60
+    ]
+   ]
+  },
+  "cd691e8b28d5b604d02299341205b52c": {
+   "ko": "2026-12-06T16:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    1,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     37
+    ],
+    [
+     "a",
+     74
+    ]
+   ],
+   "reds": []
+  },
+  "162927041eba2297840966c6f7955053": {
+   "ko": "2026-12-05T19:45:00+00:00",
+   "comp": "Ligue 1",
+   "ft": [
+    0,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     10
+    ]
+   ],
+   "reds": []
+  },
+  "b3ecf4f05571a5c613459857c9b3f7b0": {
+   "ko": "2026-12-06T13:00:00+00:00",
+   "comp": "La Liga",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     3
+    ],
+    [
+     "h",
+     50
+    ]
+   ],
+   "reds": []
+  },
+  "85c1782488b30523109ebc391efbd6b0": {
+   "ko": "2026-12-08T17:45:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    3,
+    2
+   ],
+   "goals": [
+    [
+     "h",
+     13
+    ],
+    [
+     "h",
+     19
+    ],
+    [
+     "a",
+     25
+    ],
+    [
+     "h",
+     77
+    ],
+    [
+     "a",
+     87
     ]
    ],
    "reds": []
