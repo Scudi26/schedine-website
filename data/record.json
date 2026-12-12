@@ -1,7 +1,7 @@
 {
  "summary": {
-  "graded": 280,
-  "expected_hits": 6.94,
+  "graded": 301,
+  "expected_hits": 7.48,
   "actual_hits": 11,
   "by_name": {
    "National teams": {
@@ -15,33 +15,33 @@
     "actual": 5
    },
    "Top 5 leagues": {
-    "graded": 60,
-    "expected": 1.5,
+    "graded": 61,
+    "expected": 1.53,
     "actual": 2
    },
    "All competitions": {
-    "graded": 60,
-    "expected": 1.55,
+    "graded": 68,
+    "expected": 1.75,
     "actual": 2
    },
    "Champions League Tue": {
-    "graded": 44,
-    "expected": 1.1,
+    "graded": 48,
+    "expected": 1.2,
     "actual": 2
    },
    "Champions League Wed": {
-    "graded": 32,
-    "expected": 0.8,
+    "graded": 40,
+    "expected": 1.0,
     "actual": 0
    }
   },
   "closing": {
-   "legs": 1200,
-   "close": 614,
-   "pending": 0,
-   "last_pull": 586,
-   "avg_clv": -0.0422,
-   "avg_clv_close": -0.0422
+   "legs": 1289,
+   "close": 623,
+   "pending": 1,
+   "last_pull": 665,
+   "avg_clv": -0.0424,
+   "avg_clv_close": -0.0421
   }
  },
  "slips": [
@@ -27256,6 +27256,1858 @@
      ]
     }
    ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 3,
+   "chance": 0.03436994511792081,
+   "odds": 25.08,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "7b643abf36a551631acaae1f1a8e01f6",
+     "name": "Lazio v Atalanta BC",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4853,
+     "odds": 2.0,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-06T14:00:00+00:00",
+     "pull_chance": 0.4853,
+     "pull_clv": -0.0294,
+     "close_chance": 0.5006,
+     "clv": 0.0012,
+     "close_source": "close:betfair",
+     "close_odds": 1.99,
+     "xg": [
+      1.1,
+      1.98
+     ]
+    },
+    {
+     "match": "b3ecf4f05571a5c613459857c9b3f7b0",
+     "name": "CA Osasuna v Elche CF",
+     "competition": "La Liga",
+     "code": "2",
+     "chance": 0.2463,
+     "odds": 3.8,
+     "won": false,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-06T13:00:00+00:00",
+     "pull_chance": 0.2463,
+     "pull_clv": -0.0641,
+     "close_chance": 0.207,
+     "clv": -0.2134,
+     "close_source": "close:betfair",
+     "close_odds": 4.8,
+     "xg": [
+      1.59,
+      1.32
+     ]
+    },
+    {
+     "match": "47bfe91f9fbf172b58a05ba2416f2f32",
+     "name": "Elche CF v Sevilla",
+     "competition": "La Liga",
+     "code": "1",
+     "chance": 0.2875,
+     "odds": 3.3,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-11T20:00:00+00:00",
+     "pull_chance": 0.2347,
+     "pull_clv": -0.2255,
+     "close_chance": 0.2347,
+     "clv": -0.2255,
+     "close_source": "pending"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Champions League Tue|25",
+   "name": "Champions League Tue",
+   "target": 25,
+   "legs": 5,
+   "chance": 0.03370904890696658,
+   "odds": 25.004011604000002,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "85c1782488b30523109ebc391efbd6b0",
+     "name": "Viking FK v Feyenoord",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3935,
+     "odds": 2.42,
+     "won": false,
+     "score": "3-2",
+     "half": "2-1",
+     "kickoff": "2026-12-08T17:45:00+00:00",
+     "pull_chance": 0.3935,
+     "pull_clv": -0.0477,
+     "close_chance": 0.3935,
+     "clv": -0.0477,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "9aeb221243f84003c1857479e76c7c09",
+     "name": "AEK Athens v Galatasaray",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3685,
+     "odds": 2.6,
+     "won": false,
+     "score": "3-3",
+     "half": "1-1",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.3685,
+     "pull_clv": -0.0419,
+     "close_chance": 0.3685,
+     "clv": -0.0419,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "c9c3058395e023c35505d79c505f7c23",
+     "name": "AS Roma v Sporting Lisbon",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.6188,
+     "odds": 1.58,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.6188,
+     "pull_clv": -0.0223,
+     "close_chance": 0.6188,
+     "clv": -0.0223,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "c37eddcccf96c6e365db48d92361243e",
+     "name": "Aston Villa v Paris Saint Germain",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.5189,
+     "odds": 1.87,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.5189,
+     "pull_clv": -0.0297,
+     "close_chance": 0.5189,
+     "clv": -0.0297,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "afc6d69dfe736e86d3cab235f91c2c27",
+     "name": "Manchester United v RB Leipzig",
+     "competition": "Champions League",
+     "code": "O25",
+     "chance": 0.7239,
+     "odds": 1.3450000000000002,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.7239,
+     "pull_clv": -0.0264,
+     "close_chance": 0.7239,
+     "clv": -0.0264,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Champions League Tue|30",
+   "name": "Champions League Tue",
+   "target": 30,
+   "legs": 5,
+   "chance": 0.028017381905606237,
+   "odds": 30.036399178500005,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "85c1782488b30523109ebc391efbd6b0",
+     "name": "Viking FK v Feyenoord",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.3689,
+     "odds": 2.5949999999999998,
+     "won": true,
+     "score": "3-2",
+     "half": "2-1",
+     "kickoff": "2026-12-08T17:45:00+00:00",
+     "pull_chance": 0.3689,
+     "pull_clv": -0.0427,
+     "close_chance": 0.3689,
+     "clv": -0.0427,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "9aeb221243f84003c1857479e76c7c09",
+     "name": "AEK Athens v Galatasaray",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3685,
+     "odds": 2.6,
+     "won": false,
+     "score": "3-3",
+     "half": "1-1",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.3685,
+     "pull_clv": -0.0419,
+     "close_chance": 0.3685,
+     "clv": -0.0419,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "c37eddcccf96c6e365db48d92361243e",
+     "name": "Aston Villa v Paris Saint Germain",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.5189,
+     "odds": 1.87,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.5189,
+     "pull_clv": -0.0297,
+     "close_chance": 0.5189,
+     "clv": -0.0297,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "afc6d69dfe736e86d3cab235f91c2c27",
+     "name": "Manchester United v RB Leipzig",
+     "competition": "Champions League",
+     "code": "O25",
+     "chance": 0.7239,
+     "odds": 1.3450000000000002,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.7239,
+     "pull_clv": -0.0264,
+     "close_chance": 0.7239,
+     "clv": -0.0264,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "be2b45def43d95fa2344420b4290e22c",
+     "name": "Napoli v Club Brugge",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.5487,
+     "odds": 1.77,
+     "won": true,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.5487,
+     "pull_clv": -0.0288,
+     "close_chance": 0.5487,
+     "clv": -0.0288,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Champions League Tue|40",
+   "name": "Champions League Tue",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.02048307772312988,
+   "odds": 40.374048,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "85c1782488b30523109ebc391efbd6b0",
+     "name": "Viking FK v Feyenoord",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.3689,
+     "odds": 2.5949999999999998,
+     "won": true,
+     "score": "3-2",
+     "half": "2-1",
+     "kickoff": "2026-12-08T17:45:00+00:00",
+     "pull_chance": 0.3689,
+     "pull_clv": -0.0427,
+     "close_chance": 0.3689,
+     "clv": -0.0427,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "9aeb221243f84003c1857479e76c7c09",
+     "name": "AEK Athens v Galatasaray",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3685,
+     "odds": 2.6,
+     "won": false,
+     "score": "3-3",
+     "half": "1-1",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.3685,
+     "pull_clv": -0.0419,
+     "close_chance": 0.3685,
+     "clv": -0.0419,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "c37eddcccf96c6e365db48d92361243e",
+     "name": "Aston Villa v Paris Saint Germain",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.5189,
+     "odds": 1.87,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.5189,
+     "pull_clv": -0.0297,
+     "close_chance": 0.5189,
+     "clv": -0.0297,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "afc6d69dfe736e86d3cab235f91c2c27",
+     "name": "Manchester United v RB Leipzig",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.2904,
+     "odds": 3.2,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.2904,
+     "pull_clv": -0.0707,
+     "close_chance": 0.2904,
+     "clv": -0.0707,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Champions League Tue|50",
+   "name": "Champions League Tue",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.016392264387705212,
+   "odds": 50.3413911,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "85c1782488b30523109ebc391efbd6b0",
+     "name": "Viking FK v Feyenoord",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.3689,
+     "odds": 2.5949999999999998,
+     "won": true,
+     "score": "3-2",
+     "half": "2-1",
+     "kickoff": "2026-12-08T17:45:00+00:00",
+     "pull_chance": 0.3689,
+     "pull_clv": -0.0427,
+     "close_chance": 0.3689,
+     "clv": -0.0427,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "9aeb221243f84003c1857479e76c7c09",
+     "name": "AEK Athens v Galatasaray",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3685,
+     "odds": 2.6,
+     "won": false,
+     "score": "3-3",
+     "half": "1-1",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.3685,
+     "pull_clv": -0.0419,
+     "close_chance": 0.3685,
+     "clv": -0.0419,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "c37eddcccf96c6e365db48d92361243e",
+     "name": "Aston Villa v Paris Saint Germain",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.5189,
+     "odds": 1.87,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.5189,
+     "pull_clv": -0.0297,
+     "close_chance": 0.5189,
+     "clv": -0.0297,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "be2b45def43d95fa2344420b4290e22c",
+     "name": "Napoli v Club Brugge",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.2324,
+     "odds": 3.99,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.2324,
+     "pull_clv": -0.0727,
+     "close_chance": 0.2324,
+     "clv": -0.0727,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Champions League Wed|25",
+   "name": "Champions League Wed",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.03410769889479782,
+   "odds": 25.014193125000002,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3237,
+     "odds": 2.95,
+     "won": true,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3146,
+     "pull_clv": -0.0719,
+     "close_chance": 0.3146,
+     "clv": -0.0719,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3766,
+     "odds": 2.55,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3683,
+     "pull_clv": -0.0608,
+     "close_chance": 0.3683,
+     "clv": -0.0608,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4079,
+     "odds": 2.35,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4138,
+     "pull_clv": -0.0276,
+     "close_chance": 0.4138,
+     "clv": -0.0276,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "30e99708798a975dc6d3c7ae8f72062f",
+     "name": "PSV Eindhoven v Atlético Madrid",
+     "competition": "Champions League",
+     "code": "O25",
+     "chance": 0.6859,
+     "odds": 1.415,
+     "won": false,
+     "score": "1-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.6711,
+     "pull_clv": -0.0504,
+     "close_chance": 0.6711,
+     "clv": -0.0504,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Champions League Wed|30",
+   "name": "Champions League Wed",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028284830877306325,
+   "odds": 30.22916625,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3237,
+     "odds": 2.95,
+     "won": true,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3146,
+     "pull_clv": -0.0719,
+     "close_chance": 0.3146,
+     "clv": -0.0719,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3766,
+     "odds": 2.55,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3683,
+     "pull_clv": -0.0608,
+     "close_chance": 0.3683,
+     "clv": -0.0608,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4079,
+     "odds": 2.35,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4138,
+     "pull_clv": -0.0276,
+     "close_chance": 0.4138,
+     "clv": -0.0276,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "2de9daab886f1298c62e23c7439b5a81",
+     "name": "VfB Stuttgart v Lille",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.5688,
+     "odds": 1.71,
+     "won": false,
+     "score": "0-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.5091,
+     "pull_clv": -0.1294,
+     "close_chance": 0.5091,
+     "clv": -0.1294,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Champions League Wed|40",
+   "name": "Champions League Wed",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.020899087033737707,
+   "odds": 40.181772262500004,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "02ef18ded1d7ed2c53c83802f1b260a4",
+     "name": "ŠK Slovan Bratislava v Shakhtar Donetsk",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.5946,
+     "odds": 1.635,
+     "won": true,
+     "score": "0-3",
+     "half": "0-1",
+     "kickoff": "2026-12-09T17:45:00+00:00",
+     "pull_chance": 0.5957,
+     "pull_clv": -0.026,
+     "close_chance": 0.5957,
+     "clv": -0.026,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3237,
+     "odds": 2.95,
+     "won": true,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3146,
+     "pull_clv": -0.0719,
+     "close_chance": 0.3146,
+     "clv": -0.0719,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3766,
+     "odds": 2.55,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3683,
+     "pull_clv": -0.0608,
+     "close_chance": 0.3683,
+     "clv": -0.0608,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "d4ac366d8f949adc772695474ea5487e",
+     "name": "Liverpool v Porto",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.6614,
+     "odds": 1.4849999999999999,
+     "won": false,
+     "score": "1-2",
+     "half": "0-0",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.6581,
+     "pull_clv": -0.0227,
+     "close_chance": 0.6581,
+     "clv": -0.0227,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+     "name": "RC Lens v Bodø/Glimt",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.4359,
+     "odds": 2.2,
+     "won": true,
+     "score": "4-0",
+     "half": "2-0",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4042,
+     "pull_clv": -0.1108,
+     "close_chance": 0.4042,
+     "clv": -0.1108,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|Champions League Wed|50",
+   "name": "Champions League Wed",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.016526131569267574,
+   "odds": 50.5512,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "8742d72bd33f03a724809542a766f7d4",
+     "name": "Real Betis v Como",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3985,
+     "odds": 2.4000000000000004,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-09T17:45:00+00:00",
+     "pull_chance": 0.3818,
+     "pull_clv": -0.0837,
+     "close_chance": 0.3818,
+     "clv": -0.0837,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3237,
+     "odds": 2.95,
+     "won": true,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3146,
+     "pull_clv": -0.0719,
+     "close_chance": 0.3146,
+     "clv": -0.0719,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3766,
+     "odds": 2.55,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3683,
+     "pull_clv": -0.0608,
+     "close_chance": 0.3683,
+     "clv": -0.0608,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.3402,
+     "odds": 2.8,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3365,
+     "pull_clv": -0.0578,
+     "close_chance": 0.3365,
+     "clv": -0.0578,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|All competitions|25",
+   "name": "All competitions",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.03443247759154069,
+   "odds": 25.106152499999997,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "04d179c8e39e54b01cb2a4477a92b5f5",
+     "name": "Chelsea v Liverpool",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4747,
+     "odds": 2.04,
+     "won": false,
+     "score": "3-0",
+     "half": "1-0",
+     "kickoff": "2026-12-05T12:30:00+00:00",
+     "pull_chance": 0.4747,
+     "pull_clv": -0.0316,
+     "close_chance": 0.4749,
+     "clv": -0.0312,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      2.76,
+      0.65
+     ]
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3766,
+     "odds": 2.55,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3683,
+     "pull_clv": -0.0608,
+     "close_chance": 0.3683,
+     "clv": -0.0608,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "d4ac366d8f949adc772695474ea5487e",
+     "name": "Liverpool v Porto",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.6614,
+     "odds": 1.4849999999999999,
+     "won": false,
+     "score": "1-2",
+     "half": "0-0",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.6581,
+     "pull_clv": -0.0227,
+     "close_chance": 0.6581,
+     "clv": -0.0227,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "41c7087b2fc732932a7f4fb1fbe9c949",
+     "name": "Lyon v Union Saint-Gilloise",
+     "competition": "Europa League",
+     "code": "2",
+     "chance": 0.2912,
+     "odds": 3.25,
+     "won": false,
+     "score": "2-2",
+     "half": "1-1",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "pull_chance": 0.2995,
+     "pull_clv": -0.0266,
+     "close_chance": 0.2995,
+     "clv": -0.0266,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|All competitions|30",
+   "name": "All competitions",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028646724801982108,
+   "odds": 30.008580000000002,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "7b643abf36a551631acaae1f1a8e01f6",
+     "name": "Lazio v Atalanta BC",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4853,
+     "odds": 2.0,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-06T14:00:00+00:00",
+     "pull_chance": 0.4853,
+     "pull_clv": -0.0294,
+     "close_chance": 0.5006,
+     "clv": 0.0012,
+     "close_source": "close:betfair",
+     "close_odds": 1.99,
+     "xg": [
+      1.1,
+      1.98
+     ]
+    },
+    {
+     "match": "cd691e8b28d5b604d02299341205b52c",
+     "name": "Tottenham Hotspur v Arsenal",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4944,
+     "odds": 1.96,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-06T16:30:00+00:00",
+     "pull_chance": 0.4944,
+     "pull_clv": -0.031,
+     "close_chance": 0.5024,
+     "clv": -0.0153,
+     "close_source": "close:betfair",
+     "close_odds": 1.98,
+     "xg": [
+      1.51,
+      0.92
+     ]
+    },
+    {
+     "match": "85c1782488b30523109ebc391efbd6b0",
+     "name": "Viking FK v Feyenoord",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.3689,
+     "odds": 2.5949999999999998,
+     "won": true,
+     "score": "3-2",
+     "half": "2-1",
+     "kickoff": "2026-12-08T17:45:00+00:00",
+     "pull_chance": 0.3689,
+     "pull_clv": -0.0427,
+     "close_chance": 0.3689,
+     "clv": -0.0427,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3237,
+     "odds": 2.95,
+     "won": true,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3146,
+     "pull_clv": -0.0719,
+     "close_chance": 0.3146,
+     "clv": -0.0719,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|All competitions|40",
+   "name": "All competitions",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.021225319222774167,
+   "odds": 40.005658000000004,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "7b643abf36a551631acaae1f1a8e01f6",
+     "name": "Lazio v Atalanta BC",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4853,
+     "odds": 2.0,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-06T14:00:00+00:00",
+     "pull_chance": 0.4853,
+     "pull_clv": -0.0294,
+     "close_chance": 0.5006,
+     "clv": 0.0012,
+     "close_source": "close:betfair",
+     "close_odds": 1.99,
+     "xg": [
+      1.1,
+      1.98
+     ]
+    },
+    {
+     "match": "cd691e8b28d5b604d02299341205b52c",
+     "name": "Tottenham Hotspur v Arsenal",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4944,
+     "odds": 1.96,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-06T16:30:00+00:00",
+     "pull_chance": 0.4944,
+     "pull_clv": -0.031,
+     "close_chance": 0.5024,
+     "clv": -0.0153,
+     "close_source": "close:betfair",
+     "close_odds": 1.98,
+     "xg": [
+      1.51,
+      0.92
+     ]
+    },
+    {
+     "match": "c37eddcccf96c6e365db48d92361243e",
+     "name": "Aston Villa v Paris Saint Germain",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.5189,
+     "odds": 1.87,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.5189,
+     "pull_clv": -0.0297,
+     "close_chance": 0.5189,
+     "clv": -0.0297,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3237,
+     "odds": 2.95,
+     "won": true,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3146,
+     "pull_clv": -0.0719,
+     "close_chance": 0.3146,
+     "clv": -0.0719,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "53e8fe5cddc0274fa5b093aa1c31b239",
+     "name": "AC Milan v Sunderland",
+     "competition": "Europa League",
+     "code": "1",
+     "chance": 0.5267,
+     "odds": 1.85,
+     "won": true,
+     "score": "3-0",
+     "half": "3-0",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "pull_chance": 0.5503,
+     "pull_clv": 0.0181,
+     "close_chance": 0.5503,
+     "clv": 0.0181,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04T17:34:05.933878+00:00|All competitions|50",
+   "name": "All competitions",
+   "target": 50,
+   "legs": 5,
+   "chance": 0.016843502933176623,
+   "odds": 50.043240000000004,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "04d179c8e39e54b01cb2a4477a92b5f5",
+     "name": "Chelsea v Liverpool",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4747,
+     "odds": 2.04,
+     "won": false,
+     "score": "3-0",
+     "half": "1-0",
+     "kickoff": "2026-12-05T12:30:00+00:00",
+     "pull_chance": 0.4747,
+     "pull_clv": -0.0316,
+     "close_chance": 0.4749,
+     "clv": -0.0312,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      2.76,
+      0.65
+     ]
+    },
+    {
+     "match": "7b643abf36a551631acaae1f1a8e01f6",
+     "name": "Lazio v Atalanta BC",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4853,
+     "odds": 2.0,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-06T14:00:00+00:00",
+     "pull_chance": 0.4853,
+     "pull_clv": -0.0294,
+     "close_chance": 0.5006,
+     "clv": 0.0012,
+     "close_source": "close:betfair",
+     "close_odds": 1.99,
+     "xg": [
+      1.1,
+      1.98
+     ]
+    },
+    {
+     "match": "9aeb221243f84003c1857479e76c7c09",
+     "name": "AEK Athens v Galatasaray",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3685,
+     "odds": 2.6,
+     "won": false,
+     "score": "3-3",
+     "half": "1-1",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "pull_chance": 0.3685,
+     "pull_clv": -0.0419,
+     "close_chance": 0.3685,
+     "clv": -0.0419,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3766,
+     "odds": 2.55,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3683,
+     "pull_clv": -0.0608,
+     "close_chance": 0.3683,
+     "clv": -0.0608,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "53e8fe5cddc0274fa5b093aa1c31b239",
+     "name": "AC Milan v Sunderland",
+     "competition": "Europa League",
+     "code": "1",
+     "chance": 0.5267,
+     "odds": 1.85,
+     "won": true,
+     "score": "3-0",
+     "half": "3-0",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "pull_chance": 0.5503,
+     "pull_clv": 0.0181,
+     "close_chance": 0.5503,
+     "clv": 0.0181,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Champions League Wed|25",
+   "name": "Champions League Wed",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.034382858766493156,
+   "odds": 25.0704475875,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4138,
+     "odds": 2.33,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4138,
+     "pull_clv": -0.0358,
+     "close_chance": 0.4138,
+     "clv": -0.0358,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "d4ac366d8f949adc772695474ea5487e",
+     "name": "Liverpool v Porto",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.6581,
+     "odds": 1.49,
+     "won": false,
+     "score": "1-2",
+     "half": "0-0",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.6581,
+     "pull_clv": -0.0194,
+     "close_chance": 0.6581,
+     "clv": -0.0194,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "30e99708798a975dc6d3c7ae8f72062f",
+     "name": "PSV Eindhoven v Atlético Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4924,
+     "odds": 1.9649999999999999,
+     "won": false,
+     "score": "1-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4924,
+     "pull_clv": -0.0324,
+     "close_chance": 0.4924,
+     "clv": -0.0324,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "2de9daab886f1298c62e23c7439b5a81",
+     "name": "VfB Stuttgart v Lille",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.2564,
+     "odds": 3.675,
+     "won": true,
+     "score": "0-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.2564,
+     "pull_clv": -0.0577,
+     "close_chance": 0.2564,
+     "clv": -0.0577,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Champions League Wed|30",
+   "name": "Champions League Wed",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.02840919919261732,
+   "odds": 30.069019500000003,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "X",
+     "chance": 0.2381,
+     "odds": 3.95,
+     "won": false,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.2381,
+     "pull_clv": -0.0595,
+     "close_chance": 0.2381,
+     "clv": -0.0595,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3683,
+     "odds": 2.6,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3683,
+     "pull_clv": -0.0424,
+     "close_chance": 0.3683,
+     "clv": -0.0424,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "d4ac366d8f949adc772695474ea5487e",
+     "name": "Liverpool v Porto",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.6581,
+     "odds": 1.49,
+     "won": false,
+     "score": "1-2",
+     "half": "0-0",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.6581,
+     "pull_clv": -0.0194,
+     "close_chance": 0.6581,
+     "clv": -0.0194,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "30e99708798a975dc6d3c7ae8f72062f",
+     "name": "PSV Eindhoven v Atlético Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4924,
+     "odds": 1.9649999999999999,
+     "won": false,
+     "score": "1-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4924,
+     "pull_clv": -0.0324,
+     "close_chance": 0.4924,
+     "clv": -0.0324,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Champions League Wed|40",
+   "name": "Champions League Wed",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.02094739014722866,
+   "odds": 40.165287750000005,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "8742d72bd33f03a724809542a766f7d4",
+     "name": "Real Betis v Como",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.371,
+     "odds": 2.575,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-09T17:45:00+00:00",
+     "pull_chance": 0.371,
+     "pull_clv": -0.0447,
+     "close_chance": 0.371,
+     "clv": -0.0447,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.4473,
+     "odds": 2.16,
+     "won": false,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4473,
+     "pull_clv": -0.0338,
+     "close_chance": 0.4473,
+     "clv": -0.0338,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "30e99708798a975dc6d3c7ae8f72062f",
+     "name": "PSV Eindhoven v Atlético Madrid",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4924,
+     "odds": 1.9649999999999999,
+     "won": false,
+     "score": "1-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4924,
+     "pull_clv": -0.0324,
+     "close_chance": 0.4924,
+     "clv": -0.0324,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "2de9daab886f1298c62e23c7439b5a81",
+     "name": "VfB Stuttgart v Lille",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.2564,
+     "odds": 3.675,
+     "won": true,
+     "score": "0-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.2564,
+     "pull_clv": -0.0577,
+     "close_chance": 0.2564,
+     "clv": -0.0577,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Champions League Wed|50",
+   "name": "Champions League Wed",
+   "target": 50,
+   "legs": 5,
+   "chance": 0.016644999840975297,
+   "odds": 50.20494804000002,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "8742d72bd33f03a724809542a766f7d4",
+     "name": "Real Betis v Como",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.371,
+     "odds": 2.575,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-09T17:45:00+00:00",
+     "pull_chance": 0.371,
+     "pull_clv": -0.0447,
+     "close_chance": 0.371,
+     "clv": -0.0447,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.4473,
+     "odds": 2.16,
+     "won": false,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4473,
+     "pull_clv": -0.0338,
+     "close_chance": 0.4473,
+     "clv": -0.0338,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.3683,
+     "odds": 2.6,
+     "won": false,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3683,
+     "pull_clv": -0.0424,
+     "close_chance": 0.3683,
+     "clv": -0.0424,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4138,
+     "odds": 2.33,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4138,
+     "pull_clv": -0.0358,
+     "close_chance": 0.4138,
+     "clv": -0.0358,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "d4ac366d8f949adc772695474ea5487e",
+     "name": "Liverpool v Porto",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.6581,
+     "odds": 1.49,
+     "won": false,
+     "score": "1-2",
+     "half": "0-0",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.6581,
+     "pull_clv": -0.0194,
+     "close_chance": 0.6581,
+     "clv": -0.0194,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|All competitions|25",
+   "name": "All competitions",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.03438567119760399,
+   "odds": 25.164,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.4473,
+     "odds": 2.16,
+     "won": false,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4473,
+     "pull_clv": -0.0338,
+     "close_chance": 0.4473,
+     "clv": -0.0338,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "035ff956c73ea2a9700fef5aaa880268",
+     "name": "Borussia Dortmund v Inter Milan",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.3831,
+     "odds": 2.5,
+     "won": true,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.3831,
+     "pull_clv": -0.0423,
+     "close_chance": 0.3831,
+     "clv": -0.0423,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4138,
+     "odds": 2.33,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4138,
+     "pull_clv": -0.0358,
+     "close_chance": 0.4138,
+     "clv": -0.0358,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "a2614561a38a29c8859dcae8f942833f",
+     "name": "Sint Truiden v Ajax",
+     "competition": "Conference League",
+     "code": "2",
+     "chance": 0.4849,
+     "odds": 2.0,
+     "won": false,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "pull_chance": 0.4849,
+     "pull_clv": -0.0302,
+     "close_chance": 0.4849,
+     "clv": -0.0302,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|All competitions|30",
+   "name": "All competitions",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.02845377313600148,
+   "odds": 30.18748,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "02ef18ded1d7ed2c53c83802f1b260a4",
+     "name": "ŠK Slovan Bratislava v Shakhtar Donetsk",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.5957,
+     "odds": 1.64,
+     "won": true,
+     "score": "0-3",
+     "half": "0-1",
+     "kickoff": "2026-12-09T17:45:00+00:00",
+     "pull_chance": 0.5957,
+     "pull_clv": -0.0231,
+     "close_chance": 0.5957,
+     "clv": -0.0231,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "X",
+     "chance": 0.2381,
+     "odds": 3.95,
+     "won": false,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.2381,
+     "pull_clv": -0.0595,
+     "close_chance": 0.2381,
+     "clv": -0.0595,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4138,
+     "odds": 2.33,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4138,
+     "pull_clv": -0.0358,
+     "close_chance": 0.4138,
+     "clv": -0.0358,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "a2614561a38a29c8859dcae8f942833f",
+     "name": "Sint Truiden v Ajax",
+     "competition": "Conference League",
+     "code": "2",
+     "chance": 0.4849,
+     "odds": 2.0,
+     "won": false,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "pull_chance": 0.4849,
+     "pull_clv": -0.0302,
+     "close_chance": 0.4849,
+     "clv": -0.0302,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|All competitions|40",
+   "name": "All competitions",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.021137601719971106,
+   "odds": 40.12726,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "X",
+     "chance": 0.2381,
+     "odds": 3.95,
+     "won": false,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.2381,
+     "pull_clv": -0.0595,
+     "close_chance": 0.2381,
+     "clv": -0.0595,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4138,
+     "odds": 2.33,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4138,
+     "pull_clv": -0.0358,
+     "close_chance": 0.4138,
+     "clv": -0.0358,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "b6223a8630a2bb549b8b0b92db3a673d",
+     "name": "Omonoia FC v Celtic",
+     "competition": "Europa League",
+     "code": "2",
+     "chance": 0.4425,
+     "odds": 2.18,
+     "won": true,
+     "score": "2-3",
+     "half": "2-1",
+     "kickoff": "2026-12-10T17:45:00+00:00",
+     "pull_chance": 0.4425,
+     "pull_clv": -0.0353,
+     "close_chance": 0.4425,
+     "clv": -0.0353,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "a2614561a38a29c8859dcae8f942833f",
+     "name": "Sint Truiden v Ajax",
+     "competition": "Conference League",
+     "code": "2",
+     "chance": 0.4849,
+     "odds": 2.0,
+     "won": false,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "pull_chance": 0.4849,
+     "pull_clv": -0.0302,
+     "close_chance": 0.4849,
+     "clv": -0.0302,
+     "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|All competitions|50",
+   "name": "All competitions",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.016623863769051436,
+   "odds": 50.396065125,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-12T01:14:49.544063+00:00",
+   "leg_results": [
+    {
+     "match": "90941f0ac4b961cf3e119d5dce65ccfa",
+     "name": "Arsenal v Real Madrid",
+     "competition": "Champions League",
+     "code": "X",
+     "chance": 0.2381,
+     "odds": 3.95,
+     "won": false,
+     "score": "2-4",
+     "half": "2-4",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.2381,
+     "pull_clv": -0.0595,
+     "close_chance": 0.2381,
+     "clv": -0.0595,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "1acb765b628f5ee04071df556d5fe842",
+     "name": "LASK v Fenerbahce",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.4138,
+     "odds": 2.33,
+     "won": false,
+     "score": "2-2",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.4138,
+     "pull_clv": -0.0358,
+     "close_chance": 0.4138,
+     "clv": -0.0358,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "d4ac366d8f949adc772695474ea5487e",
+     "name": "Liverpool v Porto",
+     "competition": "Champions League",
+     "code": "1",
+     "chance": 0.6581,
+     "odds": 1.49,
+     "won": false,
+     "score": "1-2",
+     "half": "0-0",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.6581,
+     "pull_clv": -0.0194,
+     "close_chance": 0.6581,
+     "clv": -0.0194,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "2de9daab886f1298c62e23c7439b5a81",
+     "name": "VfB Stuttgart v Lille",
+     "competition": "Champions League",
+     "code": "2",
+     "chance": 0.2564,
+     "odds": 3.675,
+     "won": true,
+     "score": "0-1",
+     "half": "0-1",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "pull_chance": 0.2564,
+     "pull_clv": -0.0577,
+     "close_chance": 0.2564,
+     "clv": -0.0577,
+     "close_source": "last_pull"
+    }
+   ]
   }
  ],
  "timelines": {
@@ -34207,6 +36059,491 @@
     [
      "a",
      87
+    ]
+   ],
+   "reds": []
+  },
+  "1b63a3566be0565c98f62582f98a34e3": {
+   "ko": "2026-12-11T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    2,
+    3
+   ],
+   "goals": [
+    [
+     "a",
+     3
+    ],
+    [
+     "a",
+     10
+    ],
+    [
+     "h",
+     32
+    ],
+    [
+     "h",
+     75
+    ],
+    [
+     "a",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "47bfe91f9fbf172b58a05ba2416f2f32": {
+   "ko": "2026-12-11T20:00:00+00:00",
+   "comp": "La Liga",
+   "ft": [
+    0,
+    0
+   ],
+   "goals": [],
+   "reds": []
+  },
+  "9aeb221243f84003c1857479e76c7c09": {
+   "ko": "2026-12-08T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    3,
+    3
+   ],
+   "goals": [
+    [
+     "h",
+     25
+    ],
+    [
+     "a",
+     41
+    ],
+    [
+     "a",
+     49
+    ],
+    [
+     "h",
+     66
+    ],
+    [
+     "a",
+     69
+    ],
+    [
+     "h",
+     90
+    ]
+   ],
+   "reds": [
+    [
+     "h",
+     90
+    ],
+    [
+     "a",
+     90
+    ]
+   ]
+  },
+  "c9c3058395e023c35505d79c505f7c23": {
+   "ko": "2026-12-08T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    0,
+    0
+   ],
+   "goals": [],
+   "reds": []
+  },
+  "c37eddcccf96c6e365db48d92361243e": {
+   "ko": "2026-12-08T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    1,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     35
+    ],
+    [
+     "a",
+     88
+    ]
+   ],
+   "reds": []
+  },
+  "afc6d69dfe736e86d3cab235f91c2c27": {
+   "ko": "2026-12-08T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    1,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     33
+    ],
+    [
+     "a",
+     63
+    ]
+   ],
+   "reds": []
+  },
+  "be2b45def43d95fa2344420b4290e22c": {
+   "ko": "2026-12-08T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     10
+    ],
+    [
+     "a",
+     36
+    ],
+    [
+     "h",
+     81
+    ]
+   ],
+   "reds": []
+  },
+  "8742d72bd33f03a724809542a766f7d4": {
+   "ko": "2026-12-09T17:45:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    0,
+    0
+   ],
+   "goals": [],
+   "reds": []
+  },
+  "02ef18ded1d7ed2c53c83802f1b260a4": {
+   "ko": "2026-12-09T17:45:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    0,
+    3
+   ],
+   "goals": [
+    [
+     "a",
+     4
+    ],
+    [
+     "a",
+     55
+    ],
+    [
+     "a",
+     59
+    ]
+   ],
+   "reds": []
+  },
+  "90941f0ac4b961cf3e119d5dce65ccfa": {
+   "ko": "2026-12-09T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    2,
+    4
+   ],
+   "goals": [
+    [
+     "a",
+     2
+    ],
+    [
+     "a",
+     4
+    ],
+    [
+     "h",
+     13
+    ],
+    [
+     "a",
+     19
+    ],
+    [
+     "h",
+     38
+    ],
+    [
+     "a",
+     45
+    ]
+   ],
+   "reds": []
+  },
+  "035ff956c73ea2a9700fef5aaa880268": {
+   "ko": "2026-12-09T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     44
+    ],
+    [
+     "h",
+     63
+    ],
+    [
+     "h",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "1acb765b628f5ee04071df556d5fe842": {
+   "ko": "2026-12-09T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    2,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     26
+    ],
+    [
+     "h",
+     58
+    ],
+    [
+     "a",
+     76
+    ],
+    [
+     "h",
+     83
+    ]
+   ],
+   "reds": []
+  },
+  "d4ac366d8f949adc772695474ea5487e": {
+   "ko": "2026-12-09T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    1,
+    2
+   ],
+   "goals": [
+    [
+     "h",
+     60
+    ],
+    [
+     "a",
+     80
+    ],
+    [
+     "a",
+     89
+    ]
+   ],
+   "reds": []
+  },
+  "30e99708798a975dc6d3c7ae8f72062f": {
+   "ko": "2026-12-09T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    1,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     20
+    ],
+    [
+     "h",
+     85
+    ]
+   ],
+   "reds": []
+  },
+  "a0b196dc9126e2ff5b24e07f0b7cbad1": {
+   "ko": "2026-12-09T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    4,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     20
+    ],
+    [
+     "h",
+     34
+    ],
+    [
+     "h",
+     61
+    ],
+    [
+     "h",
+     68
+    ]
+   ],
+   "reds": []
+  },
+  "2de9daab886f1298c62e23c7439b5a81": {
+   "ko": "2026-12-09T20:00:00+00:00",
+   "comp": "Champions League",
+   "ft": [
+    0,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     3
+    ]
+   ],
+   "reds": []
+  },
+  "53e8fe5cddc0274fa5b093aa1c31b239": {
+   "ko": "2026-12-10T20:00:00+00:00",
+   "comp": "Europa League",
+   "ft": [
+    3,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     12
+    ],
+    [
+     "h",
+     34
+    ],
+    [
+     "h",
+     38
+    ]
+   ],
+   "reds": []
+  },
+  "41c7087b2fc732932a7f4fb1fbe9c949": {
+   "ko": "2026-12-10T20:00:00+00:00",
+   "comp": "Europa League",
+   "ft": [
+    2,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     22
+    ],
+    [
+     "h",
+     33
+    ],
+    [
+     "h",
+     62
+    ],
+    [
+     "a",
+     83
+    ]
+   ],
+   "reds": []
+  },
+  "b6223a8630a2bb549b8b0b92db3a673d": {
+   "ko": "2026-12-10T17:45:00+00:00",
+   "comp": "Europa League",
+   "ft": [
+    2,
+    3
+   ],
+   "goals": [
+    [
+     "h",
+     11
+    ],
+    [
+     "a",
+     23
+    ],
+    [
+     "h",
+     34
+    ],
+    [
+     "a",
+     48
+    ],
+    [
+     "a",
+     89
+    ]
+   ],
+   "reds": []
+  },
+  "dd58d91fd38ea068041fc37be366c5eb": {
+   "ko": "2026-12-11T19:30:00+00:00",
+   "comp": "Bundesliga",
+   "ft": [
+    1,
+    3
+   ],
+   "goals": [
+    [
+     "a",
+     10
+    ],
+    [
+     "a",
+     11
+    ],
+    [
+     "a",
+     45
+    ],
+    [
+     "h",
+     83
+    ]
+   ],
+   "reds": []
+  },
+  "a2614561a38a29c8859dcae8f942833f": {
+   "ko": "2026-12-10T20:00:00+00:00",
+   "comp": "Conference League",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     52
+    ],
+    [
+     "h",
+     82
     ]
    ],
    "reds": []
