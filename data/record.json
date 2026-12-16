@@ -1,7 +1,7 @@
 {
  "summary": {
-  "graded": 301,
-  "expected_hits": 7.48,
+  "graded": 319,
+  "expected_hits": 7.93,
   "actual_hits": 11,
   "by_name": {
    "National teams": {
@@ -10,18 +10,18 @@
     "actual": 0
    },
    "Serie A": {
-    "graded": 56,
-    "expected": 1.4,
+    "graded": 62,
+    "expected": 1.56,
     "actual": 5
    },
    "Top 5 leagues": {
-    "graded": 61,
-    "expected": 1.53,
+    "graded": 69,
+    "expected": 1.73,
     "actual": 2
    },
    "All competitions": {
-    "graded": 68,
-    "expected": 1.75,
+    "graded": 72,
+    "expected": 1.85,
     "actual": 2
    },
    "Champions League Tue": {
@@ -36,12 +36,12 @@
    }
   },
   "closing": {
-   "legs": 1289,
-   "close": 623,
-   "pending": 1,
-   "last_pull": 665,
-   "avg_clv": -0.0424,
-   "avg_clv_close": -0.0421
+   "legs": 1367,
+   "close": 701,
+   "pending": 0,
+   "last_pull": 666,
+   "avg_clv": -0.0429,
+   "avg_clv_close": -0.0434
   }
  },
  "slips": [
@@ -27326,9 +27326,14 @@
      "kickoff": "2026-12-11T20:00:00+00:00",
      "pull_chance": 0.2347,
      "pull_clv": -0.2255,
-     "close_chance": 0.2347,
-     "clv": -0.2255,
-     "close_source": "pending"
+     "close_chance": 0.2316,
+     "clv": -0.2357,
+     "close_source": "close:betfair",
+     "close_odds": 4.3,
+     "xg": [
+      0.94,
+      0.51
+     ]
     }
    ]
   },
@@ -29106,6 +29111,1969 @@
      "close_chance": 0.2564,
      "clv": -0.0577,
      "close_source": "last_pull"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Serie A|25",
+   "name": "Serie A",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.03258850328436107,
+   "odds": 25.0397658,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "56d607f7a2c1f59158ac8ebddcad0d49",
+     "name": "Lecce v Sassuolo",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3605,
+     "odds": 2.6100000000000003,
+     "won": true,
+     "score": "0-1",
+     "half": "0-1",
+     "kickoff": "2026-12-12T17:00:00+00:00",
+     "pull_chance": 0.3639,
+     "pull_clv": -0.0502,
+     "close_chance": 0.3543,
+     "clv": -0.0753,
+     "close_source": "close:betfair",
+     "close_odds": 2.82,
+     "xg": [
+      0.79,
+      1.23
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4714,
+     "odds": 2.0300000000000002,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0491,
+     "close_chance": 0.4378,
+     "clv": -0.1113,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "39dfae8b536841370e74bd5579c9808b",
+     "name": "Napoli v AC Milan",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2748,
+     "odds": 3.4,
+     "won": true,
+     "score": "1-1",
+     "half": "0-0",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.2738,
+     "pull_clv": -0.0691,
+     "close_chance": 0.2725,
+     "clv": -0.0735,
+     "close_source": "close:betfair",
+     "close_odds": 3.65,
+     "xg": [
+      1.4,
+      0.69
+     ]
+    },
+    {
+     "match": "69e8360e54f526b39c6a48eb5082592d",
+     "name": "Juventus v Monza",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.698,
+     "odds": 1.39,
+     "won": false,
+     "score": "1-2",
+     "half": "1-0",
+     "kickoff": "2026-12-14T19:45:00+00:00",
+     "pull_chance": 0.6969,
+     "pull_clv": -0.0313,
+     "close_chance": 0.6985,
+     "clv": -0.0291,
+     "close_source": "close:betfair",
+     "close_odds": 1.43,
+     "xg": [
+      1.49,
+      0.16
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Serie A|30",
+   "name": "Serie A",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.026932240499615817,
+   "odds": 30.007904062500007,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "e7d99229906cb5415e41b96f3e1319bc",
+     "name": "Cagliari v Venezia",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2872,
+     "odds": 3.25,
+     "won": true,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T14:00:00+00:00",
+     "pull_chance": 0.2984,
+     "pull_clv": -0.0302,
+     "close_chance": 0.3057,
+     "clv": -0.0065,
+     "close_source": "close:betfair",
+     "close_odds": 3.25,
+     "xg": [
+      1.15,
+      0.44
+     ]
+    },
+    {
+     "match": "56d607f7a2c1f59158ac8ebddcad0d49",
+     "name": "Lecce v Sassuolo",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3605,
+     "odds": 2.6100000000000003,
+     "won": true,
+     "score": "0-1",
+     "half": "0-1",
+     "kickoff": "2026-12-12T17:00:00+00:00",
+     "pull_chance": 0.3639,
+     "pull_clv": -0.0502,
+     "close_chance": 0.3543,
+     "clv": -0.0753,
+     "close_source": "close:betfair",
+     "close_odds": 2.82,
+     "xg": [
+      0.79,
+      1.23
+     ]
+    },
+    {
+     "match": "2b8890e5bd604e0c0a81a306d2e26db5",
+     "name": "Como v Bologna",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.6207,
+     "odds": 1.5550000000000002,
+     "won": true,
+     "score": "2-1",
+     "half": "0-1",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.6113,
+     "pull_clv": -0.0494,
+     "close_chance": 0.5975,
+     "clv": -0.0709,
+     "close_source": "close:betfair",
+     "close_odds": 1.67,
+     "xg": [
+      1.32,
+      1.61
+     ]
+    },
+    {
+     "match": "39dfae8b536841370e74bd5579c9808b",
+     "name": "Napoli v AC Milan",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4191,
+     "odds": 2.275,
+     "won": false,
+     "score": "1-1",
+     "half": "0-0",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.4233,
+     "pull_clv": -0.037,
+     "close_chance": 0.4259,
+     "clv": -0.0311,
+     "close_source": "close:betfair",
+     "close_odds": 2.34,
+     "xg": [
+      1.4,
+      0.69
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Serie A|40",
+   "name": "Serie A",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.019928181337777802,
+   "odds": 40.37670000000001,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "e7d99229906cb5415e41b96f3e1319bc",
+     "name": "Cagliari v Venezia",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2872,
+     "odds": 3.25,
+     "won": true,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T14:00:00+00:00",
+     "pull_chance": 0.2984,
+     "pull_clv": -0.0302,
+     "close_chance": 0.3057,
+     "clv": -0.0065,
+     "close_source": "close:betfair",
+     "close_odds": 3.25,
+     "xg": [
+      1.15,
+      0.44
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4714,
+     "odds": 2.0300000000000002,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0491,
+     "close_chance": 0.4378,
+     "clv": -0.1113,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "39dfae8b536841370e74bd5579c9808b",
+     "name": "Napoli v AC Milan",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2748,
+     "odds": 3.4,
+     "won": true,
+     "score": "1-1",
+     "half": "0-0",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.2738,
+     "pull_clv": -0.0691,
+     "close_chance": 0.2725,
+     "clv": -0.0735,
+     "close_source": "close:betfair",
+     "close_odds": 3.65,
+     "xg": [
+      1.4,
+      0.69
+     ]
+    },
+    {
+     "match": "782e788027c3b83404872cc28710d661",
+     "name": "Atalanta BC v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5357,
+     "odds": 1.8,
+     "won": true,
+     "score": "3-0",
+     "half": "1-0",
+     "kickoff": "2026-12-14T17:30:00+00:00",
+     "pull_chance": 0.5357,
+     "pull_clv": -0.0357,
+     "close_chance": 0.5544,
+     "clv": -0.0021,
+     "close_source": "close:betfair",
+     "close_odds": 1.8,
+     "xg": [
+      2.89,
+      0.99
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Serie A|50",
+   "name": "Serie A",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.015832331380186294,
+   "odds": 50.04089999999999,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "1b63a3566be0565c98f62582f98a34e3",
+     "name": "Udinese v Frosinone",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2455,
+     "odds": 3.76,
+     "won": false,
+     "score": "2-3",
+     "half": "1-2",
+     "kickoff": "2026-12-11T19:45:00+00:00",
+     "pull_chance": 0.2486,
+     "pull_clv": -0.0653,
+     "close_chance": 0.2687,
+     "clv": 0.0103,
+     "close_source": "close:betfair",
+     "close_odds": 3.7,
+     "xg": [
+      1.17,
+      2.05
+     ]
+    },
+    {
+     "match": "e7d99229906cb5415e41b96f3e1319bc",
+     "name": "Cagliari v Venezia",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2872,
+     "odds": 3.25,
+     "won": true,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T14:00:00+00:00",
+     "pull_chance": 0.2984,
+     "pull_clv": -0.0302,
+     "close_chance": 0.3057,
+     "clv": -0.0065,
+     "close_source": "close:betfair",
+     "close_odds": 3.25,
+     "xg": [
+      1.15,
+      0.44
+     ]
+    },
+    {
+     "match": "39dfae8b536841370e74bd5579c9808b",
+     "name": "Napoli v AC Milan",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4191,
+     "odds": 2.275,
+     "won": false,
+     "score": "1-1",
+     "half": "0-0",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.4233,
+     "pull_clv": -0.037,
+     "close_chance": 0.4259,
+     "clv": -0.0311,
+     "close_source": "close:betfair",
+     "close_odds": 2.34,
+     "xg": [
+      1.4,
+      0.69
+     ]
+    },
+    {
+     "match": "782e788027c3b83404872cc28710d661",
+     "name": "Atalanta BC v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5357,
+     "odds": 1.8,
+     "won": true,
+     "score": "3-0",
+     "half": "1-0",
+     "kickoff": "2026-12-14T17:30:00+00:00",
+     "pull_chance": 0.5357,
+     "pull_clv": -0.0357,
+     "close_chance": 0.5544,
+     "clv": -0.0021,
+     "close_source": "close:betfair",
+     "close_odds": 1.8,
+     "xg": [
+      2.89,
+      0.99
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.033824082628124946,
+   "odds": 25.017299999999995,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "6531f078db2bf0b53d3ea3c067f0ea9d",
+     "name": "Liverpool v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.54,
+     "odds": 1.8,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4983,
+     "pull_clv": -0.1031,
+     "close_chance": 0.4848,
+     "clv": -0.1274,
+     "close_source": "close:betfair",
+     "close_odds": 2.06,
+     "xg": [
+      2.4,
+      1.16
+     ]
+    },
+    {
+     "match": "df7807df6be2c01cc46b590122c1cd7c",
+     "name": "Coventry City v Aston Villa",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2458,
+     "odds": 3.8,
+     "won": false,
+     "score": "0-6",
+     "half": "0-2",
+     "kickoff": "2026-12-13T16:30:00+00:00",
+     "pull_chance": 0.2589,
+     "pull_clv": -0.0162,
+     "close_chance": 0.2631,
+     "clv": -0.0002,
+     "close_source": "close:betfair",
+     "close_odds": 3.75,
+     "xg": [
+      0.87,
+      3.3
+     ]
+    },
+    {
+     "match": "3687b7421ae896a7d4f204ac3a424207",
+     "name": "Hull City v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5544,
+     "odds": 1.75,
+     "won": false,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-14T20:00:00+00:00",
+     "pull_chance": 0.5528,
+     "pull_clv": -0.0326,
+     "close_chance": 0.5362,
+     "clv": -0.0616,
+     "close_source": "close:betfair",
+     "close_odds": 1.86,
+     "xg": [
+      1.33,
+      1.72
+     ]
+    },
+    {
+     "match": "db66ca98c55cc867b1bec7b9522dd070",
+     "name": "Lyon v Marseille",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.4596,
+     "odds": 2.09,
+     "won": false,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.4431,
+     "pull_clv": -0.0739,
+     "close_chance": 0.4126,
+     "clv": -0.1377,
+     "close_source": "close:betfair",
+     "close_odds": 2.42,
+     "xg": [
+      1.18,
+      0.98
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Top 5 leagues|30",
+   "name": "Top 5 leagues",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.027737489482144054,
+   "odds": 30.174375,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "4ca33aecfb8b326b3972b8d72f3ee179",
+     "name": "Brighton and Hove Albion v Everton",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.589,
+     "odds": 1.65,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.5616,
+     "pull_clv": -0.0734,
+     "close_chance": 0.555,
+     "clv": -0.0842,
+     "close_source": "close:betfair",
+     "close_odds": 1.8,
+     "xg": [
+      2.05,
+      0.73
+     ]
+    },
+    {
+     "match": "df7807df6be2c01cc46b590122c1cd7c",
+     "name": "Coventry City v Aston Villa",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2458,
+     "odds": 3.8,
+     "won": false,
+     "score": "0-6",
+     "half": "0-2",
+     "kickoff": "2026-12-13T16:30:00+00:00",
+     "pull_chance": 0.2589,
+     "pull_clv": -0.0162,
+     "close_chance": 0.2631,
+     "clv": -0.0002,
+     "close_source": "close:betfair",
+     "close_odds": 3.75,
+     "xg": [
+      0.87,
+      3.3
+     ]
+    },
+    {
+     "match": "3687b7421ae896a7d4f204ac3a424207",
+     "name": "Hull City v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5544,
+     "odds": 1.75,
+     "won": false,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-14T20:00:00+00:00",
+     "pull_chance": 0.5528,
+     "pull_clv": -0.0326,
+     "close_chance": 0.5362,
+     "clv": -0.0616,
+     "close_source": "close:betfair",
+     "close_odds": 1.86,
+     "xg": [
+      1.33,
+      1.72
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3456,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Top 5 leagues|40",
+   "name": "Top 5 leagues",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.020435275137112255,
+   "odds": 40.00559062500001,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4714,
+     "odds": 2.0300000000000002,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0491,
+     "close_chance": 0.4378,
+     "clv": -0.1113,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "39dfae8b536841370e74bd5579c9808b",
+     "name": "Napoli v AC Milan",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4191,
+     "odds": 2.275,
+     "won": false,
+     "score": "1-1",
+     "half": "0-0",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.4233,
+     "pull_clv": -0.037,
+     "close_chance": 0.4259,
+     "clv": -0.0311,
+     "close_source": "close:betfair",
+     "close_odds": 2.34,
+     "xg": [
+      1.4,
+      0.69
+     ]
+    },
+    {
+     "match": "6531f078db2bf0b53d3ea3c067f0ea9d",
+     "name": "Liverpool v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.54,
+     "odds": 1.8,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4983,
+     "pull_clv": -0.1031,
+     "close_chance": 0.4848,
+     "clv": -0.1274,
+     "close_source": "close:betfair",
+     "close_odds": 2.06,
+     "xg": [
+      2.4,
+      1.16
+     ]
+    },
+    {
+     "match": "3687b7421ae896a7d4f204ac3a424207",
+     "name": "Hull City v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5544,
+     "odds": 1.75,
+     "won": false,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-14T20:00:00+00:00",
+     "pull_chance": 0.5528,
+     "pull_clv": -0.0326,
+     "close_chance": 0.5362,
+     "clv": -0.0616,
+     "close_source": "close:betfair",
+     "close_odds": 1.86,
+     "xg": [
+      1.33,
+      1.72
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3456,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-08T21:01:30.284734+00:00|Top 5 leagues|50",
+   "name": "Top 5 leagues",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.016339374076271524,
+   "odds": 50.03459999999999,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "801891db3ea7475f18fd0a6454759397",
+     "name": "Fulham v Brentford",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2678,
+     "odds": 3.5,
+     "won": false,
+     "score": "0-2",
+     "half": "0-2",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.2695,
+     "pull_clv": -0.0567,
+     "close_chance": 0.2793,
+     "clv": -0.0225,
+     "close_source": "close:betfair",
+     "close_odds": 3.55,
+     "xg": [
+      2.02,
+      1.78
+     ]
+    },
+    {
+     "match": "6531f078db2bf0b53d3ea3c067f0ea9d",
+     "name": "Liverpool v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.54,
+     "odds": 1.8,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4983,
+     "pull_clv": -0.1031,
+     "close_chance": 0.4848,
+     "clv": -0.1274,
+     "close_source": "close:betfair",
+     "close_odds": 2.06,
+     "xg": [
+      2.4,
+      1.16
+     ]
+    },
+    {
+     "match": "df7807df6be2c01cc46b590122c1cd7c",
+     "name": "Coventry City v Aston Villa",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2458,
+     "odds": 3.8,
+     "won": false,
+     "score": "0-6",
+     "half": "0-2",
+     "kickoff": "2026-12-13T16:30:00+00:00",
+     "pull_chance": 0.2589,
+     "pull_clv": -0.0162,
+     "close_chance": 0.2631,
+     "clv": -0.0002,
+     "close_source": "close:betfair",
+     "close_odds": 3.75,
+     "xg": [
+      0.87,
+      3.3
+     ]
+    },
+    {
+     "match": "db66ca98c55cc867b1bec7b9522dd070",
+     "name": "Lyon v Marseille",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.4596,
+     "odds": 2.09,
+     "won": false,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.4431,
+     "pull_clv": -0.0739,
+     "close_chance": 0.4126,
+     "clv": -0.1377,
+     "close_source": "close:betfair",
+     "close_odds": 2.42,
+     "xg": [
+      1.18,
+      0.98
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|Serie A|25",
+   "name": "Serie A",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.032984168496195516,
+   "odds": 25.199099999999998,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "1b63a3566be0565c98f62582f98a34e3",
+     "name": "Udinese v Frosinone",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3065,
+     "odds": 3.05,
+     "won": false,
+     "score": "2-3",
+     "half": "1-2",
+     "kickoff": "2026-12-11T19:45:00+00:00",
+     "pull_chance": 0.3065,
+     "pull_clv": -0.0652,
+     "close_chance": 0.3362,
+     "clv": 0.0254,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.17,
+      2.05
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "39dfae8b536841370e74bd5579c9808b",
+     "name": "Napoli v AC Milan",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4233,
+     "odds": 2.25,
+     "won": false,
+     "score": "1-1",
+     "half": "0-0",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.4233,
+     "pull_clv": -0.0476,
+     "close_chance": 0.4259,
+     "clv": -0.0417,
+     "close_source": "close:betfair",
+     "close_odds": 2.34,
+     "xg": [
+      1.4,
+      0.69
+     ]
+    },
+    {
+     "match": "782e788027c3b83404872cc28710d661",
+     "name": "Atalanta BC v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5376,
+     "odds": 1.8,
+     "won": true,
+     "score": "3-0",
+     "half": "1-0",
+     "kickoff": "2026-12-14T17:30:00+00:00",
+     "pull_chance": 0.5357,
+     "pull_clv": -0.0357,
+     "close_chance": 0.5544,
+     "clv": -0.0021,
+     "close_source": "close:betfair",
+     "close_odds": 1.8,
+     "xg": [
+      2.89,
+      0.99
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|Serie A|30",
+   "name": "Serie A",
+   "target": 30,
+   "legs": 5,
+   "chance": 0.027167468588516246,
+   "odds": 30.177872999999998,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "1b63a3566be0565c98f62582f98a34e3",
+     "name": "Udinese v Frosinone",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4449,
+     "odds": 2.15,
+     "won": true,
+     "score": "2-3",
+     "half": "1-2",
+     "kickoff": "2026-12-11T19:45:00+00:00",
+     "pull_chance": 0.4449,
+     "pull_clv": -0.0435,
+     "close_chance": 0.3952,
+     "clv": -0.1503,
+     "close_source": "close:betfair",
+     "close_odds": 2.52,
+     "xg": [
+      1.17,
+      2.05
+     ]
+    },
+    {
+     "match": "e7d99229906cb5415e41b96f3e1319bc",
+     "name": "Cagliari v Venezia",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3447,
+     "odds": 2.75,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T14:00:00+00:00",
+     "pull_chance": 0.3689,
+     "pull_clv": 0.0145,
+     "close_chance": 0.363,
+     "clv": -0.0018,
+     "close_source": "close:betfair",
+     "close_odds": 2.74,
+     "xg": [
+      1.15,
+      0.44
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "782e788027c3b83404872cc28710d661",
+     "name": "Atalanta BC v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5376,
+     "odds": 1.8,
+     "won": true,
+     "score": "3-0",
+     "half": "1-0",
+     "kickoff": "2026-12-14T17:30:00+00:00",
+     "pull_chance": 0.5357,
+     "pull_clv": -0.0357,
+     "close_chance": 0.5544,
+     "clv": -0.0021,
+     "close_source": "close:betfair",
+     "close_odds": 1.8,
+     "xg": [
+      2.89,
+      0.99
+     ]
+    },
+    {
+     "match": "69e8360e54f526b39c6a48eb5082592d",
+     "name": "Juventus v Monza",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.6969,
+     "odds": 1.39,
+     "won": false,
+     "score": "1-2",
+     "half": "1-0",
+     "kickoff": "2026-12-14T19:45:00+00:00",
+     "pull_chance": 0.6969,
+     "pull_clv": -0.0313,
+     "close_chance": 0.6985,
+     "clv": -0.0291,
+     "close_source": "close:betfair",
+     "close_odds": 1.43,
+     "xg": [
+      1.49,
+      0.16
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.03441405749948387,
+   "odds": 25.071089999999998,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "name": "Ipswich Town v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4739,
+     "odds": 2.05,
+     "won": true,
+     "score": "0-3",
+     "half": "0-3",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4767,
+     "pull_clv": -0.0228,
+     "close_chance": 0.4751,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.78,
+      1.13
+     ]
+    },
+    {
+     "match": "34d1c7380c6c304f12e434c3c87e430f",
+     "name": "Sunderland v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4414,
+     "odds": 2.18,
+     "won": false,
+     "score": "2-2",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.4507,
+     "pull_clv": -0.0175,
+     "close_chance": 0.4498,
+     "clv": -0.0194,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      2.27,
+      2.08
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|Top 5 leagues|30",
+   "name": "Top 5 leagues",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028292370809110932,
+   "odds": 30.109887500000006,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "name": "Ipswich Town v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4739,
+     "odds": 2.05,
+     "won": true,
+     "score": "0-3",
+     "half": "0-3",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4767,
+     "pull_clv": -0.0228,
+     "close_chance": 0.4751,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.78,
+      1.13
+     ]
+    },
+    {
+     "match": "34d1c7380c6c304f12e434c3c87e430f",
+     "name": "Sunderland v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4414,
+     "odds": 2.18,
+     "won": false,
+     "score": "2-2",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.4507,
+     "pull_clv": -0.0175,
+     "close_chance": 0.4498,
+     "clv": -0.0194,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      2.27,
+      2.08
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    },
+    {
+     "match": "3403ebd7d24ba00a0205b0cca08611cf",
+     "name": "Lorient v Lille",
+     "competition": "Ligue 1",
+     "code": "2",
+     "chance": 0.3888,
+     "odds": 2.45,
+     "won": false,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.3867,
+     "pull_clv": -0.0526,
+     "close_chance": 0.4148,
+     "clv": 0.0163,
+     "close_source": "close:betfair",
+     "close_odds": 2.4,
+     "xg": [
+      3.21,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|Top 5 leagues|40",
+   "name": "Top 5 leagues",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.020917585313023613,
+   "odds": 40.113744,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "name": "Ipswich Town v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4739,
+     "odds": 2.05,
+     "won": true,
+     "score": "0-3",
+     "half": "0-3",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4767,
+     "pull_clv": -0.0228,
+     "close_chance": 0.4751,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.78,
+      1.13
+     ]
+    },
+    {
+     "match": "2c8e89da011b4cea07b855999e1af51d",
+     "name": "Arsenal v Bournemouth",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.6078,
+     "odds": 1.6,
+     "won": true,
+     "score": "4-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.5975,
+     "pull_clv": -0.044,
+     "close_chance": 0.6111,
+     "clv": -0.0222,
+     "close_source": "close:betfair",
+     "close_odds": 1.63,
+     "xg": [
+      3.71,
+      1.72
+     ]
+    },
+    {
+     "match": "34d1c7380c6c304f12e434c3c87e430f",
+     "name": "Sunderland v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4414,
+     "odds": 2.18,
+     "won": false,
+     "score": "2-2",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.4507,
+     "pull_clv": -0.0175,
+     "close_chance": 0.4498,
+     "clv": -0.0194,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      2.27,
+      2.08
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|Top 5 leagues|50",
+   "name": "Top 5 leagues",
+   "target": 50,
+   "legs": 5,
+   "chance": 0.01657995013157225,
+   "odds": 50.142179999999996,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "name": "Ipswich Town v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4739,
+     "odds": 2.05,
+     "won": true,
+     "score": "0-3",
+     "half": "0-3",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4767,
+     "pull_clv": -0.0228,
+     "close_chance": 0.4751,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.78,
+      1.13
+     ]
+    },
+    {
+     "match": "34d1c7380c6c304f12e434c3c87e430f",
+     "name": "Sunderland v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4414,
+     "odds": 2.18,
+     "won": false,
+     "score": "2-2",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.4507,
+     "pull_clv": -0.0175,
+     "close_chance": 0.4498,
+     "clv": -0.0194,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      2.27,
+      2.08
+     ]
+    },
+    {
+     "match": "df7807df6be2c01cc46b590122c1cd7c",
+     "name": "Coventry City v Aston Villa",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4818,
+     "odds": 2.0,
+     "won": true,
+     "score": "0-6",
+     "half": "0-2",
+     "kickoff": "2026-12-13T16:30:00+00:00",
+     "pull_chance": 0.5003,
+     "pull_clv": 0.0006,
+     "close_chance": 0.4965,
+     "clv": -0.007,
+     "close_source": "close:betfair",
+     "close_odds": 2.0,
+     "xg": [
+      0.87,
+      3.3
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|All competitions|25",
+   "name": "All competitions",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.03441405749948387,
+   "odds": 25.071089999999998,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "name": "Ipswich Town v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4739,
+     "odds": 2.05,
+     "won": true,
+     "score": "0-3",
+     "half": "0-3",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4767,
+     "pull_clv": -0.0228,
+     "close_chance": 0.4751,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.78,
+      1.13
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "34d1c7380c6c304f12e434c3c87e430f",
+     "name": "Sunderland v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4414,
+     "odds": 2.18,
+     "won": false,
+     "score": "2-2",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.4507,
+     "pull_clv": -0.0175,
+     "close_chance": 0.4498,
+     "clv": -0.0194,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      2.27,
+      2.08
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|All competitions|30",
+   "name": "All competitions",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028292370809110932,
+   "odds": 30.1098875,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "name": "Ipswich Town v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4739,
+     "odds": 2.05,
+     "won": true,
+     "score": "0-3",
+     "half": "0-3",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4767,
+     "pull_clv": -0.0228,
+     "close_chance": 0.4751,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.78,
+      1.13
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    },
+    {
+     "match": "3403ebd7d24ba00a0205b0cca08611cf",
+     "name": "Lorient v Lille",
+     "competition": "Ligue 1",
+     "code": "2",
+     "chance": 0.3888,
+     "odds": 2.45,
+     "won": false,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.3867,
+     "pull_clv": -0.0526,
+     "close_chance": 0.4148,
+     "clv": 0.0163,
+     "close_source": "close:betfair",
+     "close_odds": 2.4,
+     "xg": [
+      3.21,
+      1.0
+     ]
+    },
+    {
+     "match": "34d1c7380c6c304f12e434c3c87e430f",
+     "name": "Sunderland v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4414,
+     "odds": 2.18,
+     "won": false,
+     "score": "2-2",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.4507,
+     "pull_clv": -0.0175,
+     "close_chance": 0.4498,
+     "clv": -0.0194,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      2.27,
+      2.08
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|All competitions|40",
+   "name": "All competitions",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.020917585313023616,
+   "odds": 40.113744000000004,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "name": "Ipswich Town v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4739,
+     "odds": 2.05,
+     "won": true,
+     "score": "0-3",
+     "half": "0-3",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4767,
+     "pull_clv": -0.0228,
+     "close_chance": 0.4751,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.78,
+      1.13
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "2c8e89da011b4cea07b855999e1af51d",
+     "name": "Arsenal v Bournemouth",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.6078,
+     "odds": 1.6,
+     "won": true,
+     "score": "4-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.5975,
+     "pull_clv": -0.044,
+     "close_chance": 0.6111,
+     "clv": -0.0222,
+     "close_source": "close:betfair",
+     "close_odds": 1.63,
+     "xg": [
+      3.71,
+      1.72
+     ]
+    },
+    {
+     "match": "34d1c7380c6c304f12e434c3c87e430f",
+     "name": "Sunderland v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4414,
+     "odds": 2.18,
+     "won": false,
+     "score": "2-2",
+     "half": "1-1",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "pull_chance": 0.4507,
+     "pull_clv": -0.0175,
+     "close_chance": 0.4498,
+     "clv": -0.0194,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      2.27,
+      2.08
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|All competitions|50",
+   "name": "All competitions",
+   "target": 50,
+   "legs": 5,
+   "chance": 0.016600828650857935,
+   "odds": 50.096177999999995,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 4,
+   "graded_at": "2026-12-16T03:20:21.044909+00:00",
+   "leg_results": [
+    {
+     "match": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "name": "Ipswich Town v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.4739,
+     "odds": 2.05,
+     "won": true,
+     "score": "0-3",
+     "half": "0-3",
+     "kickoff": "2026-12-12T15:00:00+00:00",
+     "pull_chance": 0.4767,
+     "pull_clv": -0.0228,
+     "close_chance": 0.4751,
+     "clv": -0.026,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.78,
+      1.13
+     ]
+    },
+    {
+     "match": "3a0779ac46ba3e73bb7dda80861e555d",
+     "name": "Le Havre v Le Mans FC",
+     "competition": "Ligue 1",
+     "code": "1",
+     "chance": 0.3478,
+     "odds": 2.75,
+     "won": true,
+     "score": "2-0",
+     "half": "1-0",
+     "kickoff": "2026-12-12T19:45:00+00:00",
+     "pull_chance": 0.3425,
+     "pull_clv": -0.0581,
+     "close_chance": 0.3359,
+     "clv": -0.0763,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.03,
+      0.95
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "0474b323da75b7c509582b1caea9646f",
+     "name": "Lillestrom v Tromso",
+     "competition": "Eliteserien",
+     "code": "2",
+     "chance": 0.3961,
+     "odds": 2.42,
+     "won": true,
+     "score": "0-3",
+     "half": "0-0",
+     "kickoff": "2026-12-13T16:00:00+00:00",
+     "pull_chance": 0.3961,
+     "pull_clv": -0.0414,
+     "close_chance": 0.3961,
+     "clv": -0.0414,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "782e788027c3b83404872cc28710d661",
+     "name": "Atalanta BC v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5376,
+     "odds": 1.8,
+     "won": true,
+     "score": "3-0",
+     "half": "1-0",
+     "kickoff": "2026-12-14T17:30:00+00:00",
+     "pull_chance": 0.5357,
+     "pull_clv": -0.0357,
+     "close_chance": 0.5544,
+     "clv": -0.0021,
+     "close_source": "close:betfair",
+     "close_odds": 1.8,
+     "xg": [
+      2.89,
+      0.99
+     ]
     }
    ]
   }
@@ -36544,6 +38512,423 @@
     [
      "h",
      82
+    ]
+   ],
+   "reds": []
+  },
+  "e7d99229906cb5415e41b96f3e1319bc": {
+   "ko": "2026-12-12T14:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    0,
+    0
+   ],
+   "goals": [],
+   "reds": []
+  },
+  "56d607f7a2c1f59158ac8ebddcad0d49": {
+   "ko": "2026-12-12T17:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    0,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     34
+    ]
+   ],
+   "reds": []
+  },
+  "2b8890e5bd604e0c0a81a306d2e26db5": {
+   "ko": "2026-12-12T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     31
+    ],
+    [
+     "h",
+     70
+    ],
+    [
+     "h",
+     76
+    ]
+   ],
+   "reds": []
+  },
+  "e13b3fcbc90c658c72551d15ac24dbff": {
+   "ko": "2026-12-13T11:30:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     4
+    ],
+    [
+     "a",
+     31
+    ],
+    [
+     "h",
+     73
+    ]
+   ],
+   "reds": [
+    [
+     "a",
+     45
+    ]
+   ]
+  },
+  "39dfae8b536841370e74bd5579c9808b": {
+   "ko": "2026-12-13T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    1,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     46
+    ],
+    [
+     "h",
+     52
+    ]
+   ],
+   "reds": []
+  },
+  "782e788027c3b83404872cc28710d661": {
+   "ko": "2026-12-14T17:30:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    3,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     28
+    ],
+    [
+     "h",
+     56
+    ],
+    [
+     "h",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "69e8360e54f526b39c6a48eb5082592d": {
+   "ko": "2026-12-14T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    1,
+    2
+   ],
+   "goals": [
+    [
+     "h",
+     35
+    ],
+    [
+     "a",
+     77
+    ],
+    [
+     "a",
+     87
+    ]
+   ],
+   "reds": []
+  },
+  "801891db3ea7475f18fd0a6454759397": {
+   "ko": "2026-12-12T15:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     5
+    ],
+    [
+     "a",
+     12
+    ]
+   ],
+   "reds": []
+  },
+  "6531f078db2bf0b53d3ea3c067f0ea9d": {
+   "ko": "2026-12-12T15:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    0
+   ],
+   "goals": [],
+   "reds": []
+  },
+  "4ca33aecfb8b326b3972b8d72f3ee179": {
+   "ko": "2026-12-13T14:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     21
+    ],
+    [
+     "h",
+     61
+    ],
+    [
+     "a",
+     72
+    ]
+   ],
+   "reds": []
+  },
+  "df7807df6be2c01cc46b590122c1cd7c": {
+   "ko": "2026-12-13T16:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    6
+   ],
+   "goals": [
+    [
+     "a",
+     13
+    ],
+    [
+     "a",
+     18
+    ],
+    [
+     "a",
+     49
+    ],
+    [
+     "a",
+     78
+    ],
+    [
+     "a",
+     80
+    ],
+    [
+     "a",
+     89
+    ]
+   ],
+   "reds": []
+  },
+  "3687b7421ae896a7d4f204ac3a424207": {
+   "ko": "2026-12-14T20:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     10
+    ],
+    [
+     "h",
+     21
+    ]
+   ],
+   "reds": []
+  },
+  "719efb642d4e7a8c77f8eb9bd37e0039": {
+   "ko": "2026-12-12T15:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    3
+   ],
+   "goals": [
+    [
+     "a",
+     1
+    ],
+    [
+     "a",
+     7
+    ],
+    [
+     "a",
+     9
+    ]
+   ],
+   "reds": []
+  },
+  "2c8e89da011b4cea07b855999e1af51d": {
+   "ko": "2026-12-13T14:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    4,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     9
+    ],
+    [
+     "a",
+     32
+    ],
+    [
+     "h",
+     52
+    ],
+    [
+     "h",
+     56
+    ],
+    [
+     "h",
+     75
+    ]
+   ],
+   "reds": []
+  },
+  "34d1c7380c6c304f12e434c3c87e430f": {
+   "ko": "2026-12-13T14:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    2
+   ],
+   "goals": [
+    [
+     "h",
+     4
+    ],
+    [
+     "a",
+     45
+    ],
+    [
+     "a",
+     52
+    ],
+    [
+     "h",
+     61
+    ]
+   ],
+   "reds": []
+  },
+  "3a0779ac46ba3e73bb7dda80861e555d": {
+   "ko": "2026-12-12T19:45:00+00:00",
+   "comp": "Ligue 1",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     18
+    ],
+    [
+     "h",
+     70
+    ]
+   ],
+   "reds": []
+  },
+  "db66ca98c55cc867b1bec7b9522dd070": {
+   "ko": "2026-12-13T19:45:00+00:00",
+   "comp": "Ligue 1",
+   "ft": [
+    1,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     18
+    ],
+    [
+     "h",
+     27
+    ],
+    [
+     "a",
+     35
+    ]
+   ],
+   "reds": []
+  },
+  "3403ebd7d24ba00a0205b0cca08611cf": {
+   "ko": "2026-12-13T14:00:00+00:00",
+   "comp": "Ligue 1",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     84
+    ],
+    [
+     "h",
+     90
+    ]
+   ],
+   "reds": [
+    [
+     "a",
+     18
+    ]
+   ]
+  },
+  "0474b323da75b7c509582b1caea9646f": {
+   "ko": "2026-12-13T16:00:00+00:00",
+   "comp": "Eliteserien",
+   "ft": [
+    0,
+    3
+   ],
+   "goals": [
+    [
+     "a",
+     55
+    ],
+    [
+     "a",
+     69
+    ],
+    [
+     "a",
+     79
     ]
    ],
    "reds": []
