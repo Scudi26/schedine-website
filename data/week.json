@@ -25107,7 +25107,7 @@
   }
  ],
  "results": {
-  "at": "2026-12-16T04:00:10.464629+00:00",
+  "at": "2026-12-16T19:13:27.912444+00:00",
   "done": {
    "01a9f8664d7b121d0754ff42b160d224": [
     1,
@@ -27601,13 +27601,6 @@
     2,
     "2026-12-13T14:30:00+00:00"
    ],
-   "dc10f5ff4125d724e0fbfe7efe6d86aa": [
-    0,
-    4,
-    0,
-    0,
-    "2026-12-02T18:00:00+00:00"
-   ],
    "dc71c589c63b5d49f80d1ebb5e37cc37": [
     2,
     0,
@@ -28015,6 +28008,36 @@
     "Werder Bremen",
     "2026-12-18T19:30:00+00:00"
    ],
+   "02a309d2f49e07bee2584817a13e563e": [
+    "Swiss Super League",
+    "FC Lausanne-Sport",
+    "FC St Gallen",
+    "2026-12-19T17:00:00+00:00"
+   ],
+   "02ace7616ffddd2ba9e6334067f28600": [
+    "Championship",
+    "Southampton",
+    "Blackburn Rovers",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "031ed5df797e224f00ff459e454c7013": [
+    "La Liga",
+    "CA Osasuna",
+    "Villarreal",
+    "2026-12-19T17:30:00+00:00"
+   ],
+   "071f9e0e91b0a046d4ea64ceb0634310": [
+    "Premier League",
+    "Manchester City",
+    "Hull City",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "089edba61d74bf3780afc8a8ce44705e": [
+    "Belgian Pro League",
+    "SK Beveren",
+    "KV Mechelen",
+    "2026-12-19T15:00:00+00:00"
+   ],
    "10fd5c497504ede7ee05ca45e9a5beef": [
     "Conference League",
     "FC Nordsjaelland",
@@ -28039,6 +28062,18 @@
     "AGF Aarhus",
     "2026-12-17T20:00:00+00:00"
    ],
+   "1bf9dbe4e180ab785b3cde64bf93ee53": [
+    "League One",
+    "Bromley FC",
+    "Bradford City",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "1f28fe807b802cbad109dce6cc6c4d7c": [
+    "2. Bundesliga",
+    "Karlsruher SC",
+    "Dynamo Dresden",
+    "2026-12-19T12:00:00+00:00"
+   ],
    "2208d57fe772783606b588dfa8b956c1": [
     "Greek Super League",
     "Atromitos Athens",
@@ -28057,6 +28092,12 @@
     "FC Copenhagen",
     "2026-12-17T20:00:00+00:00"
    ],
+   "29121be04f9999a9537f38b5d0c45da4": [
+    "La Liga 2",
+    "Sabadell FC",
+    "Las Palmas",
+    "2026-12-19T13:00:00+00:00"
+   ],
    "299d960154a50715d7095f413f6a9770": [
     "Greek Super League",
     "Atromitos Athens",
@@ -28069,11 +28110,35 @@
     "Inter Milan",
     "2026-12-18T19:45:00+00:00"
    ],
-   "332eaa8dda2fc94afd810f00ddce6a3b": [
-    "Austrian Bundesliga",
-    "Ried",
-    "WSG Tirol",
-    "2026-12-06T13:30:00+00:00"
+   "2ff05e8e8937a89b83cd5a39dc6ece49": [
+    "2. Bundesliga",
+    "FC St. Pauli",
+    "Hertha Berlin",
+    "2026-12-19T12:00:00+00:00"
+   ],
+   "34fb31bf6f40b651a737f36fbefb2c38": [
+    "League One",
+    "Stockport County FC",
+    "Milton Keynes Dons",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "35a3e963cb6e430287abe6e6e2f8cb37": [
+    "Championship",
+    "Watford",
+    "Bolton Wanderers",
+    "2026-12-19T12:30:00+00:00"
+   ],
+   "3829d5014e843b5076d7bba0bd775e26": [
+    "League One",
+    "Reading",
+    "Leicester City",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "3bef3bad1b2b9e9efce577c099539689": [
+    "Serie B",
+    "Padova",
+    "Cesena FC",
+    "2026-12-19T14:00:00+00:00"
    ],
    "3c1656f648edd2a10ed8707c55655af2": [
     "Conference League",
@@ -28081,11 +28146,29 @@
     "Sint Truiden",
     "2026-12-17T20:00:00+00:00"
    ],
-   "4004aea3caf8d3815c2da43b8b0cadd8": [
-    "Swiss Super League",
-    "FC Basel",
-    "Servette",
-    "2026-12-06T13:00:00+00:00"
+   "3e1b08cd98612c721defb58a375b1920": [
+    "La Liga",
+    "Valencia",
+    "Espanyol",
+    "2026-12-19T15:15:00+00:00"
+   ],
+   "40836982a4a938fb07101428c788be4d": [
+    "Scottish Premiership",
+    "Hibernian",
+    "St Johnstone",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "409fc477840fe4437aac6b3bc58de234": [
+    "Süper Lig",
+    "Torku Konyaspor",
+    "Eyüpspor",
+    "2026-12-19T10:30:00+00:00"
+   ],
+   "40d9c62a6ae8f16c11701cf7ac8483e9": [
+    "Scottish Premiership",
+    "Motherwell",
+    "Dundee FC",
+    "2026-12-19T15:00:00+00:00"
    ],
    "41479351149319309a91b42fafd352b6": [
     "Conference League",
@@ -28093,11 +28176,41 @@
     "Hearts",
     "2026-12-17T20:00:00+00:00"
    ],
+   "44106665948f3a384bbf2a244d2eef7a": [
+    "Championship",
+    "Wrexham AFC",
+    "Queens Park Rangers",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "4637f4f5a05e4894dfe3abf3f9fdfdff": [
+    "Belgian Pro League",
+    "Cercle Brugge KSV",
+    "SV Zulte-Waregem",
+    "2026-12-19T17:15:00+00:00"
+   ],
    "47207b74621d2e64ed17987fcaf67b01": [
     "Serie B",
     "Hellas Verona",
     "Cremonese",
     "2026-12-18T19:30:00+00:00"
+   ],
+   "4803af2228ffc2b4511612e2caea5f11": [
+    "Eredivisie",
+    "Excelsior",
+    "AZ Alkmaar",
+    "2026-12-19T15:30:00+00:00"
+   ],
+   "483e85c0dee47c1ad15d6dbe1ea1446f": [
+    "Serie B",
+    "Benevento",
+    "Pisa",
+    "2026-12-19T14:00:00+00:00"
+   ],
+   "49b6a52e56428849ae93399bf72cae75": [
+    "Bundesliga",
+    "Elversberg",
+    "Hamburger SV",
+    "2026-12-19T14:30:00+00:00"
    ],
    "49d83143fae29d804942d9fa0d8945aa": [
     "Swiss Super League",
@@ -28105,11 +28218,17 @@
     "Grasshopper Zürich",
     "2026-12-12T17:00:00+00:00"
    ],
-   "4d77aa9fc83a5e30804452836cbaa072": [
-    "Allsvenskan",
-    "Örgryte IS",
-    "Varbergs BoIS",
-    "2026-12-06T13:00:00+00:00"
+   "4e063d889e9d5d8bc623315204500961": [
+    "La Liga",
+    "Sevilla",
+    "Real Racing Club de Santander",
+    "2026-12-19T13:00:00+00:00"
+   ],
+   "4ece34fdb7bf7c9fd87ec4a5446db1ac": [
+    "League One",
+    "Blackpool",
+    "Burton Albion",
+    "2026-12-19T15:00:00+00:00"
    ],
    "51e2451bc77c91fa96dad326642e22a9": [
     "Conference League",
@@ -28123,17 +28242,17 @@
     "FC Twente Enschede",
     "2026-12-10T20:00:00+00:00"
    ],
-   "545246609841359c1d1f16568aa9b32a": [
-    "Eredivisie",
-    "ADO Den Haag",
-    "Excelsior",
-    "2026-12-06T15:45:00+00:00"
-   ],
    "55a14bce29704111c3648050324caa1f": [
     "2. Bundesliga",
     "FC Energie Cottbus",
     "Holstein Kiel",
     "2026-12-18T17:30:00+00:00"
+   ],
+   "592b678b0f51776333175cc4990ca4fd": [
+    "Bundesliga",
+    "FSV Mainz 05",
+    "1. FC Köln",
+    "2026-12-19T14:30:00+00:00"
    ],
    "5d6ee5c808bd63367280e97a4d7c4c5a": [
     "Conference League",
@@ -28141,11 +28260,41 @@
     "Trabzonspor",
     "2026-12-17T20:00:00+00:00"
    ],
+   "605eac3313b1367fa84ee7bddc2e4fce": [
+    "Championship",
+    "Swansea City",
+    "Preston North End",
+    "2026-12-19T12:30:00+00:00"
+   ],
+   "63ec986b44f57f7b3ac8236fcb1f5436": [
+    "Serie A",
+    "AC Milan",
+    "Como",
+    "2026-12-19T17:00:00+00:00"
+   ],
+   "64122fe82719138bf8e93e4947cf07a0": [
+    "League One",
+    "Barnsley",
+    "Huddersfield Town",
+    "2026-12-19T12:30:00+00:00"
+   ],
+   "66284619d2539becc21eabc92bcfdc67": [
+    "Premier League",
+    "Leeds United",
+    "Fulham",
+    "2026-12-19T15:00:00+00:00"
+   ],
    "6643db6e02e75ccb90cf34a7b29d6ff0": [
     "League One",
     "Cambridge United",
     "Stevenage",
     "2026-12-18T19:45:00+00:00"
+   ],
+   "68636ac76f2d2ac706276db6347b60ef": [
+    "La Liga 2",
+    "Burgos CF",
+    "Girona FC",
+    "2026-12-19T17:30:00+00:00"
    ],
    "6876137a775fc5e373286f88d7b22271": [
     "Swiss Super League",
@@ -28153,17 +28302,41 @@
     "FC Lausanne-Sport",
     "2026-12-12T19:30:00+00:00"
    ],
+   "6a21bda9a4928a268d1cf1c325cc4c2e": [
+    "Premier League",
+    "Liverpool",
+    "Tottenham Hotspur",
+    "2026-12-19T17:30:00+00:00"
+   ],
    "6dc9acb91f2df51f94f63a8ddc2a6b3f": [
     "Conference League",
     "Atalanta BC",
     "Mjällby AIF",
     "2026-12-17T20:00:00+00:00"
    ],
+   "716a71781cfd2a2fe8c573ce066ec64a": [
+    "Championship",
+    "Burnley",
+    "Stoke City",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "75f214901f5d615ae831886dc97712c9": [
+    "Greek Super League",
+    "Asteras Tripolis",
+    "PAOK Thessaloniki",
+    "2026-12-19T17:30:00+00:00"
+   ],
    "769ad7f91029eea484eeac72017fe866": [
     "Conference League",
     "FC Twente Enschede",
     "FC Kairat",
     "2026-12-17T20:00:00+00:00"
+   ],
+   "76c434b093cf6163bba4f0ae684cf239": [
+    "Greek Super League",
+    "AE Kifisia FC",
+    "Atromitos Athens",
+    "2026-12-19T18:00:00+00:00"
    ],
    "78ca67291c75c9dccb6907a337b23d0b": [
     "Austrian Bundesliga",
@@ -28177,11 +28350,23 @@
     "SC Freiburg",
     "2026-12-17T20:00:00+00:00"
    ],
-   "88589c7ac82081d0c65feee55ab2e44f": [
-    "Swiss Super League",
-    "FC St Gallen",
-    "Grasshopper Zürich",
-    "2026-12-06T15:30:00+00:00"
+   "89ba6600a4435ce9f3105249d817181f": [
+    "Bundesliga",
+    "Augsburg",
+    "SC Paderborn",
+    "2026-12-19T14:30:00+00:00"
+   ],
+   "8ac5b003b54f97671b2b630b57721a36": [
+    "Süper Lig",
+    "Basaksehir",
+    "Erzurum BB",
+    "2026-12-19T13:00:00+00:00"
+   ],
+   "91ca811407fc5b82208b43efda901a3d": [
+    "Scottish Premiership",
+    "Dundee United",
+    "Kilmarnock",
+    "2026-12-19T15:00:00+00:00"
    ],
    "9310d6ff9ca1056cadd1b51e82170c48": [
     "Swiss Super League",
@@ -28189,11 +28374,35 @@
     "FC Thun",
     "2026-12-13T15:30:00+00:00"
    ],
+   "93366399c3dcfe51628430ae56bb543d": [
+    "Bundesliga",
+    "Bayer Leverkusen",
+    "Eintracht Frankfurt",
+    "2026-12-19T14:30:00+00:00"
+   ],
+   "963131def7259a44820e61116b525312": [
+    "Serie B",
+    "Vicenza",
+    "Südtirol",
+    "2026-12-19T14:00:00+00:00"
+   ],
    "96cbc54c1ea6c6e96fbd93cfab86b736": [
     "Championship",
     "West Bromwich Albion",
     "Sheffield United",
     "2026-12-18T20:00:00+00:00"
+   ],
+   "9789a7f8225a374b763c6b2b9c925168": [
+    "Championship",
+    "Bristol City",
+    "Cardiff City",
+    "2026-12-19T12:30:00+00:00"
+   ],
+   "97932228df42d4a81f22f3863058756c": [
+    "Bundesliga",
+    "RB Leipzig",
+    "Borussia Dortmund",
+    "2026-12-19T17:30:00+00:00"
    ],
    "986482be02b11ae3818dd624e2463771": [
     "Eredivisie",
@@ -28207,11 +28416,29 @@
     "Hajduk Split",
     "2026-12-17T20:00:00+00:00"
    ],
+   "9dd42e92d8bdd4f00d3e2edff87ca23b": [
+    "League One",
+    "Wycombe Wanderers",
+    "Doncaster Rovers",
+    "2026-12-19T15:00:00+00:00"
+   ],
    "a0238702c5db76bd4be4524c5416f7e3": [
     "Conference League",
     "FK Jablonec",
     "FC Iberia 1999",
     "2026-12-17T20:00:00+00:00"
+   ],
+   "a032434a31244db32641b15f224568b4": [
+    "League One",
+    "Wimbledon",
+    "Oxford United",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "a0b6fdb5295a71a74b429fb5a40c7b9d": [
+    "League One",
+    "Wigan Athletic",
+    "Peterborough United",
+    "2026-12-19T15:00:00+00:00"
    ],
    "a59c135ff20f24b122d68dc19653f8b5": [
     "Serie A",
@@ -28225,17 +28452,65 @@
     "FC Vaduz",
     "2026-12-12T17:00:00+00:00"
    ],
+   "b2f32707c4c710e7e6990083eb43f6c4": [
+    "Championship",
+    "Birmingham City",
+    "West Ham United",
+    "2026-12-19T12:30:00+00:00"
+   ],
    "b38ec650f4b3424d306bbad474efc702": [
     "Swiss Super League",
     "FC Luzern",
     "Servette",
     "2026-12-13T13:00:00+00:00"
    ],
-   "b8bd370241e98224412e6eb0e59f2a18": [
-    "Danish Superliga",
-    "Brondby IF",
-    "OB Odense BK",
-    "2026-12-06T15:00:00+00:00"
+   "b3b477c9804e50af5e98af16a603b3e0": [
+    "Serie B",
+    "Ascoli",
+    "Modena",
+    "2026-12-19T18:30:00+00:00"
+   ],
+   "b857ec611e5bcede079ed808e01ddc22": [
+    "Serie A",
+    "Sassuolo",
+    "Parma",
+    "2026-12-19T14:00:00+00:00"
+   ],
+   "bab6fbb8177710d49f5fc7187ebc1dea": [
+    "Championship",
+    "Millwall",
+    "Charlton Athletic",
+    "2026-12-19T12:30:00+00:00"
+   ],
+   "bc3e193ba924a678657051f4d6dbf258": [
+    "La Liga 2",
+    "AD Ceuta FC",
+    "SD Eibar",
+    "2026-12-19T15:15:00+00:00"
+   ],
+   "bee0de3c1751a82a55302f952660018d": [
+    "Serie B",
+    "Empoli",
+    "Sampdoria",
+    "2026-12-19T16:15:00+00:00"
+   ],
+   "c1eac13401d6f10ac009eff853faf412": [
+    "Serie B",
+    "Carrarese",
+    "Avellino",
+    "2026-12-19T14:00:00+00:00"
+   ],
+   "c2d02cf9298ecd38b3a1cb65e0363ec8": [
+    "Greek Super League",
+    "Volos FC",
+    "Levadiakos",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "c3b729d69758eeea360eae18488197d5": [
+    "Swiss Super League",
+    "Grasshopper Zürich",
+    "FC Luzern",
+    "2026-12-19T17:00:00+00:00"
    ],
    "c4529f036d46ff186e78e6caad4e0852": [
     "Conference League",
@@ -28249,11 +28524,23 @@
     "Leuven",
     "2026-12-18T19:45:00+00:00"
    ],
-   "c7be8d34f30bff971d787005e7957c7a": [
-    "Swiss Super League",
-    "FC Lausanne-Sport",
-    "FC Sion",
-    "2026-12-06T15:30:00+00:00"
+   "c60cfd665bba02cf3a421ba5a1421cee": [
+    "League One",
+    "Leyton Orient",
+    "Notts County",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "cfcbdc102bed265806a56fe1ccb83684": [
+    "Championship",
+    "Derby County",
+    "Lincoln City",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "d0a5ab1f9ad5c127ad57e33f522d59bc": [
+    "League One",
+    "Plymouth Argyle",
+    "Mansfield Town",
+    "2026-12-19T15:00:00+00:00"
    ],
    "d195ea4807c7771081cf6dbe11e9ccf0": [
     "Swiss Super League",
@@ -28267,17 +28554,41 @@
     "Goztepe",
     "2026-12-18T17:00:00+00:00"
    ],
+   "d273149428777c91fb2e2caeea5e18d6": [
+    "Serie B",
+    "Juve Stabia",
+    "Mantova",
+    "2026-12-19T14:00:00+00:00"
+   ],
+   "d546a647838262433fda16ef639cd299": [
+    "League One",
+    "Sheffield Wednesday",
+    "Luton",
+    "2026-12-19T12:30:00+00:00"
+   ],
+   "d68263f80e37846c3f4acd72ba4ce01f": [
+    "2. Bundesliga",
+    "VfL Wolfsburg",
+    "Arminia Bielefeld",
+    "2026-12-19T12:00:00+00:00"
+   ],
    "dabea24cefadb8aaa223153c97fa0eb7": [
     "2. Bundesliga",
     "1. FC Nürnberg",
     "VfL Osnabrück",
     "2026-12-18T17:30:00+00:00"
    ],
-   "dfe2647ec8ba8903a51a3a947e5a1449": [
-    "Danish Superliga",
-    "FC Nordsjaelland",
-    "Lyngby",
-    "2026-12-06T13:00:00+00:00"
+   "db105e76eb13ff904ca46ec5c40a3edf": [
+    "Championship",
+    "Middlesbrough",
+    "Portsmouth",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "e09ea9bde6feb91e0e7db50cabf2ee0c": [
+    "Scottish Premiership",
+    "St Mirren",
+    "Falkirk F.C.",
+    "2026-12-19T15:00:00+00:00"
    ],
    "e283d167bbd6eee225215b137939ce0d": [
     "La Liga 2",
@@ -28291,17 +28602,59 @@
     "FC Thun",
     "2026-12-17T20:00:00+00:00"
    ],
+   "e94f5c71026ade0f402b327edd012325": [
+    "Süper Lig",
+    "Galatasaray",
+    "Alanyaspor",
+    "2026-12-19T16:00:00+00:00"
+   ],
+   "ebc41bd1b9bad71c2a6bae1d6acea5f7": [
+    "Championship",
+    "Norwich City",
+    "Wolverhampton Wanderers",
+    "2026-12-19T15:00:00+00:00"
+   ],
    "ed54680a77b530cac7b71cd152fb638d": [
     "Conference League",
     "AS Monaco",
     "Lincoln Red Imps FC",
     "2026-12-17T20:00:00+00:00"
    ],
+   "f0f30a5f5ac0b01b1d2fdea1c2ab38b7": [
+    "Eredivisie",
+    "Fortuna Sittard",
+    "Sparta Rotterdam",
+    "2026-12-19T17:45:00+00:00"
+   ],
    "f29d1de5158ec45a01d328bf59624bf1": [
     "Süper Lig",
     "Kasimpasa SK",
     "Fenerbahce",
     "2026-12-18T17:00:00+00:00"
+   ],
+   "f3b6e395fb327ab70a2c83978303586a": [
+    "La Liga 2",
+    "Real Sociedad B",
+    "Córdoba",
+    "2026-12-19T17:30:00+00:00"
+   ],
+   "f5e520d67f4c776f3b24ba967e835d4c": [
+    "Premier League",
+    "Bournemouth",
+    "Coventry City",
+    "2026-12-19T15:00:00+00:00"
+   ],
+   "fc73f0c76cc7c7d2a4c371486578dddd": [
+    "Premier League",
+    "Brentford",
+    "Newcastle United",
+    "2026-12-19T12:30:00+00:00"
+   ],
+   "fe59758373b7846d56700630748200ca": [
+    "Primeira Liga",
+    "Alverca",
+    "Gil Vicente",
+    "2026-12-19T18:00:00+00:00"
    ]
   }
  }
