@@ -1,7 +1,7 @@
 {
  "summary": {
-  "graded": 319,
-  "expected_hits": 7.93,
+  "graded": 344,
+  "expected_hits": 8.54,
   "actual_hits": 11,
   "by_name": {
    "National teams": {
@@ -10,18 +10,18 @@
     "actual": 0
    },
    "Serie A": {
-    "graded": 62,
-    "expected": 1.56,
+    "graded": 72,
+    "expected": 1.8,
     "actual": 5
    },
    "Top 5 leagues": {
-    "graded": 69,
-    "expected": 1.73,
+    "graded": 76,
+    "expected": 1.91,
     "actual": 2
    },
    "All competitions": {
-    "graded": 72,
-    "expected": 1.85,
+    "graded": 80,
+    "expected": 2.05,
     "actual": 2
    },
    "Champions League Tue": {
@@ -36,12 +36,12 @@
    }
   },
   "closing": {
-   "legs": 1367,
-   "close": 701,
+   "legs": 1461,
+   "close": 794,
    "pending": 0,
-   "last_pull": 666,
-   "avg_clv": -0.0429,
-   "avg_clv_close": -0.0434
+   "last_pull": 667,
+   "avg_clv": -0.043,
+   "avg_clv_close": -0.0435
   }
  },
  "slips": [
@@ -31076,6 +31076,2419 @@
      ]
     }
    ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|Serie A|25",
+   "name": "Serie A",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.03360200848247042,
+   "odds": 25.081320555,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "609b2e14389497dc5d19d823b8afba64",
+     "name": "AS Roma v Juventus",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5007,
+     "odds": 1.94,
+     "won": false,
+     "score": "0-3",
+     "half": "0-2",
+     "kickoff": "2026-12-19T19:45:00+00:00",
+     "pull_chance": 0.4609,
+     "pull_clv": -0.1059,
+     "close_chance": 0.4479,
+     "clv": -0.1311,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      0.91,
+      2.5
+     ]
+    },
+    {
+     "match": "e00b62b544ba4129ded230c9b0070d16",
+     "name": "Torino v Cagliari",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2904,
+     "odds": 3.2350000000000003,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.2904,
+     "pull_clv": -0.0606,
+     "close_chance": 0.302,
+     "clv": -0.023,
+     "close_source": "close:betfair",
+     "close_odds": 3.3,
+     "xg": [
+      1.34,
+      1.0
+     ]
+    },
+    {
+     "match": "2876473402d898662157c4c2fbf7a033",
+     "name": "Genoa v Udinese",
+     "competition": "Serie A",
+     "code": "U25",
+     "chance": 0.5989,
+     "odds": 1.605,
+     "won": true,
+     "score": "0-2",
+     "half": "0-0",
+     "kickoff": "2026-12-20T17:00:00+00:00",
+     "pull_chance": 0.6048,
+     "pull_clv": -0.0293,
+     "close_chance": 0.6361,
+     "clv": 0.0209,
+     "close_source": "close:betfair",
+     "close_odds": 1.57,
+     "xg": [
+      0.27,
+      1.75
+     ]
+    },
+    {
+     "match": "552b63b2a82982737926242c050629ef",
+     "name": "Atalanta BC v Napoli",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3858,
+     "odds": 2.49,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-20T19:45:00+00:00",
+     "pull_chance": 0.3903,
+     "pull_clv": -0.0282,
+     "close_chance": 0.3892,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.64,
+      1.55
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|Serie A|30",
+   "name": "Serie A",
+   "target": 30,
+   "legs": 5,
+   "chance": 0.02788202736190519,
+   "odds": 30.062815214849994,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4633,
+     "odds": 2.085,
+     "won": true,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.4633,
+     "pull_clv": -0.034,
+     "close_chance": 0.4326,
+     "clv": -0.098,
+     "close_source": "close:betfair",
+     "close_odds": 2.3,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "name": "Lecce v Inter Milan",
+     "competition": "Serie A",
+     "code": "O25",
+     "chance": 0.6509,
+     "odds": 1.4849999999999999,
+     "won": true,
+     "score": "1-5",
+     "half": "0-3",
+     "kickoff": "2026-12-18T19:45:00+00:00",
+     "pull_chance": 0.6509,
+     "pull_clv": -0.0334,
+     "close_chance": 0.6442,
+     "clv": -0.0434,
+     "close_source": "close:betfair",
+     "close_odds": 1.55,
+     "xg": [
+      1.71,
+      1.77
+     ]
+    },
+    {
+     "match": "609b2e14389497dc5d19d823b8afba64",
+     "name": "AS Roma v Juventus",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5007,
+     "odds": 1.94,
+     "won": false,
+     "score": "0-3",
+     "half": "0-2",
+     "kickoff": "2026-12-19T19:45:00+00:00",
+     "pull_chance": 0.4609,
+     "pull_clv": -0.1059,
+     "close_chance": 0.4479,
+     "clv": -0.1311,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      0.91,
+      2.5
+     ]
+    },
+    {
+     "match": "e00b62b544ba4129ded230c9b0070d16",
+     "name": "Torino v Cagliari",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4786,
+     "odds": 2.01,
+     "won": true,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.4786,
+     "pull_clv": -0.038,
+     "close_chance": 0.4663,
+     "clv": -0.0627,
+     "close_source": "close:betfair",
+     "close_odds": 2.14,
+     "xg": [
+      1.34,
+      1.0
+     ]
+    },
+    {
+     "match": "552b63b2a82982737926242c050629ef",
+     "name": "Atalanta BC v Napoli",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3858,
+     "odds": 2.49,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-20T19:45:00+00:00",
+     "pull_chance": 0.3903,
+     "pull_clv": -0.0282,
+     "close_chance": 0.3892,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.64,
+      1.55
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|Serie A|40",
+   "name": "Serie A",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.020564817987171618,
+   "odds": 40.30029899999999,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2408,
+     "odds": 3.9,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.0609,
+     "close_chance": 0.2418,
+     "clv": -0.057,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "63ec986b44f57f7b3ac8236fcb1f5436",
+     "name": "AC Milan v Como",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3564,
+     "odds": 2.65,
+     "won": false,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-19T17:00:00+00:00",
+     "pull_chance": 0.3673,
+     "pull_clv": -0.0267,
+     "close_chance": 0.3619,
+     "clv": -0.041,
+     "close_source": "close:betfair",
+     "close_odds": 2.76,
+     "xg": [
+      1.62,
+      1.83
+     ]
+    },
+    {
+     "match": "609b2e14389497dc5d19d823b8afba64",
+     "name": "AS Roma v Juventus",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5007,
+     "odds": 1.94,
+     "won": false,
+     "score": "0-3",
+     "half": "0-2",
+     "kickoff": "2026-12-19T19:45:00+00:00",
+     "pull_chance": 0.4609,
+     "pull_clv": -0.1059,
+     "close_chance": 0.4479,
+     "clv": -0.1311,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      0.91,
+      2.5
+     ]
+    },
+    {
+     "match": "e00b62b544ba4129ded230c9b0070d16",
+     "name": "Torino v Cagliari",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4786,
+     "odds": 2.01,
+     "won": true,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.4786,
+     "pull_clv": -0.038,
+     "close_chance": 0.4663,
+     "clv": -0.0627,
+     "close_source": "close:betfair",
+     "close_odds": 2.14,
+     "xg": [
+      1.34,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|Serie A|50",
+   "name": "Serie A",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.016366127524194574,
+   "odds": 50.18527799999999,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2408,
+     "odds": 3.9,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.0609,
+     "close_chance": 0.2418,
+     "clv": -0.057,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "609b2e14389497dc5d19d823b8afba64",
+     "name": "AS Roma v Juventus",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5007,
+     "odds": 1.94,
+     "won": false,
+     "score": "0-3",
+     "half": "0-2",
+     "kickoff": "2026-12-19T19:45:00+00:00",
+     "pull_chance": 0.4609,
+     "pull_clv": -0.1059,
+     "close_chance": 0.4479,
+     "clv": -0.1311,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      0.91,
+      2.5
+     ]
+    },
+    {
+     "match": "14c4687a6704cdfd2e1fbec6e1830d9d",
+     "name": "Fiorentina v Bologna",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2836,
+     "odds": 3.3,
+     "won": false,
+     "score": "1-3",
+     "half": "1-0",
+     "kickoff": "2026-12-20T11:30:00+00:00",
+     "pull_chance": 0.2836,
+     "pull_clv": -0.0641,
+     "close_chance": 0.2754,
+     "clv": -0.0912,
+     "close_source": "close:betfair",
+     "close_odds": 3.6,
+     "xg": [
+      0.97,
+      1.84
+     ]
+    },
+    {
+     "match": "e00b62b544ba4129ded230c9b0070d16",
+     "name": "Torino v Cagliari",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4786,
+     "odds": 2.01,
+     "won": true,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.4786,
+     "pull_clv": -0.038,
+     "close_chance": 0.4663,
+     "clv": -0.0627,
+     "close_source": "close:betfair",
+     "close_odds": 2.14,
+     "xg": [
+      1.34,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 3,
+   "chance": 0.034100349871833274,
+   "odds": 25.03605,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2408,
+     "odds": 3.9,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.0609,
+     "close_chance": 0.2418,
+     "clv": -0.057,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "name": "Liverpool v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.5217,
+     "odds": 1.85,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-19T17:30:00+00:00",
+     "pull_chance": 0.5112,
+     "pull_clv": -0.0543,
+     "close_chance": 0.5291,
+     "clv": -0.0212,
+     "close_source": "close:betfair",
+     "close_odds": 1.88,
+     "xg": [
+      1.65,
+      1.34
+     ]
+    },
+    {
+     "match": "99bda48fd8bed04e7157ac15a1b50a9a",
+     "name": "Chelsea v Aston Villa",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2715,
+     "odds": 3.47,
+     "won": true,
+     "score": "0-2",
+     "half": "0-2",
+     "kickoff": "2026-12-21T20:00:00+00:00",
+     "pull_chance": 0.2782,
+     "pull_clv": -0.0346,
+     "close_chance": 0.2718,
+     "clv": -0.0569,
+     "close_source": "close:betfair",
+     "close_odds": 3.65,
+     "xg": [
+      1.12,
+      1.56
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|Top 5 leagues|30",
+   "name": "Top 5 leagues",
+   "target": 30,
+   "legs": 3,
+   "chance": 0.028437722317742192,
+   "odds": 30.104100000000003,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2408,
+     "odds": 3.9,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.0609,
+     "close_chance": 0.2418,
+     "clv": -0.057,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "552b63b2a82982737926242c050629ef",
+     "name": "Atalanta BC v Napoli",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3858,
+     "odds": 2.49,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-20T19:45:00+00:00",
+     "pull_chance": 0.3903,
+     "pull_clv": -0.0282,
+     "close_chance": 0.3892,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.64,
+      1.55
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3061,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|Top 5 leagues|40",
+   "name": "Top 5 leagues",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.0209787450290366,
+   "odds": 40.1277942,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2408,
+     "odds": 3.9,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.0609,
+     "close_chance": 0.2418,
+     "clv": -0.057,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "609b2e14389497dc5d19d823b8afba64",
+     "name": "AS Roma v Juventus",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5007,
+     "odds": 1.94,
+     "won": false,
+     "score": "0-3",
+     "half": "0-2",
+     "kickoff": "2026-12-19T19:45:00+00:00",
+     "pull_chance": 0.4609,
+     "pull_clv": -0.1059,
+     "close_chance": 0.4479,
+     "clv": -0.1311,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      0.91,
+      2.5
+     ]
+    },
+    {
+     "match": "552b63b2a82982737926242c050629ef",
+     "name": "Atalanta BC v Napoli",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3858,
+     "odds": 2.49,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-20T19:45:00+00:00",
+     "pull_chance": 0.3903,
+     "pull_clv": -0.0282,
+     "close_chance": 0.3892,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.64,
+      1.55
+     ]
+    },
+    {
+     "match": "4f187b95a94aa710c1110225c05a7313",
+     "name": "Nottingham Forest v Everton",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.451,
+     "odds": 2.13,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.451,
+     "pull_clv": -0.0394,
+     "close_chance": 0.4016,
+     "clv": -0.1446,
+     "close_source": "close:betfair",
+     "close_odds": 2.48,
+     "xg": [
+      2.67,
+      0.81
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|Top 5 leagues|50",
+   "name": "Top 5 leagues",
+   "target": 50,
+   "legs": 5,
+   "chance": 0.016410071878882493,
+   "odds": 50.11224587550001,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4633,
+     "odds": 2.085,
+     "won": true,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.4633,
+     "pull_clv": -0.034,
+     "close_chance": 0.4326,
+     "clv": -0.098,
+     "close_source": "close:betfair",
+     "close_odds": 2.3,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "609b2e14389497dc5d19d823b8afba64",
+     "name": "AS Roma v Juventus",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5007,
+     "odds": 1.94,
+     "won": false,
+     "score": "0-3",
+     "half": "0-2",
+     "kickoff": "2026-12-19T19:45:00+00:00",
+     "pull_chance": 0.4609,
+     "pull_clv": -0.1059,
+     "close_chance": 0.4479,
+     "clv": -0.1311,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      0.91,
+      2.5
+     ]
+    },
+    {
+     "match": "2876473402d898662157c4c2fbf7a033",
+     "name": "Genoa v Udinese",
+     "competition": "Serie A",
+     "code": "U25",
+     "chance": 0.5989,
+     "odds": 1.605,
+     "won": true,
+     "score": "0-2",
+     "half": "0-0",
+     "kickoff": "2026-12-20T17:00:00+00:00",
+     "pull_chance": 0.6048,
+     "pull_clv": -0.0293,
+     "close_chance": 0.6361,
+     "clv": 0.0209,
+     "close_source": "close:betfair",
+     "close_odds": 1.57,
+     "xg": [
+      0.27,
+      1.75
+     ]
+    },
+    {
+     "match": "552b63b2a82982737926242c050629ef",
+     "name": "Atalanta BC v Napoli",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3858,
+     "odds": 2.49,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-20T19:45:00+00:00",
+     "pull_chance": 0.3903,
+     "pull_clv": -0.0282,
+     "close_chance": 0.3892,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.64,
+      1.55
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3061,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|All competitions|25",
+   "name": "All competitions",
+   "target": 25,
+   "legs": 3,
+   "chance": 0.034100349871833274,
+   "odds": 25.03605,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2408,
+     "odds": 3.9,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.0609,
+     "close_chance": 0.2418,
+     "clv": -0.057,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "name": "Liverpool v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.5217,
+     "odds": 1.85,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-19T17:30:00+00:00",
+     "pull_chance": 0.5112,
+     "pull_clv": -0.0543,
+     "close_chance": 0.5291,
+     "clv": -0.0212,
+     "close_source": "close:betfair",
+     "close_odds": 1.88,
+     "xg": [
+      1.65,
+      1.34
+     ]
+    },
+    {
+     "match": "99bda48fd8bed04e7157ac15a1b50a9a",
+     "name": "Chelsea v Aston Villa",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2715,
+     "odds": 3.47,
+     "won": true,
+     "score": "0-2",
+     "half": "0-2",
+     "kickoff": "2026-12-21T20:00:00+00:00",
+     "pull_chance": 0.2782,
+     "pull_clv": -0.0346,
+     "close_chance": 0.2718,
+     "clv": -0.0569,
+     "close_source": "close:betfair",
+     "close_odds": 3.65,
+     "xg": [
+      1.12,
+      1.56
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|All competitions|30",
+   "name": "All competitions",
+   "target": 30,
+   "legs": 3,
+   "chance": 0.028437722317742192,
+   "odds": 30.104100000000003,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2408,
+     "odds": 3.9,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.0609,
+     "close_chance": 0.2418,
+     "clv": -0.057,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3061,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    },
+    {
+     "match": "552b63b2a82982737926242c050629ef",
+     "name": "Atalanta BC v Napoli",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3858,
+     "odds": 2.49,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-20T19:45:00+00:00",
+     "pull_chance": 0.3903,
+     "pull_clv": -0.0282,
+     "close_chance": 0.3892,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.64,
+      1.55
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|All competitions|40",
+   "name": "All competitions",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.0209787450290366,
+   "odds": 40.1277942,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2408,
+     "odds": 3.9,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.0609,
+     "close_chance": 0.2418,
+     "clv": -0.057,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "609b2e14389497dc5d19d823b8afba64",
+     "name": "AS Roma v Juventus",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5007,
+     "odds": 1.94,
+     "won": false,
+     "score": "0-3",
+     "half": "0-2",
+     "kickoff": "2026-12-19T19:45:00+00:00",
+     "pull_chance": 0.4609,
+     "pull_clv": -0.1059,
+     "close_chance": 0.4479,
+     "clv": -0.1311,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      0.91,
+      2.5
+     ]
+    },
+    {
+     "match": "4f187b95a94aa710c1110225c05a7313",
+     "name": "Nottingham Forest v Everton",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.451,
+     "odds": 2.13,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.451,
+     "pull_clv": -0.0394,
+     "close_chance": 0.4016,
+     "clv": -0.1446,
+     "close_source": "close:betfair",
+     "close_odds": 2.48,
+     "xg": [
+      2.67,
+      0.81
+     ]
+    },
+    {
+     "match": "552b63b2a82982737926242c050629ef",
+     "name": "Atalanta BC v Napoli",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3858,
+     "odds": 2.49,
+     "won": false,
+     "score": "2-2",
+     "half": "1-2",
+     "kickoff": "2026-12-20T19:45:00+00:00",
+     "pull_chance": 0.3903,
+     "pull_clv": -0.0282,
+     "close_chance": 0.3892,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.56,
+     "xg": [
+      1.64,
+      1.55
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-18T15:30:13.601604+00:00|All competitions|50",
+   "name": "All competitions",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.016471294276373546,
+   "odds": 50.007948375000005,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "49b6a52e56428849ae93399bf72cae75",
+     "name": "Elversberg v Hamburger SV",
+     "competition": "Bundesliga",
+     "code": "1",
+     "chance": 0.5625,
+     "odds": 1.725,
+     "won": false,
+     "score": "1-1",
+     "half": "0-0",
+     "kickoff": "2026-12-19T14:30:00+00:00",
+     "pull_chance": 0.5625,
+     "pull_clv": -0.0297,
+     "close_chance": 0.5763,
+     "clv": -0.0059,
+     "close_source": "close:betfair",
+     "close_odds": 1.73,
+     "xg": [
+      2.68,
+      0.53
+     ]
+    },
+    {
+     "match": "716a71781cfd2a2fe8c573ce066ec64a",
+     "name": "Burnley v Stoke City",
+     "competition": "Championship",
+     "code": "2",
+     "chance": 0.3523,
+     "odds": 2.6950000000000003,
+     "won": false,
+     "score": "3-3",
+     "half": "0-2",
+     "kickoff": "2026-12-19T15:00:00+00:00",
+     "pull_chance": 0.3523,
+     "pull_clv": -0.0506,
+     "close_chance": 0.3679,
+     "clv": -0.0085,
+     "close_source": "close:betfair",
+     "close_odds": 2.7,
+     "xg": [
+      1.2,
+      2.17
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3061,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    },
+    {
+     "match": "99bda48fd8bed04e7157ac15a1b50a9a",
+     "name": "Chelsea v Aston Villa",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2715,
+     "odds": 3.47,
+     "won": true,
+     "score": "0-2",
+     "half": "0-2",
+     "kickoff": "2026-12-21T20:00:00+00:00",
+     "pull_chance": 0.2782,
+     "pull_clv": -0.0346,
+     "close_chance": 0.2718,
+     "clv": -0.0569,
+     "close_source": "close:betfair",
+     "close_odds": 3.65,
+     "xg": [
+      1.12,
+      1.56
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|Serie A|40",
+   "name": "Serie A",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.02033779853695897,
+   "odds": 40.03856999999999,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "1b63a3566be0565c98f62582f98a34e3",
+     "name": "Udinese v Frosinone",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3065,
+     "odds": 3.05,
+     "won": false,
+     "score": "2-3",
+     "half": "1-2",
+     "kickoff": "2026-12-11T19:45:00+00:00",
+     "pull_chance": 0.3065,
+     "pull_clv": -0.0652,
+     "close_chance": 0.3362,
+     "clv": 0.0254,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.17,
+      2.05
+     ]
+    },
+    {
+     "match": "e7d99229906cb5415e41b96f3e1319bc",
+     "name": "Cagliari v Venezia",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3447,
+     "odds": 2.75,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T14:00:00+00:00",
+     "pull_chance": 0.3689,
+     "pull_clv": 0.0145,
+     "close_chance": 0.363,
+     "clv": -0.0018,
+     "close_source": "close:betfair",
+     "close_odds": 2.74,
+     "xg": [
+      1.15,
+      0.44
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "782e788027c3b83404872cc28710d661",
+     "name": "Atalanta BC v Genoa",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.5376,
+     "odds": 1.8,
+     "won": true,
+     "score": "3-0",
+     "half": "1-0",
+     "kickoff": "2026-12-14T17:30:00+00:00",
+     "pull_chance": 0.5357,
+     "pull_clv": -0.0357,
+     "close_chance": 0.5544,
+     "clv": -0.0021,
+     "close_source": "close:betfair",
+     "close_odds": 1.8,
+     "xg": [
+      2.89,
+      0.99
+     ]
+    },
+    {
+     "match": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "name": "Lecce v Inter Milan",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.7572,
+     "odds": 1.3,
+     "won": true,
+     "score": "1-5",
+     "half": "0-3",
+     "kickoff": "2026-12-18T19:45:00+00:00",
+     "pull_chance": 0.771,
+     "pull_clv": 0.0023,
+     "close_chance": 0.7723,
+     "clv": 0.004,
+     "close_source": "close:betfair",
+     "close_odds": 1.29,
+     "xg": [
+      1.71,
+      1.77
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11T02:11:53.161777+00:00|Serie A|50",
+   "name": "Serie A",
+   "target": 50,
+   "legs": 5,
+   "chance": 0.016014334395867122,
+   "odds": 50.0482125,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 1,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "1b63a3566be0565c98f62582f98a34e3",
+     "name": "Udinese v Frosinone",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.3065,
+     "odds": 3.05,
+     "won": false,
+     "score": "2-3",
+     "half": "1-2",
+     "kickoff": "2026-12-11T19:45:00+00:00",
+     "pull_chance": 0.3065,
+     "pull_clv": -0.0652,
+     "close_chance": 0.3362,
+     "clv": 0.0254,
+     "close_source": "close:betfair",
+     "close_odds": 2.96,
+     "xg": [
+      1.17,
+      2.05
+     ]
+    },
+    {
+     "match": "e7d99229906cb5415e41b96f3e1319bc",
+     "name": "Cagliari v Venezia",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3447,
+     "odds": 2.75,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-12T14:00:00+00:00",
+     "pull_chance": 0.3689,
+     "pull_clv": 0.0145,
+     "close_chance": 0.363,
+     "clv": -0.0018,
+     "close_source": "close:betfair",
+     "close_odds": 2.74,
+     "xg": [
+      1.15,
+      0.44
+     ]
+    },
+    {
+     "match": "e13b3fcbc90c658c72551d15ac24dbff",
+     "name": "Lazio v AS Roma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4729,
+     "odds": 2.04,
+     "won": false,
+     "score": "2-1",
+     "half": "1-1",
+     "kickoff": "2026-12-13T11:30:00+00:00",
+     "pull_chance": 0.4684,
+     "pull_clv": -0.0445,
+     "close_chance": 0.4378,
+     "clv": -0.1069,
+     "close_source": "close:betfair",
+     "close_odds": 2.28,
+     "xg": [
+      2.14,
+      1.75
+     ]
+    },
+    {
+     "match": "39dfae8b536841370e74bd5579c9808b",
+     "name": "Napoli v AC Milan",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4233,
+     "odds": 2.25,
+     "won": false,
+     "score": "1-1",
+     "half": "0-0",
+     "kickoff": "2026-12-13T19:45:00+00:00",
+     "pull_chance": 0.4233,
+     "pull_clv": -0.0476,
+     "close_chance": 0.4259,
+     "clv": -0.0417,
+     "close_source": "close:betfair",
+     "close_odds": 2.34,
+     "xg": [
+      1.4,
+      0.69
+     ]
+    },
+    {
+     "match": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "name": "Lecce v Inter Milan",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.7572,
+     "odds": 1.3,
+     "won": true,
+     "score": "1-5",
+     "half": "0-3",
+     "kickoff": "2026-12-18T19:45:00+00:00",
+     "pull_chance": 0.771,
+     "pull_clv": 0.0023,
+     "close_chance": 0.7723,
+     "clv": 0.004,
+     "close_source": "close:betfair",
+     "close_odds": 1.29,
+     "xg": [
+      1.71,
+      1.77
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|Serie A|25",
+   "name": "Serie A",
+   "target": 25,
+   "legs": 3,
+   "chance": 0.03288126638243534,
+   "odds": 25.047,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4332,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.4633,
+     "pull_clv": 0.0193,
+     "close_chance": 0.4326,
+     "clv": -0.0483,
+     "close_source": "close:betfair",
+     "close_odds": 2.3,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "63ec986b44f57f7b3ac8236fcb1f5436",
+     "name": "AC Milan v Como",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2678,
+     "odds": 3.45,
+     "won": true,
+     "score": "1-1",
+     "half": "1-0",
+     "kickoff": "2026-12-19T17:00:00+00:00",
+     "pull_chance": 0.2687,
+     "pull_clv": -0.073,
+     "close_chance": 0.2736,
+     "clv": -0.0561,
+     "close_source": "close:betfair",
+     "close_odds": 3.65,
+     "xg": [
+      1.62,
+      1.83
+     ]
+    },
+    {
+     "match": "14c4687a6704cdfd2e1fbec6e1830d9d",
+     "name": "Fiorentina v Bologna",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2834,
+     "odds": 3.3,
+     "won": false,
+     "score": "1-3",
+     "half": "1-0",
+     "kickoff": "2026-12-20T11:30:00+00:00",
+     "pull_chance": 0.2836,
+     "pull_clv": -0.0641,
+     "close_chance": 0.2754,
+     "clv": -0.0912,
+     "close_source": "close:betfair",
+     "close_odds": 3.6,
+     "xg": [
+      0.97,
+      1.84
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|Serie A|30",
+   "name": "Serie A",
+   "target": 30,
+   "legs": 3,
+   "chance": 0.027052245929034123,
+   "odds": 30.105600000000006,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "b857ec611e5bcede079ed808e01ddc22",
+     "name": "Sassuolo v Parma",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.219,
+     "odds": 4.2,
+     "won": false,
+     "score": "4-1",
+     "half": "0-1",
+     "kickoff": "2026-12-19T14:00:00+00:00",
+     "pull_chance": 0.227,
+     "pull_clv": -0.0466,
+     "close_chance": 0.1945,
+     "clv": -0.1831,
+     "close_source": "close:betfair",
+     "close_odds": 5.1,
+     "xg": [
+      3.68,
+      0.94
+     ]
+    },
+    {
+     "match": "3696f180e157affafd42bcf81e2e1f5f",
+     "name": "Venezia v Monza",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4237,
+     "odds": 2.24,
+     "won": false,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.4203,
+     "pull_clv": -0.0585,
+     "close_chance": 0.3786,
+     "clv": -0.1519,
+     "close_source": "close:betfair",
+     "close_odds": 2.62,
+     "xg": [
+      1.26,
+      1.52
+     ]
+    },
+    {
+     "match": "2876473402d898662157c4c2fbf7a033",
+     "name": "Genoa v Udinese",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2915,
+     "odds": 3.2,
+     "won": false,
+     "score": "0-2",
+     "half": "0-0",
+     "kickoff": "2026-12-20T17:00:00+00:00",
+     "pull_chance": 0.3077,
+     "pull_clv": -0.0154,
+     "close_chance": 0.3214,
+     "clv": 0.0285,
+     "close_source": "close:betfair",
+     "close_odds": 3.1,
+     "xg": [
+      0.27,
+      1.75
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|Serie A|40",
+   "name": "Serie A",
+   "target": 40,
+   "legs": 3,
+   "chance": 0.019963531756841547,
+   "odds": 40.128,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2417,
+     "odds": 3.8,
+     "won": false,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.2408,
+     "pull_clv": -0.085,
+     "close_chance": 0.2418,
+     "clv": -0.0812,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "14c4687a6704cdfd2e1fbec6e1830d9d",
+     "name": "Fiorentina v Bologna",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2834,
+     "odds": 3.3,
+     "won": false,
+     "score": "1-3",
+     "half": "1-0",
+     "kickoff": "2026-12-20T11:30:00+00:00",
+     "pull_chance": 0.2836,
+     "pull_clv": -0.0641,
+     "close_chance": 0.2754,
+     "clv": -0.0912,
+     "close_source": "close:betfair",
+     "close_odds": 3.6,
+     "xg": [
+      0.97,
+      1.84
+     ]
+    },
+    {
+     "match": "2876473402d898662157c4c2fbf7a033",
+     "name": "Genoa v Udinese",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2915,
+     "odds": 3.2,
+     "won": false,
+     "score": "0-2",
+     "half": "0-0",
+     "kickoff": "2026-12-20T17:00:00+00:00",
+     "pull_chance": 0.3077,
+     "pull_clv": -0.0154,
+     "close_chance": 0.3214,
+     "clv": 0.0285,
+     "close_source": "close:betfair",
+     "close_odds": 3.1,
+     "xg": [
+      0.27,
+      1.75
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|Serie A|50",
+   "name": "Serie A",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.01577809847778958,
+   "odds": 50.1952,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4332,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.4633,
+     "pull_clv": 0.0193,
+     "close_chance": 0.4326,
+     "clv": -0.0483,
+     "close_source": "close:betfair",
+     "close_odds": 2.3,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "14c4687a6704cdfd2e1fbec6e1830d9d",
+     "name": "Fiorentina v Bologna",
+     "competition": "Serie A",
+     "code": "1",
+     "chance": 0.4136,
+     "odds": 2.3,
+     "won": false,
+     "score": "1-3",
+     "half": "1-0",
+     "kickoff": "2026-12-20T11:30:00+00:00",
+     "pull_chance": 0.4254,
+     "pull_clv": -0.0216,
+     "close_chance": 0.4738,
+     "clv": 0.0897,
+     "close_source": "close:betfair",
+     "close_odds": 2.1,
+     "xg": [
+      0.97,
+      1.84
+     ]
+    },
+    {
+     "match": "3696f180e157affafd42bcf81e2e1f5f",
+     "name": "Venezia v Monza",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.3021,
+     "odds": 3.1,
+     "won": true,
+     "score": "1-2",
+     "half": "1-1",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.3022,
+     "pull_clv": -0.0632,
+     "close_chance": 0.3303,
+     "clv": 0.0239,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.26,
+      1.52
+     ]
+    },
+    {
+     "match": "2876473402d898662157c4c2fbf7a033",
+     "name": "Genoa v Udinese",
+     "competition": "Serie A",
+     "code": "X",
+     "chance": 0.2915,
+     "odds": 3.2,
+     "won": false,
+     "score": "0-2",
+     "half": "0-0",
+     "kickoff": "2026-12-20T17:00:00+00:00",
+     "pull_chance": 0.3077,
+     "pull_clv": -0.0154,
+     "close_chance": 0.3214,
+     "clv": 0.0285,
+     "close_source": "close:betfair",
+     "close_odds": 3.1,
+     "xg": [
+      0.27,
+      1.75
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 3,
+   "chance": 0.03388404047763395,
+   "odds": 25.097600000000007,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4332,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.4633,
+     "pull_clv": 0.0193,
+     "close_chance": 0.4326,
+     "clv": -0.0483,
+     "close_source": "close:betfair",
+     "close_odds": 2.3,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "fc73f0c76cc7c7d2a4c371486578dddd",
+     "name": "Brentford v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2539,
+     "odds": 3.68,
+     "won": true,
+     "score": "1-4",
+     "half": "1-1",
+     "kickoff": "2026-12-19T12:30:00+00:00",
+     "pull_chance": 0.2559,
+     "pull_clv": -0.0583,
+     "close_chance": 0.2576,
+     "clv": -0.052,
+     "close_source": "close:betfair",
+     "close_odds": 3.85,
+     "xg": [
+      1.53,
+      1.63
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3081,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|Top 5 leagues|30",
+   "name": "Top 5 leagues",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028171575859491798,
+   "odds": 30.166224,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "name": "Liverpool v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.5106,
+     "odds": 1.9,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-19T17:30:00+00:00",
+     "pull_chance": 0.5112,
+     "pull_clv": -0.0287,
+     "close_chance": 0.5291,
+     "clv": 0.0053,
+     "close_source": "close:betfair",
+     "close_odds": 1.88,
+     "xg": [
+      1.65,
+      1.34
+     ]
+    },
+    {
+     "match": "e659a79df5633ddadf312a6330fbc67b",
+     "name": "Brighton and Hove Albion v Ipswich Town",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.7432,
+     "odds": 1.32,
+     "won": true,
+     "score": "4-0",
+     "half": "1-0",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.7484,
+     "pull_clv": -0.0121,
+     "close_chance": 0.767,
+     "clv": 0.0124,
+     "close_source": "close:betfair",
+     "close_odds": 1.3,
+     "xg": [
+      3.25,
+      1.11
+     ]
+    },
+    {
+     "match": "2e239394231e332cde58e71075761dab",
+     "name": "Union Berlin v TSG Hoffenheim",
+     "competition": "Bundesliga",
+     "code": "1",
+     "chance": 0.241,
+     "odds": 3.88,
+     "won": false,
+     "score": "1-5",
+     "half": "0-3",
+     "kickoff": "2026-12-20T16:30:00+00:00",
+     "pull_chance": 0.2334,
+     "pull_clv": -0.0944,
+     "close_chance": 0.2153,
+     "clv": -0.1646,
+     "close_source": "close:betfair",
+     "close_odds": 4.6,
+     "xg": [
+      0.93,
+      2.43
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3081,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|Top 5 leagues|50",
+   "name": "Top 5 leagues",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.016422088413680137,
+   "odds": 50.27704,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4332,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.4633,
+     "pull_clv": 0.0193,
+     "close_chance": 0.4326,
+     "clv": -0.0483,
+     "close_source": "close:betfair",
+     "close_odds": 2.3,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "name": "Liverpool v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.5106,
+     "odds": 1.9,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-19T17:30:00+00:00",
+     "pull_chance": 0.5112,
+     "pull_clv": -0.0287,
+     "close_chance": 0.5291,
+     "clv": 0.0053,
+     "close_source": "close:betfair",
+     "close_odds": 1.88,
+     "xg": [
+      1.65,
+      1.34
+     ]
+    },
+    {
+     "match": "2e239394231e332cde58e71075761dab",
+     "name": "Union Berlin v TSG Hoffenheim",
+     "competition": "Bundesliga",
+     "code": "1",
+     "chance": 0.241,
+     "odds": 3.88,
+     "won": false,
+     "score": "1-5",
+     "half": "0-3",
+     "kickoff": "2026-12-20T16:30:00+00:00",
+     "pull_chance": 0.2334,
+     "pull_clv": -0.0944,
+     "close_chance": 0.2153,
+     "clv": -0.1646,
+     "close_source": "close:betfair",
+     "close_odds": 4.6,
+     "xg": [
+      0.93,
+      2.43
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3081,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|All competitions|25",
+   "name": "All competitions",
+   "target": 25,
+   "legs": 3,
+   "chance": 0.03388404047763395,
+   "odds": 25.097600000000007,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4332,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.4633,
+     "pull_clv": 0.0193,
+     "close_chance": 0.4326,
+     "clv": -0.0483,
+     "close_source": "close:betfair",
+     "close_odds": 2.3,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "fc73f0c76cc7c7d2a4c371486578dddd",
+     "name": "Brentford v Newcastle United",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2539,
+     "odds": 3.68,
+     "won": true,
+     "score": "1-4",
+     "half": "1-1",
+     "kickoff": "2026-12-19T12:30:00+00:00",
+     "pull_chance": 0.2559,
+     "pull_clv": -0.0583,
+     "close_chance": 0.2576,
+     "clv": -0.052,
+     "close_source": "close:betfair",
+     "close_odds": 3.85,
+     "xg": [
+      1.53,
+      1.63
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3081,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|All competitions|30",
+   "name": "All competitions",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028171575859491798,
+   "odds": 30.166224,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "name": "Liverpool v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.5106,
+     "odds": 1.9,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-19T17:30:00+00:00",
+     "pull_chance": 0.5112,
+     "pull_clv": -0.0287,
+     "close_chance": 0.5291,
+     "clv": 0.0053,
+     "close_source": "close:betfair",
+     "close_odds": 1.88,
+     "xg": [
+      1.65,
+      1.34
+     ]
+    },
+    {
+     "match": "e659a79df5633ddadf312a6330fbc67b",
+     "name": "Brighton and Hove Albion v Ipswich Town",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.7432,
+     "odds": 1.32,
+     "won": true,
+     "score": "4-0",
+     "half": "1-0",
+     "kickoff": "2026-12-20T14:00:00+00:00",
+     "pull_chance": 0.7484,
+     "pull_clv": -0.0121,
+     "close_chance": 0.767,
+     "clv": 0.0124,
+     "close_source": "close:betfair",
+     "close_odds": 1.3,
+     "xg": [
+      3.25,
+      1.11
+     ]
+    },
+    {
+     "match": "2e239394231e332cde58e71075761dab",
+     "name": "Union Berlin v TSG Hoffenheim",
+     "competition": "Bundesliga",
+     "code": "1",
+     "chance": 0.241,
+     "odds": 3.88,
+     "won": false,
+     "score": "1-5",
+     "half": "0-3",
+     "kickoff": "2026-12-20T16:30:00+00:00",
+     "pull_chance": 0.2334,
+     "pull_clv": -0.0944,
+     "close_chance": 0.2153,
+     "clv": -0.1646,
+     "close_source": "close:betfair",
+     "close_odds": 4.6,
+     "xg": [
+      0.93,
+      2.43
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3081,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|All competitions|40",
+   "name": "All competitions",
+   "target": 40,
+   "legs": 3,
+   "chance": 0.020803272381862383,
+   "odds": 40.11338,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 0,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "250ed6ff49707e9c39e57916d695d6e7",
+     "name": "Universitatea Craiova v FC Copenhagen",
+     "competition": "Conference League",
+     "code": "X",
+     "chance": 0.2802,
+     "odds": 3.335,
+     "won": false,
+     "score": "0-3",
+     "half": "0-1",
+     "kickoff": "2026-12-17T20:00:00+00:00",
+     "pull_chance": 0.2802,
+     "pull_clv": -0.0655,
+     "close_chance": 0.2802,
+     "clv": -0.0655,
+     "close_source": "last_pull"
+    },
+    {
+     "match": "2e239394231e332cde58e71075761dab",
+     "name": "Union Berlin v TSG Hoffenheim",
+     "competition": "Bundesliga",
+     "code": "1",
+     "chance": 0.241,
+     "odds": 3.88,
+     "won": false,
+     "score": "1-5",
+     "half": "0-3",
+     "kickoff": "2026-12-20T16:30:00+00:00",
+     "pull_chance": 0.2334,
+     "pull_clv": -0.0944,
+     "close_chance": 0.2153,
+     "clv": -0.1646,
+     "close_source": "close:betfair",
+     "close_odds": 4.6,
+     "xg": [
+      0.93,
+      2.43
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3081,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15T05:56:49.463650+00:00|All competitions|50",
+   "name": "All competitions",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.016422088413680137,
+   "odds": 50.27704,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-22T15:26:31.365818+00:00",
+   "leg_results": [
+    {
+     "match": "a59c135ff20f24b122d68dc19653f8b5",
+     "name": "Frosinone v Lazio",
+     "competition": "Serie A",
+     "code": "2",
+     "chance": 0.4332,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-6",
+     "half": "0-2",
+     "kickoff": "2026-12-18T17:30:00+00:00",
+     "pull_chance": 0.4633,
+     "pull_clv": 0.0193,
+     "close_chance": 0.4326,
+     "clv": -0.0483,
+     "close_source": "close:betfair",
+     "close_odds": 2.3,
+     "xg": [
+      2.69,
+      2.81
+     ]
+    },
+    {
+     "match": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "name": "Liverpool v Tottenham Hotspur",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.5106,
+     "odds": 1.9,
+     "won": true,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-19T17:30:00+00:00",
+     "pull_chance": 0.5112,
+     "pull_clv": -0.0287,
+     "close_chance": 0.5291,
+     "clv": 0.0053,
+     "close_source": "close:betfair",
+     "close_odds": 1.88,
+     "xg": [
+      1.65,
+      1.34
+     ]
+    },
+    {
+     "match": "2e239394231e332cde58e71075761dab",
+     "name": "Union Berlin v TSG Hoffenheim",
+     "competition": "Bundesliga",
+     "code": "1",
+     "chance": 0.241,
+     "odds": 3.88,
+     "won": false,
+     "score": "1-5",
+     "half": "0-3",
+     "kickoff": "2026-12-20T16:30:00+00:00",
+     "pull_chance": 0.2334,
+     "pull_clv": -0.0944,
+     "close_chance": 0.2153,
+     "clv": -0.1646,
+     "close_source": "close:betfair",
+     "close_odds": 4.6,
+     "xg": [
+      0.93,
+      2.43
+     ]
+    },
+    {
+     "match": "005d267794d4bac59dfb8b4e7231c828",
+     "name": "FC Schalke 04 v Borussia Monchengladbach",
+     "competition": "Bundesliga",
+     "code": "2",
+     "chance": 0.3081,
+     "odds": 3.1,
+     "won": false,
+     "score": "2-1",
+     "half": "1-0",
+     "kickoff": "2026-12-20T18:30:00+00:00",
+     "pull_chance": 0.3307,
+     "pull_clv": 0.0252,
+     "close_chance": 0.3322,
+     "clv": 0.0298,
+     "close_source": "close:betfair",
+     "close_odds": 3.0,
+     "xg": [
+      1.39,
+      2.46
+     ]
+    }
+   ]
   }
  ],
  "timelines": {
@@ -38952,6 +41365,518 @@
     [
      "a",
      71
+    ]
+   ],
+   "reds": []
+  },
+  "a59c135ff20f24b122d68dc19653f8b5": {
+   "ko": "2026-12-18T17:30:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    2,
+    6
+   ],
+   "goals": [
+    [
+     "a",
+     29
+    ],
+    [
+     "a",
+     44
+    ],
+    [
+     "a",
+     46
+    ],
+    [
+     "a",
+     55
+    ],
+    [
+     "a",
+     63
+    ],
+    [
+     "a",
+     64
+    ],
+    [
+     "h",
+     82
+    ],
+    [
+     "h",
+     86
+    ]
+   ],
+   "reds": []
+  },
+  "2d1953b6e59e78fc4fa48b33501f0ed4": {
+   "ko": "2026-12-18T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    1,
+    5
+   ],
+   "goals": [
+    [
+     "a",
+     15
+    ],
+    [
+     "a",
+     17
+    ],
+    [
+     "a",
+     43
+    ],
+    [
+     "h",
+     55
+    ],
+    [
+     "a",
+     64
+    ],
+    [
+     "a",
+     83
+    ]
+   ],
+   "reds": []
+  },
+  "63ec986b44f57f7b3ac8236fcb1f5436": {
+   "ko": "2026-12-19T17:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    1,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     40
+    ],
+    [
+     "a",
+     62
+    ]
+   ],
+   "reds": []
+  },
+  "609b2e14389497dc5d19d823b8afba64": {
+   "ko": "2026-12-19T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    0,
+    3
+   ],
+   "goals": [
+    [
+     "a",
+     18
+    ],
+    [
+     "a",
+     42
+    ],
+    [
+     "a",
+     79
+    ]
+   ],
+   "reds": []
+  },
+  "14c4687a6704cdfd2e1fbec6e1830d9d": {
+   "ko": "2026-12-20T11:30:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    1,
+    3
+   ],
+   "goals": [
+    [
+     "h",
+     12
+    ],
+    [
+     "a",
+     51
+    ],
+    [
+     "a",
+     66
+    ],
+    [
+     "a",
+     87
+    ]
+   ],
+   "reds": [
+    [
+     "h",
+     54
+    ]
+   ]
+  },
+  "e00b62b544ba4129ded230c9b0070d16": {
+   "ko": "2026-12-20T14:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    1,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     31
+    ]
+   ],
+   "reds": []
+  },
+  "2876473402d898662157c4c2fbf7a033": {
+   "ko": "2026-12-20T17:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    0,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     68
+    ],
+    [
+     "a",
+     77
+    ]
+   ],
+   "reds": []
+  },
+  "552b63b2a82982737926242c050629ef": {
+   "ko": "2026-12-20T19:45:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    2,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     15
+    ],
+    [
+     "h",
+     40
+    ],
+    [
+     "a",
+     45
+    ],
+    [
+     "h",
+     65
+    ]
+   ],
+   "reds": []
+  },
+  "b857ec611e5bcede079ed808e01ddc22": {
+   "ko": "2026-12-19T14:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    4,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     40
+    ],
+    [
+     "h",
+     68
+    ],
+    [
+     "h",
+     89
+    ],
+    [
+     "h",
+     90
+    ],
+    [
+     "h",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "3696f180e157affafd42bcf81e2e1f5f": {
+   "ko": "2026-12-20T14:00:00+00:00",
+   "comp": "Serie A",
+   "ft": [
+    1,
+    2
+   ],
+   "goals": [
+    [
+     "h",
+     21
+    ],
+    [
+     "a",
+     28
+    ],
+    [
+     "a",
+     63
+    ]
+   ],
+   "reds": []
+  },
+  "49b6a52e56428849ae93399bf72cae75": {
+   "ko": "2026-12-19T14:30:00+00:00",
+   "comp": "Bundesliga",
+   "ft": [
+    1,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     49
+    ],
+    [
+     "h",
+     52
+    ]
+   ],
+   "reds": []
+  },
+  "005d267794d4bac59dfb8b4e7231c828": {
+   "ko": "2026-12-20T18:30:00+00:00",
+   "comp": "Bundesliga",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     30
+    ],
+    [
+     "a",
+     50
+    ],
+    [
+     "h",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "2e239394231e332cde58e71075761dab": {
+   "ko": "2026-12-20T16:30:00+00:00",
+   "comp": "Bundesliga",
+   "ft": [
+    1,
+    5
+   ],
+   "goals": [
+    [
+     "a",
+     6
+    ],
+    [
+     "a",
+     14
+    ],
+    [
+     "a",
+     43
+    ],
+    [
+     "a",
+     64
+    ],
+    [
+     "h",
+     79
+    ],
+    [
+     "a",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "716a71781cfd2a2fe8c573ce066ec64a": {
+   "ko": "2026-12-19T15:00:00+00:00",
+   "comp": "Championship",
+   "ft": [
+    3,
+    3
+   ],
+   "goals": [
+    [
+     "a",
+     23
+    ],
+    [
+     "a",
+     32
+    ],
+    [
+     "h",
+     50
+    ],
+    [
+     "h",
+     58
+    ],
+    [
+     "a",
+     65
+    ],
+    [
+     "h",
+     83
+    ]
+   ],
+   "reds": []
+  },
+  "6a21bda9a4928a268d1cf1c325cc4c2e": {
+   "ko": "2026-12-19T17:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     37
+    ],
+    [
+     "a",
+     55
+    ],
+    [
+     "h",
+     83
+    ]
+   ],
+   "reds": []
+  },
+  "4f187b95a94aa710c1110225c05a7313": {
+   "ko": "2026-12-20T14:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    1
+   ],
+   "goals": [
+    [
+     "h",
+     42
+    ],
+    [
+     "h",
+     60
+    ],
+    [
+     "a",
+     75
+    ]
+   ],
+   "reds": []
+  },
+  "99bda48fd8bed04e7157ac15a1b50a9a": {
+   "ko": "2026-12-21T20:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     9
+    ],
+    [
+     "a",
+     37
+    ]
+   ],
+   "reds": [
+    [
+     "a",
+     55
+    ]
+   ]
+  },
+  "fc73f0c76cc7c7d2a4c371486578dddd": {
+   "ko": "2026-12-19T12:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    1,
+    4
+   ],
+   "goals": [
+    [
+     "h",
+     4
+    ],
+    [
+     "a",
+     34
+    ],
+    [
+     "a",
+     47
+    ],
+    [
+     "a",
+     51
+    ],
+    [
+     "a",
+     57
+    ]
+   ],
+   "reds": [
+    [
+     "h",
+     31
+    ]
+   ]
+  },
+  "e659a79df5633ddadf312a6330fbc67b": {
+   "ko": "2026-12-20T14:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    4,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     36
+    ],
+    [
+     "h",
+     59
+    ],
+    [
+     "h",
+     68
+    ],
+    [
+     "h",
+     82
     ]
    ],
    "reds": []
