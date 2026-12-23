@@ -12806,7 +12806,7 @@
   }
  ],
  "results": {
-  "at": "2026-12-22T16:21:34.779186+00:00",
+  "at": "2026-12-23T16:08:53.213529+00:00",
   "done": {
    "005d267794d4bac59dfb8b4e7231c828": [
     2,
@@ -12968,13 +12968,6 @@
     0,
     0,
     "2026-12-12T15:00:00+00:00"
-   ],
-   "0e4ac9baa85b97d437b08b2f6a66e633": [
-    4,
-    2,
-    2,
-    1,
-    "2026-12-08T17:45:00+00:00"
    ],
    "0ee7d2de961840b4b4d87dbb1ba3655f": [
     2,
@@ -13193,13 +13186,6 @@
     0,
     "2026-12-12T13:00:00+00:00"
    ],
-   "2015587e6e21c65fdda2bdf16ffe276b": [
-    2,
-    0,
-    0,
-    0,
-    "2026-12-08T19:45:00+00:00"
-   ],
    "2135c982bba3ab1c80689ae647fdd117": [
     1,
     1,
@@ -13347,13 +13333,6 @@
     3,
     "2026-12-18T19:45:00+00:00"
    ],
-   "2d1a4524f5a01ba0fc111de996203378": [
-    0,
-    2,
-    0,
-    1,
-    "2026-12-08T20:00:00+00:00"
-   ],
    "2d570c6c039c264ed8f61c929c0d1788": [
     1,
     0,
@@ -13388,13 +13367,6 @@
     2,
     0,
     "2026-12-20T15:00:00+00:00"
-   ],
-   "2f13c5da1a2d2a94e4ceb59feca66992": [
-    2,
-    1,
-    1,
-    0,
-    "2026-12-08T20:00:00+00:00"
    ],
    "2ff05e8e8937a89b83cd5a39dc6ece49": [
     1,
@@ -13508,26 +13480,12 @@
     0,
     "2026-12-12T19:45:00+00:00"
    ],
-   "3b759854643eef665dffbb113e1cd755": [
-    2,
-    2,
-    1,
-    0,
-    "2026-12-08T19:45:00+00:00"
-   ],
    "3baadc83020fffc88db62884a1069b73": [
     4,
     1,
     3,
     1,
     "2026-12-12T14:30:00+00:00"
-   ],
-   "3bda297b51104eabf24efdd5e7760345": [
-    3,
-    3,
-    2,
-    0,
-    "2026-12-08T20:00:00+00:00"
    ],
    "3bef3bad1b2b9e9efce577c099539689": [
     2,
@@ -13780,6 +13738,13 @@
     0,
     0,
     "2026-12-19T15:00:00+00:00"
+   ],
+   "4f1841a9aef77583f8479fb1c91b014b": [
+    3,
+    1,
+    0,
+    1,
+    "2026-12-22T20:45:00+00:00"
    ],
    "4f187b95a94aa710c1110225c05a7313": [
     2,
@@ -14341,13 +14306,6 @@
     2,
     "2026-12-17T20:00:00+00:00"
    ],
-   "85c1782488b30523109ebc391efbd6b0": [
-    3,
-    2,
-    2,
-    1,
-    "2026-12-08T17:45:00+00:00"
-   ],
    "86f732609723b7b8d7aceda97a57073f": [
     2,
     1,
@@ -14361,13 +14319,6 @@
     0,
     0,
     "2026-12-09T17:45:00+00:00"
-   ],
-   "87632464088d5ba058a6778feb2dc1a7": [
-    3,
-    5,
-    1,
-    3,
-    "2026-12-08T20:00:00+00:00"
    ],
    "8905149fcbbe7b0fe6a708ea21e34f91": [
     0,
@@ -14600,13 +14551,6 @@
     0,
     "2026-12-17T20:00:00+00:00"
    ],
-   "9aeb221243f84003c1857479e76c7c09": [
-    3,
-    3,
-    1,
-    1,
-    "2026-12-08T20:00:00+00:00"
-   ],
    "9b7216840bd754a6b32ad6d557bca8ea": [
     2,
     0,
@@ -14726,6 +14670,13 @@
     0,
     "2026-12-12T19:45:00+00:00"
    ],
+   "a93e4f2c350026246c0a25c01fc0ee76": [
+    3,
+    2,
+    1,
+    0,
+    "2026-12-22T18:45:00+00:00"
+   ],
    "a9d88281b1746b83bc9b7faa51689886": [
     1,
     0,
@@ -14760,13 +14711,6 @@
     1,
     1,
     "2026-12-12T19:00:00+00:00"
-   ],
-   "afc6d69dfe736e86d3cab235f91c2c27": [
-    1,
-    1,
-    1,
-    0,
-    "2026-12-08T20:00:00+00:00"
    ],
    "b0e098cb07f4916a905fbc0863b15492": [
     5,
@@ -14894,13 +14838,6 @@
     0,
     "2026-12-09T19:45:00+00:00"
    ],
-   "be2b45def43d95fa2344420b4290e22c": [
-    2,
-    1,
-    1,
-    1,
-    "2026-12-08T20:00:00+00:00"
-   ],
    "bec1ad503aced23244a12656112a1292": [
     1,
     2,
@@ -14964,13 +14901,6 @@
     2,
     "2026-12-19T15:00:00+00:00"
    ],
-   "c37eddcccf96c6e365db48d92361243e": [
-    1,
-    1,
-    1,
-    0,
-    "2026-12-08T20:00:00+00:00"
-   ],
    "c4529f036d46ff186e78e6caad4e0852": [
     0,
     6,
@@ -15020,26 +14950,12 @@
     0,
     "2026-12-09T18:00:00+00:00"
    ],
-   "c864cc38ea603d8823b22046dbe99870": [
-    1,
-    0,
-    0,
-    0,
-    "2026-12-08T18:30:00+00:00"
-   ],
    "c915859ca33b0fcdeab9aaf80d57dff6": [
     2,
     1,
     2,
     0,
     "2026-12-13T20:00:00+00:00"
-   ],
-   "c9c3058395e023c35505d79c505f7c23": [
-    0,
-    0,
-    0,
-    0,
-    "2026-12-08T20:00:00+00:00"
    ],
    "ca9ff199a781912f8c0a2cd66b2d606a": [
     3,
@@ -15075,13 +14991,6 @@
     0,
     0,
     "2026-12-19T15:00:00+00:00"
-   ],
-   "cfcc80c16b9b15c3e694cf8468b177b0": [
-    1,
-    1,
-    1,
-    0,
-    "2026-12-08T19:45:00+00:00"
    ],
    "cfd920b2d2ab74a4aca0d260556fd330": [
     3,
@@ -15187,6 +15096,13 @@
     4,
     0,
     "2026-12-12T14:30:00+00:00"
+   ],
+   "d9943029b276cfb7ffcd29cc76e6b1d3": [
+    1,
+    1,
+    1,
+    0,
+    "2026-12-22T19:45:00+00:00"
    ],
    "d99f5a9ff1888d50bbdd89c9f4ea22b2": [
     1,
@@ -15307,13 +15223,6 @@
     1,
     "2026-12-13T11:30:00+00:00"
    ],
-   "e3164a93436757388aeb19b97fe7a967": [
-    0,
-    1,
-    0,
-    0,
-    "2026-12-08T19:45:00+00:00"
-   ],
    "e318db33dadbd04eb494dc55eb3b9765": [
     4,
     1,
@@ -15376,13 +15285,6 @@
     2,
     0,
     "2026-12-12T19:30:00+00:00"
-   ],
-   "eb5f38fa6074b27a098b8c534dba4347": [
-    1,
-    2,
-    0,
-    1,
-    "2026-12-08T19:45:00+00:00"
    ],
    "eb91e627fd6bc10792ca57add554bf33": [
     0,
@@ -15474,13 +15376,6 @@
     1,
     1,
     "2026-12-19T19:45:00+00:00"
-   ],
-   "efdccc2a1cc95b14be2d59c1097e90e4": [
-    2,
-    2,
-    0,
-    1,
-    "2026-12-08T19:45:00+00:00"
    ],
    "eff2ab2479ee721c1adb512cfe297f9a": [
     1,
@@ -15630,11 +15525,77 @@
     "FC St Gallen",
     "2026-12-19T17:00:00+00:00"
    ],
-   "2208d57fe772783606b588dfa8b956c1": [
-    "Greek Super League",
-    "Atromitos Athens",
-    "Olympiakos Piraeus",
-    "2026-12-13T15:00:00+00:00"
+   "0769faea51c65462be4cab5bfdd2f3ad": [
+    "League One",
+    "Stevenage",
+    "Reading",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": [
+    "Premier League",
+    "Tottenham Hotspur",
+    "Bournemouth",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "1ce889191716c2463b6fc13c224fcdab": [
+    "Championship",
+    "Queens Park Rangers",
+    "Bristol City",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "2caa9b855ce533c02bbd92cf2045e0b7": [
+    "League One",
+    "Leicester City",
+    "Wimbledon",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "314e3c225a7fd237280c9630b2cec9f2": [
+    "Championship",
+    "Cardiff City",
+    "Millwall",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "328eadc860cab9e8fb910ea92bc52281": [
+    "Championship",
+    "Blackburn Rovers",
+    "Birmingham City",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "32d328b76818dc0f00efa0b1ecd37e18": [
+    "League One",
+    "Burton Albion",
+    "Sheffield Wednesday",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "349745043b05effe34569290eedc0ba8": [
+    "Scottish Premiership",
+    "Celtic",
+    "Motherwell",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "3998996b8d02ea480fbdd9535c5ba3e4": [
+    "League One",
+    "Doncaster Rovers",
+    "Wigan Athletic",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "3b30b37910c1a84cb509453cb81d898d": [
+    "Championship",
+    "Stoke City",
+    "Wrexham AFC",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "3e22210b924cae5c2221b973e111dc93": [
+    "League One",
+    "Notts County",
+    "Cambridge United",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "43fa7650ff125831a111598d79f0e644": [
+    "League One",
+    "Peterborough United",
+    "Wycombe Wanderers",
+    "2026-12-26T15:00:00+00:00"
    ],
    "4458ac886f839280934619191faf76be": [
     "Greek Super League",
@@ -15642,17 +15603,11 @@
     "Panetolikos Agrinio",
     "2026-12-20T15:00:00+00:00"
    ],
-   "49d83143fae29d804942d9fa0d8945aa": [
-    "Swiss Super League",
-    "FC Zurich",
-    "Grasshopper Zürich",
-    "2026-12-12T17:00:00+00:00"
-   ],
-   "4f1841a9aef77583f8479fb1c91b014b": [
-    "Primeira Liga",
-    "Sporting Lisbon",
-    "Estoril",
-    "2026-12-22T20:45:00+00:00"
+   "4ef09d78018f0bcc1c0d7365760e00a8": [
+    "Championship",
+    "Sheffield United",
+    "Middlesbrough",
+    "2026-12-26T12:30:00+00:00"
    ],
    "592b678b0f51776333175cc4990ca4fd": [
     "Bundesliga",
@@ -15666,23 +15621,53 @@
     "FC Sion",
     "2026-12-20T15:30:00+00:00"
    ],
-   "6876137a775fc5e373286f88d7b22271": [
-    "Swiss Super League",
-    "BSC Young Boys",
-    "FC Lausanne-Sport",
-    "2026-12-12T19:30:00+00:00"
+   "61bf45ee8c5c3d4adbe8352cdab1a3fc": [
+    "Championship",
+    "West Ham United",
+    "Norwich City",
+    "2026-12-26T15:00:00+00:00"
    ],
-   "78ca67291c75c9dccb6907a337b23d0b": [
-    "Austrian Bundesliga",
-    "Rapid Wien",
-    "Ried",
-    "2026-12-12T18:30:00+00:00"
+   "7064340b123ba9c9621fc6e531258efa": [
+    "Premier League",
+    "Everton",
+    "Sunderland",
+    "2026-12-26T15:00:00+00:00"
    ],
-   "9310d6ff9ca1056cadd1b51e82170c48": [
-    "Swiss Super League",
-    "FC Lugano",
-    "FC Thun",
-    "2026-12-13T15:30:00+00:00"
+   "79dcbbbd67ed17ef1ca23339107867dc": [
+    "Championship",
+    "Preston North End",
+    "Derby County",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "8e5dc78d8cc905482fadfab96edc31c3": [
+    "Championship",
+    "Charlton Athletic",
+    "Southampton",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "8e8133e2ec3a82a9a7d031f065df1279": [
+    "League One",
+    "Bradford City",
+    "Stockport County FC",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "979b7e8121315bc681757f3856426d58": [
+    "League One",
+    "Milton Keynes Dons",
+    "Leyton Orient",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "9b2b8f1670af8c1e03edf1e9f5e2e2f7": [
+    "Premier League",
+    "Aston Villa",
+    "Leeds United",
+    "2026-12-26T12:30:00+00:00"
+   ],
+   "9f478edaec4fc063be0265735992857e": [
+    "Championship",
+    "Wolverhampton Wanderers",
+    "Swansea City",
+    "2026-12-26T15:00:00+00:00"
    ],
    "a34902d071576b5059b122dc229ac959": [
     "Swiss Super League",
@@ -15696,23 +15681,35 @@
     "FC Zurich",
     "2026-12-19T19:30:00+00:00"
    ],
-   "a93e4f2c350026246c0a25c01fc0ee76": [
-    "Primeira Liga",
-    "Braga",
-    "Académico de Viseu",
-    "2026-12-22T18:45:00+00:00"
+   "a85c893b7b5227423127b9fdfaa08c8c": [
+    "Championship",
+    "Bolton Wanderers",
+    "Burnley",
+    "2026-12-26T12:30:00+00:00"
    ],
-   "ab74bb13ea4143b2c0ee8e272ee41045": [
-    "Swiss Super League",
-    "FC St Gallen",
-    "FC Vaduz",
-    "2026-12-12T17:00:00+00:00"
+   "a9308d139486c3c9767c76add61aada4": [
+    "Premier League",
+    "Ipswich Town",
+    "Brentford",
+    "2026-12-26T15:00:00+00:00"
    ],
-   "b38ec650f4b3424d306bbad474efc702": [
-    "Swiss Super League",
-    "FC Luzern",
-    "Servette",
-    "2026-12-13T13:00:00+00:00"
+   "af9a1f698e37f88871e6429707c2c3dd": [
+    "League One",
+    "Huddersfield Town",
+    "Blackpool",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "b5e0cc7b85ce8076bc34ed6def01a063": [
+    "Championship",
+    "Lincoln City",
+    "West Bromwich Albion",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "b5fe91f371cc1453077461d9f654e248": [
+    "Scottish Premiership",
+    "Falkirk F.C.",
+    "Dundee United",
+    "2026-12-26T15:00:00+00:00"
    ],
    "c3b729d69758eeea360eae18488197d5": [
     "Swiss Super League",
@@ -15720,35 +15717,71 @@
     "FC Luzern",
     "2026-12-19T17:00:00+00:00"
    ],
+   "ca6a4b229dcd0334375cec5c0f041345": [
+    "League One",
+    "Luton",
+    "Bromley FC",
+    "2026-12-26T15:00:00+00:00"
+   ],
    "cfbfb43e7ffde821b9f5377284a52e5b": [
     "Greek Super League",
     "Olympiakos Piraeus",
     "AEK Athens",
     "2026-12-23T18:00:00+00:00"
    ],
-   "d195ea4807c7771081cf6dbe11e9ccf0": [
-    "Swiss Super League",
-    "FC Sion",
-    "FC Basel",
-    "2026-12-13T15:30:00+00:00"
+   "d78fc0486775a75ce53dc6facd551c6c": [
+    "Scottish Premiership",
+    "Dundee FC",
+    "St Mirren",
+    "2026-12-26T15:00:00+00:00"
    ],
-   "d9943029b276cfb7ffcd29cc76e6b1d3": [
+   "d922f07d0e54f5fa9b184e49187b4d6d": [
+    "Championship",
+    "Portsmouth",
+    "Watford",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "dab619d702ceb4abce79a14fee590e95": [
+    "Scottish Premiership",
+    "St Johnstone",
+    "Aberdeen",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "dd34bd63af924d4ede1e47384bd8183d": [
+    "Belgian Pro League",
+    "KV Kortrijk",
+    "Cercle Brugge KSV",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "df0b60b0e95be0e49e55591a8403e281": [
     "League One",
     "Mansfield Town",
-    "Leyton Orient",
-    "2026-12-22T19:45:00+00:00"
+    "Barnsley",
+    "2026-12-26T15:00:00+00:00"
    ],
-   "e283d167bbd6eee225215b137939ce0d": [
-    "La Liga 2",
-    "Oviedo",
-    "Real Sociedad B",
-    "2026-12-12T17:30:00+00:00"
+   "e2a2fa09d2bd02cdc67c863c701b4d39": [
+    "Premier League",
+    "Fulham",
+    "Brighton and Hove Albion",
+    "2026-12-26T15:00:00+00:00"
+   ],
+   "e5f81612089ea2b792405e98633bc293": [
+    "Belgian Pro League",
+    "Club Brugge",
+    "Charleroi",
+    "2026-12-26T12:30:00+00:00"
    ],
    "e88854a881046ceb9af7bb36f2aa019d": [
     "Swiss Super League",
     "Servette",
     "BSC Young Boys",
     "2026-12-20T15:30:00+00:00"
+   ],
+   "eaae0fff9c1e0ed9af2bbb01602a8320": [
+    "League One",
+    "Oxford United",
+    "Plymouth Argyle",
+    "2026-12-26T15:00:00+00:00"
    ]
   }
  }
