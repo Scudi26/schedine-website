@@ -1,7 +1,7 @@
 {
  "summary": {
-  "graded": 344,
-  "expected_hits": 8.54,
+  "graded": 356,
+  "expected_hits": 8.84,
   "actual_hits": 11,
   "by_name": {
    "National teams": {
@@ -15,13 +15,13 @@
     "actual": 5
    },
    "Top 5 leagues": {
-    "graded": 76,
-    "expected": 1.91,
+    "graded": 83,
+    "expected": 2.09,
     "actual": 2
    },
    "All competitions": {
-    "graded": 80,
-    "expected": 2.05,
+    "graded": 85,
+    "expected": 2.17,
     "actual": 2
    },
    "Champions League Tue": {
@@ -36,12 +36,12 @@
    }
   },
   "closing": {
-   "legs": 1461,
-   "close": 794,
+   "legs": 1512,
+   "close": 845,
    "pending": 0,
    "last_pull": 667,
-   "avg_clv": -0.043,
-   "avg_clv_close": -0.0435
+   "avg_clv": -0.0425,
+   "avg_clv_close": -0.0426
   }
  },
  "slips": [
@@ -33489,6 +33489,1296 @@
      ]
     }
    ]
+  },
+  {
+   "key": "2026-12-25T16:08:37.060048+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 5,
+   "chance": 0.034072765418897255,
+   "odds": 25.022252628600004,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 4,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+     "name": "Aston Villa v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4464,
+     "odds": 2.1550000000000002,
+     "won": true,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-26T12:30:00+00:00",
+     "pull_chance": 0.4464,
+     "pull_clv": -0.038,
+     "close_chance": 0.4497,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      1.66,
+      0.76
+     ]
+    },
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5156,
+     "odds": 1.88,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0307,
+     "close_chance": 0.5696,
+     "clv": 0.0708,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "a9308d139486c3c9767c76add61aada4",
+     "name": "Ipswich Town v Brentford",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5809,
+     "odds": 1.685,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5809,
+     "pull_clv": -0.0212,
+     "close_chance": 0.5723,
+     "clv": -0.0357,
+     "close_source": "close:betfair",
+     "close_odds": 1.74,
+     "xg": [
+      1.26,
+      1.05
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4323,
+     "odds": 2.2350000000000003,
+     "won": true,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.4323,
+     "pull_clv": -0.0338,
+     "close_chance": 0.4402,
+     "clv": -0.0162,
+     "close_source": "close:betfair",
+     "close_odds": 2.26,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "35e5fdddd98872b3c4efe4a58ce46563",
+     "name": "Coventry City v Chelsea",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5895,
+     "odds": 1.64,
+     "won": true,
+     "score": "1-3",
+     "half": "0-1",
+     "kickoff": "2026-12-27T14:00:00+00:00",
+     "pull_chance": 0.5895,
+     "pull_clv": -0.0332,
+     "close_chance": 0.6154,
+     "clv": 0.0093,
+     "close_source": "close:betfair",
+     "close_odds": 1.62,
+     "xg": [
+      1.35,
+      1.99
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-25T16:08:37.060048+00:00|Top 5 leagues|30",
+   "name": "Top 5 leagues",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.028067017490005196,
+   "odds": 30.39320708812501,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+     "name": "Aston Villa v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4464,
+     "odds": 2.1550000000000002,
+     "won": true,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-26T12:30:00+00:00",
+     "pull_chance": 0.4464,
+     "pull_clv": -0.038,
+     "close_chance": 0.4497,
+     "clv": -0.0309,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      1.66,
+      0.76
+     ]
+    },
+    {
+     "match": "a9308d139486c3c9767c76add61aada4",
+     "name": "Ipswich Town v Brentford",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5809,
+     "odds": 1.685,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5809,
+     "pull_clv": -0.0212,
+     "close_chance": 0.5723,
+     "clv": -0.0357,
+     "close_source": "close:betfair",
+     "close_odds": 1.74,
+     "xg": [
+      1.26,
+      1.05
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4323,
+     "odds": 2.2350000000000003,
+     "won": true,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.4323,
+     "pull_clv": -0.0338,
+     "close_chance": 0.4402,
+     "clv": -0.0162,
+     "close_source": "close:betfair",
+     "close_odds": 2.26,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "5b74cd66d034e40568553b0e702b69f1",
+     "name": "Manchester United v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2504,
+     "odds": 3.745,
+     "won": false,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-27T16:30:00+00:00",
+     "pull_chance": 0.2545,
+     "pull_clv": -0.0469,
+     "close_chance": 0.2479,
+     "clv": -0.0716,
+     "close_source": "close:betfair",
+     "close_odds": 4.0,
+     "xg": [
+      0.62,
+      1.07
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-25T16:08:37.060048+00:00|Top 5 leagues|40",
+   "name": "Top 5 leagues",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.020709498861718377,
+   "odds": 40.249987605,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5156,
+     "odds": 1.88,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0307,
+     "close_chance": 0.5696,
+     "clv": 0.0708,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "a9308d139486c3c9767c76add61aada4",
+     "name": "Ipswich Town v Brentford",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5809,
+     "odds": 1.685,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5809,
+     "pull_clv": -0.0212,
+     "close_chance": 0.5723,
+     "clv": -0.0357,
+     "close_source": "close:betfair",
+     "close_odds": 1.74,
+     "xg": [
+      1.26,
+      1.05
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4323,
+     "odds": 2.2350000000000003,
+     "won": true,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.4323,
+     "pull_clv": -0.0338,
+     "close_chance": 0.4402,
+     "clv": -0.0162,
+     "close_source": "close:betfair",
+     "close_odds": 2.26,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "680ffa7384c1137e4ff2049506e55af2",
+     "name": "Hull City v Liverpool",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.6478,
+     "odds": 1.5,
+     "won": false,
+     "score": "1-1",
+     "half": "0-1",
+     "kickoff": "2026-12-26T17:30:00+00:00",
+     "pull_chance": 0.657,
+     "pull_clv": -0.0145,
+     "close_chance": 0.6115,
+     "clv": -0.0827,
+     "close_source": "close:betfair",
+     "close_odds": 1.63,
+     "xg": [
+      1.56,
+      2.91
+     ]
+    },
+    {
+     "match": "ea74062cacb8d0c5b9267b578f2c63db",
+     "name": "Newcastle United v Manchester City",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.2469,
+     "odds": 3.79,
+     "won": false,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-26T20:00:00+00:00",
+     "pull_chance": 0.2691,
+     "pull_clv": 0.0199,
+     "close_chance": 0.2423,
+     "clv": -0.0817,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      0.97,
+      2.16
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-25T16:08:37.060048+00:00|All competitions|40",
+   "name": "All competitions",
+   "target": 40,
+   "legs": 5,
+   "chance": 0.020709498861718377,
+   "odds": 40.249987605,
+   "bonus": 0.03499999999999992,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5156,
+     "odds": 1.88,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0307,
+     "close_chance": 0.5696,
+     "clv": 0.0708,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "a9308d139486c3c9767c76add61aada4",
+     "name": "Ipswich Town v Brentford",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5809,
+     "odds": 1.685,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5809,
+     "pull_clv": -0.0212,
+     "close_chance": 0.5723,
+     "clv": -0.0357,
+     "close_source": "close:betfair",
+     "close_odds": 1.74,
+     "xg": [
+      1.26,
+      1.05
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4323,
+     "odds": 2.2350000000000003,
+     "won": true,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.4323,
+     "pull_clv": -0.0338,
+     "close_chance": 0.4402,
+     "clv": -0.0162,
+     "close_source": "close:betfair",
+     "close_odds": 2.26,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "680ffa7384c1137e4ff2049506e55af2",
+     "name": "Hull City v Liverpool",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.6478,
+     "odds": 1.5,
+     "won": false,
+     "score": "1-1",
+     "half": "0-1",
+     "kickoff": "2026-12-26T17:30:00+00:00",
+     "pull_chance": 0.657,
+     "pull_clv": -0.0145,
+     "close_chance": 0.6115,
+     "clv": -0.0827,
+     "close_source": "close:betfair",
+     "close_odds": 1.63,
+     "xg": [
+      1.56,
+      2.91
+     ]
+    },
+    {
+     "match": "ea74062cacb8d0c5b9267b578f2c63db",
+     "name": "Newcastle United v Manchester City",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.2469,
+     "odds": 3.79,
+     "won": false,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-26T20:00:00+00:00",
+     "pull_chance": 0.2691,
+     "pull_clv": 0.0199,
+     "close_chance": 0.2423,
+     "clv": -0.0817,
+     "close_source": "close:betfair",
+     "close_odds": 4.1,
+     "xg": [
+      0.97,
+      2.16
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-22T16:21:34.779186+00:00|Top 5 leagues|25",
+   "name": "Top 5 leagues",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.0335838348713219,
+   "odds": 25.077909999999996,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+     "name": "Aston Villa v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4357,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-26T12:30:00+00:00",
+     "pull_chance": 0.4464,
+     "pull_clv": -0.0179,
+     "close_chance": 0.4497,
+     "clv": -0.0107,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      1.66,
+      0.76
+     ]
+    },
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5104,
+     "odds": 1.9,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0204,
+     "close_chance": 0.5696,
+     "clv": 0.0822,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "a9308d139486c3c9767c76add61aada4",
+     "name": "Ipswich Town v Brentford",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5738,
+     "odds": 1.69,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5809,
+     "pull_clv": -0.0183,
+     "close_chance": 0.5723,
+     "clv": -0.0328,
+     "close_source": "close:betfair",
+     "close_odds": 1.74,
+     "xg": [
+      1.26,
+      1.05
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2632,
+     "odds": 3.55,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.2662,
+     "pull_clv": -0.055,
+     "close_chance": 0.268,
+     "clv": -0.0486,
+     "close_source": "close:betfair",
+     "close_odds": 3.7,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-22T16:21:34.779186+00:00|Top 5 leagues|30",
+   "name": "Top 5 leagues",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.027677251093785726,
+   "odds": 30.177840000000007,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+     "name": "Aston Villa v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4357,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-26T12:30:00+00:00",
+     "pull_chance": 0.4464,
+     "pull_clv": -0.0179,
+     "close_chance": 0.4497,
+     "clv": -0.0107,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      1.66,
+      0.76
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2632,
+     "odds": 3.55,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.2662,
+     "pull_clv": -0.055,
+     "close_chance": 0.268,
+     "clv": -0.0486,
+     "close_source": "close:betfair",
+     "close_odds": 3.7,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "ea74062cacb8d0c5b9267b578f2c63db",
+     "name": "Newcastle United v Manchester City",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.527,
+     "odds": 1.84,
+     "won": true,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-26T20:00:00+00:00",
+     "pull_chance": 0.4865,
+     "pull_clv": -0.1048,
+     "close_chance": 0.5061,
+     "clv": -0.0688,
+     "close_source": "close:betfair",
+     "close_odds": 1.97,
+     "xg": [
+      0.97,
+      2.16
+     ]
+    },
+    {
+     "match": "5b74cd66d034e40568553b0e702b69f1",
+     "name": "Manchester United v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.458,
+     "odds": 2.1,
+     "won": true,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-27T16:30:00+00:00",
+     "pull_chance": 0.4857,
+     "pull_clv": 0.02,
+     "close_chance": 0.4979,
+     "clv": 0.0456,
+     "close_source": "close:betfair",
+     "close_odds": 2.0,
+     "xg": [
+      0.62,
+      1.07
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-22T16:21:34.779186+00:00|Top 5 leagues|40",
+   "name": "Top 5 leagues",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.020558269511302928,
+   "odds": 40.086884,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5104,
+     "odds": 1.9,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0204,
+     "close_chance": 0.5696,
+     "clv": 0.0822,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2632,
+     "odds": 3.55,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.2662,
+     "pull_clv": -0.055,
+     "close_chance": 0.268,
+     "clv": -0.0486,
+     "close_source": "close:betfair",
+     "close_odds": 3.7,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "ea74062cacb8d0c5b9267b578f2c63db",
+     "name": "Newcastle United v Manchester City",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.527,
+     "odds": 1.84,
+     "won": true,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-26T20:00:00+00:00",
+     "pull_chance": 0.4865,
+     "pull_clv": -0.1048,
+     "close_chance": 0.5061,
+     "clv": -0.0688,
+     "close_source": "close:betfair",
+     "close_odds": 1.97,
+     "xg": [
+      0.97,
+      2.16
+     ]
+    },
+    {
+     "match": "5b74cd66d034e40568553b0e702b69f1",
+     "name": "Manchester United v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2904,
+     "odds": 3.23,
+     "won": false,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-27T16:30:00+00:00",
+     "pull_chance": 0.2597,
+     "pull_clv": -0.1612,
+     "close_chance": 0.2543,
+     "clv": -0.1786,
+     "close_source": "close:betfair",
+     "close_odds": 3.9,
+     "xg": [
+      0.62,
+      1.07
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-22T16:21:34.779186+00:00|Top 5 leagues|50",
+   "name": "Top 5 leagues",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.01627980873969421,
+   "odds": 50.05135799999999,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "7064340b123ba9c9621fc6e531258efa",
+     "name": "Everton v Sunderland",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2034,
+     "odds": 4.545,
+     "won": true,
+     "score": "0-2",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.2096,
+     "pull_clv": -0.0474,
+     "close_chance": 0.1904,
+     "clv": -0.1346,
+     "close_source": "close:betfair",
+     "close_odds": 5.2,
+     "xg": [
+      1.41,
+      1.04
+     ]
+    },
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5104,
+     "odds": 1.9,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0204,
+     "close_chance": 0.5696,
+     "clv": 0.0822,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2976,
+     "odds": 3.15,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.3015,
+     "pull_clv": -0.0503,
+     "close_chance": 0.2918,
+     "clv": -0.0808,
+     "close_source": "close:betfair",
+     "close_odds": 3.4,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "ea74062cacb8d0c5b9267b578f2c63db",
+     "name": "Newcastle United v Manchester City",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.527,
+     "odds": 1.84,
+     "won": true,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-26T20:00:00+00:00",
+     "pull_chance": 0.4865,
+     "pull_clv": -0.1048,
+     "close_chance": 0.5061,
+     "clv": -0.0688,
+     "close_source": "close:betfair",
+     "close_odds": 1.97,
+     "xg": [
+      0.97,
+      2.16
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-22T16:21:34.779186+00:00|All competitions|25",
+   "name": "All competitions",
+   "target": 25,
+   "legs": 4,
+   "chance": 0.0335838348713219,
+   "odds": 25.077909999999996,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+     "name": "Aston Villa v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4357,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-26T12:30:00+00:00",
+     "pull_chance": 0.4464,
+     "pull_clv": -0.0179,
+     "close_chance": 0.4497,
+     "clv": -0.0107,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      1.66,
+      0.76
+     ]
+    },
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5104,
+     "odds": 1.9,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0204,
+     "close_chance": 0.5696,
+     "clv": 0.0822,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "a9308d139486c3c9767c76add61aada4",
+     "name": "Ipswich Town v Brentford",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5738,
+     "odds": 1.69,
+     "won": false,
+     "score": "0-0",
+     "half": "0-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5809,
+     "pull_clv": -0.0183,
+     "close_chance": 0.5723,
+     "clv": -0.0328,
+     "close_source": "close:betfair",
+     "close_odds": 1.74,
+     "xg": [
+      1.26,
+      1.05
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2632,
+     "odds": 3.55,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.2662,
+     "pull_clv": -0.055,
+     "close_chance": 0.268,
+     "clv": -0.0486,
+     "close_source": "close:betfair",
+     "close_odds": 3.7,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-22T16:21:34.779186+00:00|All competitions|30",
+   "name": "All competitions",
+   "target": 30,
+   "legs": 4,
+   "chance": 0.027677251093785726,
+   "odds": 30.177840000000007,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+     "name": "Aston Villa v Leeds United",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.4357,
+     "odds": 2.2,
+     "won": true,
+     "score": "2-0",
+     "half": "2-0",
+     "kickoff": "2026-12-26T12:30:00+00:00",
+     "pull_chance": 0.4464,
+     "pull_clv": -0.0179,
+     "close_chance": 0.4497,
+     "clv": -0.0107,
+     "close_source": "close:betfair",
+     "close_odds": 2.22,
+     "xg": [
+      1.66,
+      0.76
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2632,
+     "odds": 3.55,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.2662,
+     "pull_clv": -0.055,
+     "close_chance": 0.268,
+     "clv": -0.0486,
+     "close_source": "close:betfair",
+     "close_odds": 3.7,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "ea74062cacb8d0c5b9267b578f2c63db",
+     "name": "Newcastle United v Manchester City",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.527,
+     "odds": 1.84,
+     "won": true,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-26T20:00:00+00:00",
+     "pull_chance": 0.4865,
+     "pull_clv": -0.1048,
+     "close_chance": 0.5061,
+     "clv": -0.0688,
+     "close_source": "close:betfair",
+     "close_odds": 1.97,
+     "xg": [
+      0.97,
+      2.16
+     ]
+    },
+    {
+     "match": "5b74cd66d034e40568553b0e702b69f1",
+     "name": "Manchester United v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "1",
+     "chance": 0.458,
+     "odds": 2.1,
+     "won": true,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-27T16:30:00+00:00",
+     "pull_chance": 0.4857,
+     "pull_clv": 0.02,
+     "close_chance": 0.4979,
+     "clv": 0.0456,
+     "close_source": "close:betfair",
+     "close_odds": 2.0,
+     "xg": [
+      0.62,
+      1.07
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-22T16:21:34.779186+00:00|All competitions|40",
+   "name": "All competitions",
+   "target": 40,
+   "legs": 4,
+   "chance": 0.020558269511302928,
+   "odds": 40.086884,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 2,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5104,
+     "odds": 1.9,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0204,
+     "close_chance": 0.5696,
+     "clv": 0.0822,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "X",
+     "chance": 0.2632,
+     "odds": 3.55,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.2662,
+     "pull_clv": -0.055,
+     "close_chance": 0.268,
+     "clv": -0.0486,
+     "close_source": "close:betfair",
+     "close_odds": 3.7,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "ea74062cacb8d0c5b9267b578f2c63db",
+     "name": "Newcastle United v Manchester City",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.527,
+     "odds": 1.84,
+     "won": true,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-26T20:00:00+00:00",
+     "pull_chance": 0.4865,
+     "pull_clv": -0.1048,
+     "close_chance": 0.5061,
+     "clv": -0.0688,
+     "close_source": "close:betfair",
+     "close_odds": 1.97,
+     "xg": [
+      0.97,
+      2.16
+     ]
+    },
+    {
+     "match": "5b74cd66d034e40568553b0e702b69f1",
+     "name": "Manchester United v Nottingham Forest",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2904,
+     "odds": 3.23,
+     "won": false,
+     "score": "2-0",
+     "half": "0-0",
+     "kickoff": "2026-12-27T16:30:00+00:00",
+     "pull_chance": 0.2597,
+     "pull_clv": -0.1612,
+     "close_chance": 0.2543,
+     "clv": -0.1786,
+     "close_source": "close:betfair",
+     "close_odds": 3.9,
+     "xg": [
+      0.62,
+      1.07
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-12-22T16:21:34.779186+00:00|All competitions|50",
+   "name": "All competitions",
+   "target": 50,
+   "legs": 4,
+   "chance": 0.01627980873969421,
+   "odds": 50.05135799999999,
+   "bonus": 0.0,
+   "landed": false,
+   "legs_won": 3,
+   "graded_at": "2026-12-29T16:06:37.242894+00:00",
+   "leg_results": [
+    {
+     "match": "7064340b123ba9c9621fc6e531258efa",
+     "name": "Everton v Sunderland",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2034,
+     "odds": 4.545,
+     "won": true,
+     "score": "0-2",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.2096,
+     "pull_clv": -0.0474,
+     "close_chance": 0.1904,
+     "clv": -0.1346,
+     "close_source": "close:betfair",
+     "close_odds": 5.2,
+     "xg": [
+      1.41,
+      1.04
+     ]
+    },
+    {
+     "match": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "name": "Fulham v Brighton and Hove Albion",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.5104,
+     "odds": 1.9,
+     "won": true,
+     "score": "0-4",
+     "half": "0-1",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.5156,
+     "pull_clv": -0.0204,
+     "close_chance": 0.5696,
+     "clv": 0.0822,
+     "close_source": "close:betfair",
+     "close_odds": 1.75,
+     "xg": [
+      0.31,
+      3.49
+     ]
+    },
+    {
+     "match": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+     "name": "Tottenham Hotspur v Bournemouth",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.2976,
+     "odds": 3.15,
+     "won": false,
+     "score": "1-0",
+     "half": "1-0",
+     "kickoff": "2026-12-26T15:00:00+00:00",
+     "pull_chance": 0.3015,
+     "pull_clv": -0.0503,
+     "close_chance": 0.2918,
+     "clv": -0.0808,
+     "close_source": "close:betfair",
+     "close_odds": 3.4,
+     "xg": [
+      1.34,
+      0.96
+     ]
+    },
+    {
+     "match": "ea74062cacb8d0c5b9267b578f2c63db",
+     "name": "Newcastle United v Manchester City",
+     "competition": "Premier League",
+     "code": "2",
+     "chance": 0.527,
+     "odds": 1.84,
+     "won": true,
+     "score": "1-2",
+     "half": "1-2",
+     "kickoff": "2026-12-26T20:00:00+00:00",
+     "pull_chance": 0.4865,
+     "pull_clv": -0.1048,
+     "close_chance": 0.5061,
+     "clv": -0.0688,
+     "close_source": "close:betfair",
+     "close_odds": 1.97,
+     "xg": [
+      0.97,
+      2.16
+     ]
+    }
+   ]
   }
  ],
  "timelines": {
@@ -41877,6 +43167,199 @@
     [
      "h",
      82
+    ]
+   ],
+   "reds": []
+  },
+  "4ef09d78018f0bcc1c0d7365760e00a8": {
+   "ko": "2026-12-26T12:30:00+00:00",
+   "comp": "Championship",
+   "ft": [
+    1,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     18
+    ]
+   ],
+   "reds": []
+  },
+  "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
+   "ko": "2026-12-26T12:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     16
+    ],
+    [
+     "h",
+     28
+    ]
+   ],
+   "reds": []
+  },
+  "7064340b123ba9c9621fc6e531258efa": {
+   "ko": "2026-12-26T15:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     41
+    ],
+    [
+     "a",
+     70
+    ]
+   ],
+   "reds": []
+  },
+  "e2a2fa09d2bd02cdc67c863c701b4d39": {
+   "ko": "2026-12-26T15:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    4
+   ],
+   "goals": [
+    [
+     "a",
+     6
+    ],
+    [
+     "a",
+     50
+    ],
+    [
+     "a",
+     57
+    ],
+    [
+     "a",
+     90
+    ]
+   ],
+   "reds": []
+  },
+  "a9308d139486c3c9767c76add61aada4": {
+   "ko": "2026-12-26T15:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    0,
+    0
+   ],
+   "goals": [],
+   "reds": []
+  },
+  "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
+   "ko": "2026-12-26T15:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    1,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     12
+    ]
+   ],
+   "reds": []
+  },
+  "680ffa7384c1137e4ff2049506e55af2": {
+   "ko": "2026-12-26T17:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    1,
+    1
+   ],
+   "goals": [
+    [
+     "a",
+     45
+    ],
+    [
+     "h",
+     60
+    ]
+   ],
+   "reds": []
+  },
+  "ea74062cacb8d0c5b9267b578f2c63db": {
+   "ko": "2026-12-26T20:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    1,
+    2
+   ],
+   "goals": [
+    [
+     "a",
+     17
+    ],
+    [
+     "h",
+     41
+    ],
+    [
+     "a",
+     44
+    ]
+   ],
+   "reds": []
+  },
+  "35e5fdddd98872b3c4efe4a58ce46563": {
+   "ko": "2026-12-27T14:00:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    1,
+    3
+   ],
+   "goals": [
+    [
+     "a",
+     7
+    ],
+    [
+     "a",
+     56
+    ],
+    [
+     "a",
+     62
+    ],
+    [
+     "h",
+     76
+    ]
+   ],
+   "reds": []
+  },
+  "5b74cd66d034e40568553b0e702b69f1": {
+   "ko": "2026-12-27T16:30:00+00:00",
+   "comp": "Premier League",
+   "ft": [
+    2,
+    0
+   ],
+   "goals": [
+    [
+     "h",
+     47
+    ],
+    [
+     "h",
+     51
     ]
    ],
    "reds": []
