@@ -30063,7 +30063,7 @@
   }
  ],
  "results": {
-  "at": "2026-12-30T17:49:03.144813+00:00",
+  "at": "2026-12-31T16:54:39.167627+00:00",
   "done": {
    "005d267794d4bac59dfb8b4e7231c828": [
     2,
@@ -30233,6 +30233,13 @@
     2,
     "2026-12-20T12:00:00+00:00"
    ],
+   "17aa0a8fc30c9f26db7f7b3036ad89e1": [
+    1,
+    2,
+    1,
+    1,
+    "2026-12-30T19:45:00+00:00"
+   ],
    "17eac1300540c6ee370a04dc0f45d6e0": [
     0,
     0,
@@ -30246,6 +30253,13 @@
     0,
     1,
     "2026-12-29T19:45:00+00:00"
+   ],
+   "1ab7c73655a4bd8084c599fdfed40988": [
+    3,
+    0,
+    2,
+    0,
+    "2026-12-30T19:45:00+00:00"
    ],
    "1bd7aa1e3f60563a1a32de29f80587e9": [
     0,
@@ -30485,6 +30499,13 @@
     0,
     "2026-12-26T15:00:00+00:00"
    ],
+   "3a22512dccf13c475e6592e80fc898e3": [
+    2,
+    5,
+    2,
+    1,
+    "2026-12-30T20:15:00+00:00"
+   ],
    "3a8a0327a6a585cdd3db6edda80b856c": [
     0,
     3,
@@ -30723,6 +30744,13 @@
     0,
     "2026-12-26T19:45:00+00:00"
    ],
+   "59173e89b34c91bdb63264dfe7bc8d44": [
+    1,
+    3,
+    1,
+    2,
+    "2026-12-30T19:30:00+00:00"
+   ],
    "5a118f006649487735ad8541c4190c49": [
     3,
     0,
@@ -30771,6 +30799,13 @@
     0,
     2,
     "2026-12-19T19:45:00+00:00"
+   ],
+   "614e16c3fea8e90c03ccb61f5f66eea7": [
+    0,
+    2,
+    0,
+    0,
+    "2026-12-30T19:30:00+00:00"
    ],
    "61bf45ee8c5c3d4adbe8352cdab1a3fc": [
     1,
@@ -30898,6 +30933,13 @@
     2,
     "2026-12-19T15:00:00+00:00"
    ],
+   "7173e037440dfe4d2677523af25d7a9c": [
+    2,
+    2,
+    2,
+    0,
+    "2026-12-30T19:30:00+00:00"
+   ],
    "725bda00c218e33bda085f87ce847b52": [
     1,
     3,
@@ -30960,6 +31002,13 @@
     0,
     0,
     "2026-12-29T19:45:00+00:00"
+   ],
+   "790a640b1f3643b34515321d27c49149": [
+    0,
+    0,
+    0,
+    0,
+    "2026-12-30T19:45:00+00:00"
    ],
    "79dcbbbd67ed17ef1ca23339107867dc": [
     1,
@@ -31149,6 +31198,20 @@
     2,
     0,
     "2026-12-20T12:30:00+00:00"
+   ],
+   "9c2249676e25040a6e28e430b8067ed3": [
+    0,
+    4,
+    0,
+    1,
+    "2026-12-30T20:15:00+00:00"
+   ],
+   "9d9180226dc7290c9f2031a598678ed0": [
+    1,
+    1,
+    1,
+    0,
+    "2026-12-30T20:15:00+00:00"
    ],
    "9dd42e92d8bdd4f00d3e2edff87ca23b": [
     0,
@@ -31500,6 +31563,13 @@
     1,
     "2026-12-19T12:00:00+00:00"
    ],
+   "d7690d3de319809afb38e627cffedcf4": [
+    1,
+    1,
+    1,
+    1,
+    "2026-12-30T19:45:00+00:00"
+   ],
    "d77966ec6ba0c8de6c15541c939b1485": [
     2,
     2,
@@ -31584,6 +31654,13 @@
     0,
     "2026-12-29T19:45:00+00:00"
    ],
+   "dd26c58d8d16d61459d2f466db206ed5": [
+    1,
+    2,
+    1,
+    2,
+    "2026-12-30T19:30:00+00:00"
+   ],
    "dd2aa42799b26ee608f10caf910b2c74": [
     1,
     1,
@@ -31660,6 +31737,13 @@
     1,
     0,
     "2026-12-20T14:00:00+00:00"
+   ],
+   "e7ff75466d68b3ed4cf5991364aaf453": [
+    2,
+    1,
+    2,
+    0,
+    "2026-12-30T19:45:00+00:00"
    ],
    "e94f5c71026ade0f402b327edd012325": [
     1,
@@ -31801,6 +31885,13 @@
     0,
     "2026-12-19T15:00:00+00:00"
    ],
+   "f75d58e41afc77de7f5e1fbf892a579d": [
+    2,
+    0,
+    1,
+    0,
+    "2026-12-30T19:30:00+00:00"
+   ],
    "f899fb2ee707e3a74b06585d50c49aab": [
     1,
     2,
@@ -31828,6 +31919,13 @@
     0,
     0,
     "2026-12-19T18:00:00+00:00"
+   ],
+   "ff10d6d866152ad58b51dba063e53230": [
+    1,
+    0,
+    1,
+    0,
+    "2026-12-30T19:45:00+00:00"
    ]
   },
   "watch": {
@@ -31842,6 +31940,18 @@
     "Burnley",
     "Sheffield United",
     "2027-01-01T17:30:00+00:00"
+   ],
+   "068144fa8f5b5ff0b6f9a9161eff6138": [
+    "La Liga 2",
+    "Córdoba",
+    "Andorra CF",
+    "2027-01-03T13:00:00+00:00"
+   ],
+   "09a1643e0495950789e13e32525a42da": [
+    "La Liga 2",
+    "Granada CF",
+    "Almería",
+    "2027-01-02T20:00:00+00:00"
    ],
    "0adfaae378e6b3c226a470a9b771409e": [
     "Premier League",
@@ -31873,11 +31983,17 @@
     "Milton Keynes Dons",
     "2027-01-01T15:00:00+00:00"
    ],
-   "17aa0a8fc30c9f26db7f7b3036ad89e1": [
-    "Scottish Premiership",
-    "Dundee United",
-    "Celtic",
-    "2026-12-30T19:45:00+00:00"
+   "14aa97859c7975865ba92d0bcedc91c3": [
+    "Primeira Liga",
+    "Moreirense FC",
+    "Académico de Viseu",
+    "2027-01-03T15:30:00+00:00"
+   ],
+   "16d4202a7f755779fa815ff5d73699b1": [
+    "Ligue 1",
+    "Le Mans FC",
+    "Lyon",
+    "2027-01-03T14:00:00+00:00"
    ],
    "19cd4e77eb4b0ccc0a46af26273d2cc6": [
     "Serie A",
@@ -31885,17 +32001,29 @@
     "Lazio",
     "2027-01-02T14:00:00+00:00"
    ],
-   "1ab7c73655a4bd8084c599fdfed40988": [
-    "Scottish Premiership",
-    "Rangers",
-    "Dundee FC",
-    "2026-12-30T19:45:00+00:00"
-   ],
    "1bc2adecf74f1d68e8e32c5d96fdba5b": [
     "Championship",
     "West Bromwich Albion",
     "Stoke City",
     "2027-01-01T15:00:00+00:00"
+   ],
+   "21a1e2ea6ee3772f08e760905c541ce9": [
+    "Ligue 1",
+    "Paris FC",
+    "Le Havre",
+    "2027-01-03T16:15:00+00:00"
+   ],
+   "21f498137d04d93d35bf418f2a99467a": [
+    "Ligue 1",
+    "AS Monaco",
+    "Nice",
+    "2027-01-02T20:00:00+00:00"
+   ],
+   "24b0001e0f61d0669a43906bf86fe4ee": [
+    "Ligue 2",
+    "Montpellier",
+    "Guingamp",
+    "2027-01-02T18:00:00+00:00"
    ],
    "2b6b1e061864a59d84c05cd379520c95": [
     "League One",
@@ -31915,17 +32043,17 @@
     "CA Osasuna",
     "2027-01-02T17:30:00+00:00"
    ],
-   "3a22512dccf13c475e6592e80fc898e3": [
-    "Premier League",
-    "Aston Villa",
-    "Liverpool",
-    "2026-12-30T20:15:00+00:00"
-   ],
    "3db4d9ab526996b32653b5a59ab623f0": [
     "Championship",
     "Millwall",
     "Wolverhampton Wanderers",
     "2027-01-01T12:30:00+00:00"
+   ],
+   "4090dc4cb10ca182aaeceebaf1ec4eea": [
+    "Ligue 1",
+    "Toulouse",
+    "Angers",
+    "2027-01-02T20:00:00+00:00"
    ],
    "43bc230437ade11938c5728369187b26": [
     "La Liga 2",
@@ -31951,11 +32079,35 @@
     "Lincoln City",
     "2027-01-01T15:00:00+00:00"
    ],
+   "4702c08839779282168d2aa43c5574e3": [
+    "La Liga",
+    "Espanyol",
+    "Barcelona",
+    "2027-01-02T20:00:00+00:00"
+   ],
    "492547ec98d3a41f3820acf0f0735516": [
     "League One",
     "Barnsley",
     "Notts County",
     "2027-01-01T15:00:00+00:00"
+   ],
+   "4a44ba4af189b53114dec27d2732e98e": [
+    "Serie A",
+    "Inter Milan",
+    "Sassuolo",
+    "2027-01-03T11:30:00+00:00"
+   ],
+   "4bd66ae5f4eab058b126a6429c2a429f": [
+    "Ligue 2",
+    "Grenoble",
+    "Sochaux",
+    "2027-01-02T18:00:00+00:00"
+   ],
+   "53155e04237a95a51fdf43b877839d10": [
+    "La Liga",
+    "Villarreal",
+    "Sevilla",
+    "2027-01-03T13:00:00+00:00"
    ],
    "548e3a827dcbe0ca258fc8b87c6cf651": [
     "Serie A",
@@ -31963,11 +32115,11 @@
     "Frosinone",
     "2027-01-02T17:00:00+00:00"
    ],
-   "59173e89b34c91bdb63264dfe7bc8d44": [
-    "Premier League",
-    "Coventry City",
-    "Brentford",
-    "2026-12-30T19:30:00+00:00"
+   "59cacc326bd8d731bcd2319bd9a58cd2": [
+    "Serie A",
+    "Udinese",
+    "Atalanta BC",
+    "2027-01-03T14:00:00+00:00"
    ],
    "5b81cd2df3e19c274d7ffdd0519c5c16": [
     "Championship",
@@ -31981,17 +32133,17 @@
     "Charlton Athletic",
     "2027-01-01T15:00:00+00:00"
    ],
-   "614e16c3fea8e90c03ccb61f5f66eea7": [
-    "Premier League",
-    "Crystal Palace",
-    "Bournemouth",
-    "2026-12-30T19:30:00+00:00"
-   ],
    "65fb374c9824e5fc73c075002d5bf2d9": [
     "Premier League",
     "Brentford",
     "Crystal Palace",
     "2027-01-02T15:00:00+00:00"
+   ],
+   "6776264263d5e568f589adf3611aea7b": [
+    "Premier League",
+    "Chelsea",
+    "Newcastle United",
+    "2027-01-03T14:00:00+00:00"
    ],
    "69cac53d669bdd8b4f232c9a95a51e4a": [
     "League One",
@@ -31999,17 +32151,17 @@
     "Leicester City",
     "2027-01-01T15:00:00+00:00"
    ],
-   "7173e037440dfe4d2677523af25d7a9c": [
+   "71ae98755d91051c7f0644ef3f811520": [
     "Premier League",
-    "Newcastle United",
-    "Nottingham Forest",
-    "2026-12-30T19:30:00+00:00"
+    "Manchester City",
+    "Tottenham Hotspur",
+    "2027-01-03T16:30:00+00:00"
    ],
-   "790a640b1f3643b34515321d27c49149": [
-    "Scottish Premiership",
-    "St Johnstone",
-    "Hearts",
-    "2026-12-30T19:45:00+00:00"
+   "7d56b8bc009bdf006441f03ecab8da12": [
+    "Ligue 2",
+    "Rodez AF",
+    "Red Star",
+    "2027-01-02T18:00:00+00:00"
    ],
    "876fa4d62384387aca6823494816dd84": [
     "Championship",
@@ -32023,17 +32175,29 @@
     "West Ham United",
     "2027-01-01T15:00:00+00:00"
    ],
-   "9c2249676e25040a6e28e430b8067ed3": [
-    "Premier League",
-    "Ipswich Town",
-    "Chelsea",
-    "2026-12-30T20:15:00+00:00"
+   "8f6ffa84b862696e58ac925c172d29dc": [
+    "Ligue 1",
+    "Lorient",
+    "Auxerre",
+    "2027-01-02T20:00:00+00:00"
    ],
-   "9d9180226dc7290c9f2031a598678ed0": [
-    "Primeira Liga",
-    "Estoril",
-    "Alverca",
-    "2026-12-30T20:15:00+00:00"
+   "9027e1f325e60469973013606934fe95": [
+    "Ligue 2",
+    "Clermont",
+    "Pau FC",
+    "2027-01-02T18:00:00+00:00"
+   ],
+   "906346f7b6b9a79b8e1995cdcbfc8120": [
+    "Ligue 1",
+    "Troyes",
+    "Rennes",
+    "2027-01-02T20:00:00+00:00"
+   ],
+   "98c1ced08a0ac8a0b3456f9d863eaae4": [
+    "Ligue 1",
+    "Lille",
+    "Strasbourg",
+    "2027-01-03T16:15:00+00:00"
    ],
    "9db614aa2f2d00917bc7e7b8f09b820c": [
     "Championship",
@@ -32083,6 +32247,12 @@
     "Marseille",
     "2027-01-02T16:00:00+00:00"
    ],
+   "c56867f3f674ea9250a42bfb53903091": [
+    "Serie A",
+    "Monza",
+    "AC Milan",
+    "2027-01-02T19:45:00+00:00"
+   ],
    "cada5c8a52a62c6c13d3afe23ca1b4c5": [
     "Premier League",
     "Nottingham Forest",
@@ -32095,11 +32265,11 @@
     "Venezia",
     "2027-01-02T14:00:00+00:00"
    ],
-   "d7690d3de319809afb38e627cffedcf4": [
-    "Scottish Premiership",
-    "Aberdeen",
-    "Motherwell",
-    "2026-12-30T19:45:00+00:00"
+   "d66b00c3bac71ea081458cfe0c9213c8": [
+    "Primeira Liga",
+    "Sporting Lisbon",
+    "Santa Clara",
+    "2027-01-02T20:30:00+00:00"
    ],
    "d7939407193e41593b064847154bcb03": [
     "La Liga 2",
@@ -32107,11 +32277,23 @@
     "Burgos CF",
     "2027-01-02T17:30:00+00:00"
    ],
-   "dd26c58d8d16d61459d2f466db206ed5": [
-    "Premier League",
-    "Fulham",
-    "Arsenal",
-    "2026-12-30T19:30:00+00:00"
+   "d8051bb907b9f11955ff821b81bfe3d8": [
+    "Ligue 2",
+    "USL Dunkerque",
+    "Boulogne",
+    "2027-01-02T18:00:00+00:00"
+   ],
+   "dfb7f9c3ba3d6e3293e6efd9f2b99f39": [
+    "Ligue 2",
+    "Dijon",
+    "Nantes",
+    "2027-01-02T18:00:00+00:00"
+   ],
+   "e38c9cf0c412a729c225fa2b844f4ee4": [
+    "Serie A",
+    "Como",
+    "Lecce",
+    "2027-01-03T14:00:00+00:00"
    ],
    "e708da29846b3efc546729c5d019bff5": [
     "League One",
@@ -32125,23 +32307,17 @@
     "Mansfield Town",
     "2027-01-02T15:00:00+00:00"
    ],
-   "e7ff75466d68b3ed4cf5991364aaf453": [
-    "Scottish Premiership",
-    "Kilmarnock",
-    "Falkirk F.C.",
-    "2026-12-30T19:45:00+00:00"
-   ],
    "f33d4a8301b7682960a6334a4842e206": [
     "League One",
     "Wigan Athletic",
     "Bradford City",
     "2027-01-01T15:00:00+00:00"
    ],
-   "f75d58e41afc77de7f5e1fbf892a579d": [
-    "Premier League",
-    "Manchester United",
-    "Sunderland",
-    "2026-12-30T19:30:00+00:00"
+   "f38172743d9576c86aac1eaddf12b33a": [
+    "La Liga 2",
+    "Cádiz CF",
+    "Albacete",
+    "2027-01-03T15:15:00+00:00"
    ],
    "f94ca803c14a81b25a10017e849d67d4": [
     "Championship",
@@ -32155,17 +32331,17 @@
     "Bolton Wanderers",
     "2027-01-01T15:00:00+00:00"
    ],
+   "fc024ad509a94c943ee4a8f95afbd47a": [
+    "La Liga",
+    "Real Madrid",
+    "Getafe",
+    "2027-01-03T15:15:00+00:00"
+   ],
    "ff08e916069f446df13d7d0f27d89022": [
     "La Liga",
     "Rayo Vallecano",
     "Atlético Madrid",
     "2027-01-02T13:00:00+00:00"
-   ],
-   "ff10d6d866152ad58b51dba063e53230": [
-    "Scottish Premiership",
-    "Hibernian",
-    "St Mirren",
-    "2026-12-30T19:45:00+00:00"
    ],
    "ffc65ae8ead9100f9beb4b2f1733b70f": [
     "Premier League",
